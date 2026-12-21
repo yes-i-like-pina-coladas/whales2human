@@ -9,3 +9,7 @@ Report by date and joint-change status. Use 1,450 m/s and the largest sampled re
 Abstain on May pressure. As a secondary check enumerate every order-preserving direct and reflected allocation of the ten proposed B27 marks linked in #558. Bound endpoint speed using every two corresponding intervals under a stationary plane, allowing 0, 2, 5 and 10 ms uncertainty per mark. Compare the whole-span bound. Any low-speed solution would leave a complete echo plausible. Wrong picks, missing clicks and moving reflectors remain possible.
 
 Use the S01 and S06 release hashes in inputs.sha256. Check the March values by an independent calculation. This extends #77 with pressure and tests the #558 peak assignments, using the same encounters.
+
+## Supplemental question after the March ceiling check
+
+For each of the two March joint changes, could the earlier role's second recorded click have been delayed by a surface bounce enough to reverse the negative W03 margin? Extend the pressure window through that second click. Compare its lead over the later start with the same stressed ceiling plus the 10 ms combined timing allowance. A smaller lead leaves the reversal possible. This is post hoc and assumes the relevant pulses are correctly identified. Also check the earliest subsequent mark for a possible ordering change.
