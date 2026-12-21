@@ -16,6 +16,8 @@ If both signals followed direct paths and were assigned correctly, a response to
 
 The letters refer to local acoustic tracks. In May the original worksheet grouped several interleaved calls under one role. Our reading of the pressure recording separates two tracks. The third pair in the table has weaker evidence for who produced the calls. The recorder's arrival order alone cannot identify a leader.
 
+A [surface reflection check](../experiments/w03-surface.md) uses tag depth to rule out one surface bounce of the first start as the source of the second in both March joint changes. May still lacks a verified depth for this test. Caller assignment remains a separate question.
+
 ## How often did both change?
 
 We found 19 opportunities in five recordings. Select adjacent starts from different roles no more than 1.5 s apart. Each role's previous call must have finished before both starts, begun within 16 s of its own next start and opened with five regular clicks. Require at least two recorded clicks in each new call.

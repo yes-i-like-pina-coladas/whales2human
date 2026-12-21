@@ -83,6 +83,16 @@ python3 -I experiments/paired_starts.py
 
 The script rotates outcomes cyclically within each recording, preserving their order. Expect **3/4 versus 0/15**, a mean of 0.98 among the four under rotation, and **3/8** at 300 ms. The rotation replay takes the acoustic analysis as input. A new interpretation of the tracks should preserve the original scoring alongside the proposed change.
 
+## Surface reflections in W03
+
+Use the [S01 file](#start-with-one-file) and the [S06 inputs](#dive-forecasts) for sw15_078a, sw15_085a and sw15_090a. Keep the original file names. Python 3.11+, NumPy and SciPy are required.
+
+```sh
+python3 -I experiments/w03_surface.py "$D/S01/sperm-whale-dialogues.csv" "$D/S06" "$D/surface"
+```
+
+The [surface check](w03-surface.md) writes march.csv for 13 opportunities and may.csv for the 42 admissible assignments at four tolerances. Expect 13 gaps beyond the single-bounce limit and a minimum speed bound of 30.42 m/s at 5 ms per mark in the May candidate. The May input is the proposed sample list in the script. It does not recover the peaks or pressure clock.
+
 ## Fourth click
 
 [W04](../discoveries/fourth-click.md) comes with [counts by source and day](fourth-by-day.csv). Each row records the number of sharp and mild openings, the number in each group reaching seven, the matched subset and its reference. The reference is stored in sixths because a case can have one, two or three comparison calls. Divide the sum of `expected_sixths` by six.
