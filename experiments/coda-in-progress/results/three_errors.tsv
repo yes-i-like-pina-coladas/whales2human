@@ -1,0 +1,9 @@
+view	arm	rule	base	A	B	joint	cases	groups	mean	pooled	lower	upper	omit_min	omit_max	tail	verdict
+primary	near	both	24.65480000	37.69520000	23.57825000	30.63672500	1	1	-5.98192500	-5.98192500					1.00000000	unsupported
+primary	near	either	24.04275000	30.56295000	19.91937500	25.24116250	2	1	-1.19841250	-1.19841250					1.00000000	unsupported
+primary	offset	both					0	0								unsupported
+primary	offset	either	46.06830000	46.06830000	56.33455000	51.20142500	2	1	-5.13312500	-5.13312500					1.00000000	unsupported
+alternate	near	both					0	0								unsupported
+alternate	near	either					0	0								unsupported
+alternate	offset	both					0	0								unsupported
+alternate	offset	either					0	0								unsupported

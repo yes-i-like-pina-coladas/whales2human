@@ -1,0 +1,4 @@
+match	train	anchors	observed_diff_ms	predicted_ms	error_ms	within_100ms
+1	A	23	193.950000	193.390282	0.559718	1
+1	B	23	191.840000	193.415196	1.575196	1
+1	C	23	203.170000	191.204590	11.965410	1

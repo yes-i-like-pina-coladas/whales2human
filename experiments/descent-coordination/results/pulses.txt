@@ -1,0 +1,65 @@
+first later any × wearer→other then reverse
+tol ms, phase 0.35 0
+down 42 [1 8 9 0 1 1] [0.77  2.851 3.614 0.711 3.243 3.77 ]
+other 72 [2 4 6 0 3 3] [0.395 3.382 3.699 0.903 3.391 4.199]
+all 114 [ 3 12 15  0  4  4] [1.165 6.233 7.313 1.614 6.634 7.969]
+2014-04-29 2 [0 0 0 0 0 0] [0.    0.142 0.142 0.08  0.08  0.159]
+2015-03-02 51 [1 2 3 0 3 3] [0.179 2.094 2.217 0.788 2.275 2.97 ]
+2015-03-19 4 [0 1 1 0 0 0] [0.    0.387 0.387 0.    0.113 0.113]
+2015-03-26 16 [1 2 3 0 0 0] [0.301 0.921 1.221 0.105 0.909 0.986]
+2015-03-31 15 [0 1 1 0 0 0] [0.271 1.212 1.453 0.122 1.581 1.704]
+2015-04-07 9 [0 1 1 0 1 1] [0.    0.763 0.763 0.342 0.74  0.942]
+2016-04-12 8 [0 0 0 0 0 0] [0.094 0.05  0.144 0.038 0.222 0.255]
+2016-04-24 1 [0 0 0 0 0 0] [0.    0.149 0.149 0.065 0.077 0.131]
+2016-05-12 8 [1 5 6 0 0 0] [0.32  0.516 0.836 0.074 0.635 0.709]
+wearer→other any G=9 mean +0.07595 range [-0.03985,+0.23698] min omission +0.00476 sign tail 0.22266
+other→wearer any G=9 mean -0.05859 range [-0.08885,-0.02902] min omission -0.06673 sign tail 0.99414
+tol ms, phase 0.15 0
+down 42 [1 8 9 0 1 1] [0.302 1.261 1.564 0.312 1.454 1.738]
+other 72 [2 3 5 0 0 0] [0.176 1.428 1.587 0.382 1.425 1.773]
+all 114 [ 3 11 14  0  1  1] [0.479 2.689 3.151 0.693 2.879 3.511]
+tol ms, phase 0.5 0
+down 42 [ 2  8 10  0  1  1] [1.078 3.942 5.003 1.025 4.591 5.295]
+other 72 [2 4 6 0 5 5] [0.56  4.624 5.061 1.281 4.677 5.788]
+all 114 [ 4 12 16  0  6  6] [ 1.639  8.567 10.063  2.306  9.268 11.083]
+tol ms, phase 0.35 -0.5
+down 42 [1 1 2 0 3 3] [0.638 2.282 2.913 0.599 2.604 3.064]
+other 72 [0 2 2 0 1 1] [0.293 2.749 2.997 0.744 2.763 3.441]
+all 114 [1 3 4 0 4 4] [0.93  5.031 5.91  1.343 5.366 6.505]
+061b 42 43 first & later [1 0] [0 0] stereo
+061b 137 136 first & later [0 1] [0 0] stereo
+061b 190 189 first & later [0 1] [0 0] stereo
+061b 351 352 first & later [0 0] [0 1] -
+061b 1158 1157 first & later [0 0] [0 1] -
+061b 1191 1190 first & later [0 0] [0 1] -
+078a 1447 1448 first & later [0 1] [0 0] -
+085a 1661 1662 first & later [0 1] [0 0] -
+085a 1664 1665 first & later [1 0] [0 0] -
+085a 1707 1708 first & later [0 1] [0 0] -
+091a 2675 2676 first & later [0 1] [0 0] -
+097a 2839 2838 first & later [0 1] [0 0] -
+100b 2976 2975 first & later [0 0] [0 1] -
+133a 3705 3704 first & later [0 1] [0 0] -
+133a 3706 3707 first & later [0 1] [0 0] -
+133a 3711 3710 first & later [0 1] [0 0] -
+133a 3718 3717 first & later [0 1] [0 0] -
+133a 3719 3720 first & later [0 1] [0 0] -
+133a 3730 3731 first & later [1 0] [0 0] -
+first mark all 1483 preceded ≤30ms 41 matches 13 matched rows [43, 141, 252, 478, 1326, 1347, 1665, 1763, 1875, 3077, 3236, 3458, 3731]
+first mark near 116 preceded ≤30ms 10 matches 3 matched rows [43, 1665, 3731]
+first, all preceding in original seven 8
+deleting other lines 13 remaining near 113
+published 7 [32.      64.       6.4747  33.79443] 2.75078
+block1 7 [32.      64.      17.25744 53.51662] 1.5374
+wearer→other any in original seven 7
+deleting other lines 15 remaining near 101
+published 7 [30.      61.       6.53095 33.86943] 2.59602
+block1 7 [30.      61.      17.38783 53.1521 ] 1.42457
+either direction any in original seven 11
+deleting other lines 19 remaining near 97
+published 7 [29.      58.       6.4747  33.71943] 2.69741
+block1 7 [29.      58.      17.11555 52.34318] 1.45913
+three strongly reconstructed tails in original seven 3
+deleting other lines 3 remaining near 113
+published 7 [31.      64.       6.56845 34.09443] 2.58916
+block1 7 [31.      64.      17.66637 53.98069] 1.42547

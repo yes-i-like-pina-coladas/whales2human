@@ -1,0 +1,10 @@
+example	position	n	exact_channels	ch1	ch2	ch3	ch4	ambiguous	distinct_channels
+marked_49_52	A	5	4	5	5	5	5	0	4
+marked_49_52	B	5	4	5	5	5	5	0	4
+marked_51_48	A	5	4	5	5	5	5	0	4
+marked_51_48	B	5	4	5	5	5	5	0	4
+marked_114_109	A	5	4	5	5	5	5	0	4
+marked_114_109	B	5	3	5	5	4	5	0	4
+automatic_1	A	8	2	0	8	0	8	0	2
+automatic_1	B	6	1	0	0	0	6	0	1
+automatic_1	C	8	1	0	8	0	8	1	1

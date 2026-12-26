@@ -1,0 +1,3 @@
+width 0.5 all mean, upper, given mean, upper 98.62168 0.0147246826 28.9735730941 0.1691270882 full tables agree at 1e-10
+width 1.0 all mean, upper, given mean, upper 86.17952 0.0003411206 27.066072153 0.0621316284 full tables agree at 1e-10
+width 2.0 all mean, upper, given mean, upper 64.43695 3e-10 24.4598322452 0.009139826 full tables agree at 1e-10

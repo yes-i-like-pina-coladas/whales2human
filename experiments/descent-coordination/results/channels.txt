@@ -1,0 +1,22 @@
+42 43 1225.wav 1253.wav
+  shared frames, shift correction, exact fraction, worst PCM mismatch 234431 1 1.0 0
+  fit channel 0 scores by channel, all donors then preceding only [[0.80662, 0.83598], None]
+  fit channel 1 scores by channel, all donors then preceding only [[0.8106, 0.84129], None]
+93 92 1293.wav 1316.wav
+  shared frames, shift correction, exact fraction, worst PCM mismatch 216425 0 1.0 0
+  fit channel 0 scores by channel, all donors then preceding only [[-0.01074, 0.00234], [-0.0055, 0.00979]]
+  fit channel 1 scores by channel, all donors then preceding only [[-0.00919, 0.00255], [-0.00338, 0.01]]
+137 136 1337.wav 1349.wav
+  shared frames, shift correction, exact fraction, worst PCM mismatch 151829 0 1.0 0
+  fit channel 0 scores by channel, all donors then preceding only [[0.95852, 0.95654], [0.94266, 0.94386]]
+  fit channel 1 scores by channel, all donors then preceding only [[0.95873, 0.95672], [0.94341, 0.9445]]
+  other crop using raw alignment, not a second encounter
+  fit channel 0 scores by channel, all donors then preceding only [[0.95852, 0.95654], [0.94266, 0.94386]]
+  fit channel 1 scores by channel, all donors then preceding only [[0.95873, 0.95672], [0.94341, 0.9445]]
+190 189 1392.wav 1404.wav
+  shared frames, shift correction, exact fraction, worst PCM mismatch 269651 0 1.0 0
+  fit channel 0 scores by channel, all donors then preceding only [[0.98038, 0.97851], [0.96651, 0.96452]]
+  fit channel 1 scores by channel, all donors then preceding only [[0.98256, 0.98078], [0.96874, 0.96669]]
+S04 cohort {'files': 30, 'available': 847, 'kept': 399, 'file exclusions': 5, 'file exclusion rows': 205, 'unknown files': 8, 'unknown rows': 243} views 17
+S04 sw140a_Coda_2 lines 17,18 mono native
+  fit channel 0 scores by channel, all donors then preceding only [[0.95794], [0.93042]]

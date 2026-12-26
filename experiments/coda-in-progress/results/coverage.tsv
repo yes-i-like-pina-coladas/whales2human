@@ -1,0 +1,39 @@
+file	cohort	offset	level	clusters	before	in_span	after	paired
+sw140a_Coda_15	core	1190.88333300	30	25	0	0	25	25
+sw140a_Coda_15	core	1190.88333300	10_band	19	0	0	19	17
+sw140a_Coda_16	core	-18274.83333300	30	1	0	1	0	0
+sw140a_Coda_16	core	-18274.83333300	10_band	0	0	0	0	0
+sw140a_Coda_2	core		30	0	0	0	0	0
+sw140a_Coda_2	core		10_band	0	0	0	0	0
+sw140a_Coda_3	core		30	1	0	0	1	0
+sw140a_Coda_3	core		10_band	2	0	1	1	0
+sw140b_Coda_11	core		30	1	0	1	0	0
+sw140b_Coda_11	core		10_band	2	0	2	0	0
+sw140b_Coda_12	core		30	0	0	0	0	0
+sw140b_Coda_12	core		10_band	0	0	0	0	0
+sw140b_Coda_13	core		30	0	0	0	0	0
+sw140b_Coda_13	core		10_band	0	0	0	0	0
+sw140b_Coda_14	core		30	0	0	0	0	0
+sw140b_Coda_14	core		10_band	0	0	0	0	0
+sw140b_Coda_25	core		30	12	0	12	0	10
+sw140b_Coda_25	core		10_band	18	0	18	0	15
+sw140b_Coda_27	disputed		30	5	0	5	0	2
+sw140b_Coda_27	disputed		10_band	40	0	40	0	29
+sw143a_Coda_1	core		30	0	0	0	0	0
+sw143a_Coda_1	core		10_band	0	0	0	0	0
+sw143a_Coda_2	core		30	20	0	20	0	19
+sw143a_Coda_2	core		10_band	19	0	19	0	18
+sw143a_Coda_3	core		30	2	0	2	0	2
+sw143a_Coda_3	core		10_band	1	0	1	0	0
+sw143a_Coda_4	core		30	1	0	1	0	0
+sw143a_Coda_4	core		10_band	1	0	1	0	0
+sw143a_Coda_5	core		30	0	0	0	0	0
+sw143a_Coda_5	core		10_band	0	0	0	0	0
+sw143a_Coda_6	core		30	18	0	18	0	0
+sw143a_Coda_6	core		10_band	18	0	18	0	0
+sw143a_Coda_7	core		30	2	0	1	1	0
+sw143a_Coda_7	core		10_band	1	0	1	0	0
+sw143a_Coda_8	disputed		30	1	0	0	1	0
+sw143a_Coda_8	disputed		10_band	2	0	0	2	0
+sw143a_Coda_9	core		30	2	0	1	1	0
+sw143a_Coda_9	core		10_band	2	0	1	1	0

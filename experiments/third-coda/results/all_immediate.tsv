@@ -1,0 +1,7 @@
+arm	require_same_type	initiations	dates	known_C	direct	all_typed	gained	no_intervening_match	examples	dates_clean	no061	classified	narrow	wide
+near	0	16	6	9	3	3	2	1	586	1	0	0	0	0
+near	1	7	4	4	1	1	1	0	NA	0	0	0	0	0
+stagger	0	12	2	7	1	1	0	0	NA	0	0	0	0	0
+stagger	1	2	2	0	0	0	0	0	NA	0	0	0	0	0
+offset	0	26	4	12	8	8	1	0	NA	0	0	0	0	0
+offset	1	13	4	6	5	5	1	0	NA	0	0	0	0	0

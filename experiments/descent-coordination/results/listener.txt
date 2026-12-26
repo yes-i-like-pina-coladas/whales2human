@@ -1,0 +1,17 @@
+checked S06 time limits 18 files
+C selected by earlier label {('any', 'all'): 116, ('any', 'at risk'): 15, ('any', 'stereo pair'): 2, ('any', 'third-role'): 27, ('any', 'two'): 116, ('down', 'all'): 42, ('down', 'at risk'): 4, ('down', 'third-role'): 4, ('down', 'two'): 42}
+wearer as C ['two', 'distinct marks', 'at risk', 'depth', '3-tag date', '3-tag window', 'stereo pair', 'nominal continuous']
+near [22, 14, 12, 12, 10, 3, 0, 0]
+near-C-down [3, 1, 1, 1, 0, 0, 0, 0]
+far [145, 118, 91, 86, 70, 1, 0, 0]
+far-C-down [16, 15, 15, 15, 6, 0, 0, 0]
+depth cohort tag counts {('far', '061b'): 67, ('far', '078a'): 3, ('far', '085a'): 3, ('far', '090a'): 3, ('far', '100b'): 4, ('far', '103a'): 1, ('far', '106a'): 2, ('far', '115b'): 3, ('near', '061b'): 7, ('near', '085a'): 1, ('near', '090a'): 3, ('near', '115b'): 1}
+061b S19A coverage [('061b', 1270), ('061a', 0), ('061c', 0)]
+  margin 0 nominal three sensors {'down': 2, 'down-stereo': 2, 'other': 8, 'other-stereo': 8}
+  margin 5 nominal three sensors {'down': 2, 'down-stereo': 2, 'other': 8, 'other-stereo': 8}
+  margin 10 nominal three sensors {'down': 2, 'down-stereo': 2, 'other': 8, 'other-stereo': 8}
+090a S19A coverage [('090a', 333), ('090c', 0), ('090b', 295)]
+  margin 0 nominal three sensors {'down': 6, 'other': 2}
+  margin 5 nominal three sensors {'down': 6, 'other': 2}
+  margin 10 nominal three sensors {'down': 6, 'other': 2}
+S07 coverage limited to tag 061b. No third independently identified, continuously recorded receiver.

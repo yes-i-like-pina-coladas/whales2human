@@ -1,0 +1,57 @@
+106a 106b no links
+114b 114a no links
+119a 119b near candidates 2 links, modal offset, votes 75 -1870 73 unique 71 both, decoys ±30s 0 0 0
+078a 078b no links
+078a 078c near candidates 4 links, modal offset, votes 9 -2467 9 unique 9 both, decoys ±30s 0 0 0
+090a 090b near candidates 11 links, modal offset, votes 179 -1450 176 unique 173 both, decoys ±30s 3 0 0
+091a 091b near candidates 4 links, modal offset, votes 88 -2000 60 unique 40 both, decoys ±30s 2 0 0
+100b 100a near candidates 7 links, modal offset, votes 2 10105 1 no clock
+matched, reciprocal 5 2
+lines, descent label, reciprocal. 6/12 ms/s: first, second, pooled, best after omitting one per view
+(2046, 2045, 2331, 2330) shallow False [[0.0, 0.13562, 0.93518, 0.20038], [0.0, 0.0, 0.80331, 0.04315]]
+(2273, 2272, 2568, 2567) descent False [[0.0, 0.0, 0.2279, 0.0], [0.0, 0.0, 0.19691, 0.0]]
+(2278, 2279, 2573, 2574) descent False [[0.0, 0.0, 0.0, 0.0], [0.0, 0.0, 0.0, 0.0]]
+(2675, 2676, 2745, 2746) descent True [[0.0, 0.0, 0.25687, 0.25062], [0.0, 0.0, 0.22814, 0.2054]]
+091a wearer phase descent prior depth / slope [123.628   1.125]
+091b wearer phase descent prior depth / slope [123.311   1.122]
+relative onset at A and B ms [27.8 27.2]
+view 091a strictly better, grid size recorded (np.int64(103), 144) nearest success to tag A, ms 18.45
+0 0 ms bounds [27.2 27.8] hits 0 of 13 continuous exclusion True
+0 2.0 ms bounds [25.2 29.8] hits 0 of 93 continuous exclusion True
+5 0 ms bounds [20.303 34.697] hits 0 of 215 continuous exclusion True
+5 2.0 ms bounds [18.303 36.697] hits 0 of 255 continuous exclusion True
+10 0 ms bounds [13.407 41.593] hits 0 of 379 continuous exclusion True
+10 2.0 ms bounds [11.407 43.593] hits 0 of 419 continuous exclusion True
+20 0 ms bounds [-0.386 55.386] hits 90 of 829 continuous exclusion —
+20 2.0 ms bounds [-2.386 57.386] hits 130 of 876 continuous exclusion —
+view 091b strictly better, grid size recorded (np.int64(107), 145) nearest success to tag A, ms 18.45
+0 0 ms bounds [27.2 27.8] hits 0 of 13 continuous exclusion True
+0 2.0 ms bounds [25.2 29.8] hits 0 of 93 continuous exclusion True
+5 0 ms bounds [20.303 34.697] hits 0 of 221 continuous exclusion True
+5 2.0 ms bounds [18.303 36.697] hits 0 of 261 continuous exclusion True
+10 0 ms bounds [13.407 41.593] hits 0 of 379 continuous exclusion True
+10 2.0 ms bounds [11.407 43.593] hits 0 of 419 continuous exclusion True
+20 0 ms bounds [-0.386 55.386] hits 94 of 829 continuous exclusion —
+20 2.0 ms bounds [-2.386 57.386] hits 134 of 876 continuous exclusion —
+(2684, 2685, 2754, 2755) descent True [[0.0, 0.0, 2.11936, 2.08567], [0.0, 0.0, 2.08883, 2.02668]]
+091a wearer phase descent prior depth / slope [156.715   1.146]
+091b wearer phase descent prior depth / slope [154.173   1.101]
+relative onset at A and B ms [64.7 60.4]
+view 091a strictly better, grid size recorded (np.int64(58), 141) nearest success to tag A, ms 11.0
+0 0 ms bounds [60.4 64.7] hits 0 of 87 continuous exclusion True
+0 2.0 ms bounds [58.4 66.7] hits 0 of 167 continuous exclusion True
+5 0 ms bounds [53.503 71.597] hits 4 of 361 continuous exclusion —
+5 2.0 ms bounds [51.503 73.597] hits 44 of 427 continuous exclusion —
+10 0 ms bounds [46.607 78.493] hits 116 of 557 continuous exclusion —
+10 2.0 ms bounds [44.607 80.493] hits 150 of 637 continuous exclusion —
+20 0 ms bounds [32.814 92.286] hits 150 of 1029 continuous exclusion —
+20 2.0 ms bounds [30.814 94.286] hits 150 of 1084 continuous exclusion —
+view 091b strictly better, grid size recorded (np.int64(41), 141) nearest success to tag A, ms 11.0
+0 0 ms bounds [60.4 64.7] hits 0 of 87 continuous exclusion True
+0 2.0 ms bounds [58.4 66.7] hits 0 of 167 continuous exclusion True
+5 0 ms bounds [53.503 71.597] hits 4 of 361 continuous exclusion —
+5 2.0 ms bounds [51.503 73.597] hits 44 of 427 continuous exclusion —
+10 0 ms bounds [46.607 78.493] hits 116 of 557 continuous exclusion —
+10 2.0 ms bounds [44.607 80.493] hits 150 of 637 continuous exclusion —
+20 0 ms bounds [32.814 92.286] hits 150 of 1029 continuous exclusion —
+20 2.0 ms bounds [30.814 94.286] hits 150 of 1084 continuous exclusion —

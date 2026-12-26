@@ -1,0 +1,129 @@
+rule	example	tolerance	clock	where	total	next_550	one	two
+first	23	20	joint	earlier	1	0	0	0
+first	23	20	joint	elsewhere	58	8	1	0
+first	23	20	joint	role	59	8	1	0
+first	23	20	joint	no rival	13	2	0	0
+first	23	20	joint	earlier alone	0	0	0	0
+first	23	20	joint	elsewhere alone	13	2	0	0
+first	23	20	joint	tag	59	8	1	0
+first	23	20	joint	other groups	2	0	0	0
+first	23	20	own	earlier	1	0	0	0
+first	23	20	own	elsewhere	58	8	1	0
+first	23	20	own	role	59	8	1	0
+first	23	20	own	no rival	13	2	0	0
+first	23	20	own	earlier alone	0	0	0	0
+first	23	20	own	elsewhere alone	13	2	0	0
+first	23	20	own	tag	59	8	1	0
+first	23	20	own	other groups	2	0	0	0
+first	23	10	joint	earlier	0	0	0	0
+first	23	10	joint	elsewhere	4	0	0	0
+first	23	10	joint	role	4	0	0	0
+first	23	10	joint	no rival	0	0	0	0
+first	23	10	joint	earlier alone	0	0	0	0
+first	23	10	joint	elsewhere alone	0	0	0	0
+first	23	10	joint	tag	4	0	0	0
+first	23	10	joint	other groups	0	0	0	0
+first	23	10	own	earlier	0	0	0	0
+first	23	10	own	elsewhere	4	0	0	0
+first	23	10	own	role	4	0	0	0
+first	23	10	own	no rival	0	0	0	0
+first	23	10	own	earlier alone	0	0	0	0
+first	23	10	own	elsewhere alone	0	0	0	0
+first	23	10	own	tag	4	0	0	0
+first	23	10	own	other groups	0	0	0	0
+first	22	20	joint	earlier	5	0	0	0
+first	22	20	joint	elsewhere	66	1	0	0
+first	22	20	joint	role	71	1	0	0
+first	22	20	joint	no rival	22	1	0	0
+first	22	20	joint	earlier alone	1	0	0	0
+first	22	20	joint	elsewhere alone	21	1	0	0
+first	22	20	joint	tag	98	1	0	0
+first	22	20	joint	other groups	31	23	18	0
+first	22	20	own	earlier	6	1	0	0
+first	22	20	own	elsewhere	66	1	0	0
+first	22	20	own	role	72	2	0	0
+first	22	20	own	no rival	24	1	0	0
+first	22	20	own	earlier alone	1	0	0	0
+first	22	20	own	elsewhere alone	23	1	0	0
+first	22	20	own	tag	100	3	0	0
+first	22	20	own	other groups	31	23	18	0
+first	22	10	joint	earlier	2	0	0	0
+first	22	10	joint	elsewhere	33	0	0	0
+first	22	10	joint	role	35	0	0	0
+first	22	10	joint	no rival	10	0	0	0
+first	22	10	joint	earlier alone	0	0	0	0
+first	22	10	joint	elsewhere alone	10	0	0	0
+first	22	10	joint	tag	51	0	0	0
+first	22	10	joint	other groups	6	5	4	0
+first	22	10	own	earlier	2	0	0	0
+first	22	10	own	elsewhere	33	0	0	0
+first	22	10	own	role	35	0	0	0
+first	22	10	own	no rival	10	0	0	0
+first	22	10	own	earlier alone	0	0	0	0
+first	22	10	own	elsewhere alone	10	0	0	0
+first	22	10	own	tag	51	0	0	0
+first	22	10	own	other groups	6	5	4	0
+raw	23	20	joint	earlier	1	0	0	0
+raw	23	20	joint	elsewhere	58	8	1	0
+raw	23	20	joint	role	59	8	1	0
+raw	23	20	joint	no rival	13	2	0	0
+raw	23	20	joint	earlier alone	0	0	0	0
+raw	23	20	joint	elsewhere alone	13	2	0	0
+raw	23	20	joint	tag	59	8	1	0
+raw	23	20	joint	other groups	2	0	0	0
+raw	23	20	own	earlier	1	0	0	0
+raw	23	20	own	elsewhere	58	8	1	0
+raw	23	20	own	role	59	8	1	0
+raw	23	20	own	no rival	13	2	0	0
+raw	23	20	own	earlier alone	0	0	0	0
+raw	23	20	own	elsewhere alone	13	2	0	0
+raw	23	20	own	tag	59	8	1	0
+raw	23	20	own	other groups	2	0	0	0
+raw	23	10	joint	earlier	0	0	0	0
+raw	23	10	joint	elsewhere	4	0	0	0
+raw	23	10	joint	role	4	0	0	0
+raw	23	10	joint	no rival	0	0	0	0
+raw	23	10	joint	earlier alone	0	0	0	0
+raw	23	10	joint	elsewhere alone	0	0	0	0
+raw	23	10	joint	tag	4	0	0	0
+raw	23	10	joint	other groups	0	0	0	0
+raw	23	10	own	earlier	0	0	0	0
+raw	23	10	own	elsewhere	4	0	0	0
+raw	23	10	own	role	4	0	0	0
+raw	23	10	own	no rival	0	0	0	0
+raw	23	10	own	earlier alone	0	0	0	0
+raw	23	10	own	elsewhere alone	0	0	0	0
+raw	23	10	own	tag	4	0	0	0
+raw	23	10	own	other groups	0	0	0	0
+raw	22	20	joint	earlier	5	0	0	0
+raw	22	20	joint	elsewhere	66	1	0	0
+raw	22	20	joint	role	71	1	0	0
+raw	22	20	joint	no rival	22	1	0	0
+raw	22	20	joint	earlier alone	1	0	0	0
+raw	22	20	joint	elsewhere alone	21	1	0	0
+raw	22	20	joint	tag	98	1	0	0
+raw	22	20	joint	other groups	31	23	18	0
+raw	22	20	own	earlier	6	1	0	0
+raw	22	20	own	elsewhere	66	1	0	0
+raw	22	20	own	role	72	2	0	0
+raw	22	20	own	no rival	24	1	0	0
+raw	22	20	own	earlier alone	1	0	0	0
+raw	22	20	own	elsewhere alone	23	1	0	0
+raw	22	20	own	tag	100	3	0	0
+raw	22	20	own	other groups	31	23	18	0
+raw	22	10	joint	earlier	2	0	0	0
+raw	22	10	joint	elsewhere	33	0	0	0
+raw	22	10	joint	role	35	0	0	0
+raw	22	10	joint	no rival	10	0	0	0
+raw	22	10	joint	earlier alone	0	0	0	0
+raw	22	10	joint	elsewhere alone	10	0	0	0
+raw	22	10	joint	tag	51	0	0	0
+raw	22	10	joint	other groups	6	5	4	0
+raw	22	10	own	earlier	2	0	0	0
+raw	22	10	own	elsewhere	33	0	0	0
+raw	22	10	own	role	35	0	0	0
+raw	22	10	own	no rival	10	0	0	0
+raw	22	10	own	earlier alone	0	0	0	0
+raw	22	10	own	elsewhere alone	10	0	0	0
+raw	22	10	own	tag	51	0	0	0
+raw	22	10	own	other groups	6	5	4	0

@@ -1,0 +1,45 @@
+all S19A rows 3933 unknown roles 157
+106a 106b unsupported 0
+114b 114a unsupported 0
+119a 119b raw 77 shift, votes -1870 75
+  shift 0 close 75 unique 75 any primary role 2 both 0
+  shift -30 close 0 unique 0 any primary role 0 both 0
+  shift 30 close 0 unique 0 any primary role 0 both 0
+078a 078b unsupported 0
+078a 078c raw 9 shift, votes -2467 9
+  shift 0 close 9 unique 9 any primary role 0 both 0
+  shift -30 close 0 unique 0 any primary role 0 both 0
+  shift 30 close 0 unique 0 any primary role 0 both 0
+090a 090b raw 179 shift, votes -1450 176
+  shift 0 close 176 unique 176 any primary role 13 both 3
+  shift -30 close 0 unique 0 any primary role 0 both 0
+  shift 30 close 0 unique 0 any primary role 0 both 0
+  both 2046 2045 2331 2330 reciprocal False shallow
+  both 2273 2272 2568 2567 reciprocal False descent
+  both 2278 2279 2573 2574 reciprocal False descent
+091a 091b raw 88 shift, votes -2000 60
+  shift 0 close 60 unique 60 any primary role 4 both 2
+  shift -30 close 0 unique 0 any primary role 0 both 0
+  shift 30 close 0 unique 0 any primary role 0 both 0
+  both 2675 2676 2745 2746 reciprocal True descent
+  both 2684 2685 2754 2755 reciprocal True descent
+100b 100a unsupported 2
+133a 133b raw 9 shift, votes -109 9
+  shift 0 close 9 unique 9 any primary role 0 both 0
+  shift -30 close 0 unique 0 any primary role 0 both 0
+  shift 30 close 0 unique 0 any primary role 0 both 0
+both links, reciprocal 5 2
+Maximum pooled gap, actual and two displacements (intact and gap cycling)
+down 7 ms [141.121 144.633 153.231]
+down intact relative reduction G=7 mean +0.03358 range [+0.00340,+0.07241] min omission +0.01588 sign tail 0.06250
+down cycles relative reduction G=7 mean +0.06185 range [+0.01647,+0.12018] min omission +0.03639 sign tail 0.02344
+other 7 ms [283.605 285.218 281.351]
+other intact relative reduction G=7 mean -0.00015 range [-0.01922,+0.01785] min omission -0.00586 sign tail 0.51562
+other cycles relative reduction G=7 mean +0.00200 range [-0.04282,+0.04179] min omission -0.01024 sign tail 0.46094
+contrast intact relative reduction G=5 mean +0.02048 range [+0.00069,+0.05061] min omission +0.00616 sign tail 0.09375
+contrast cycles relative reduction G=5 mean +0.04436 range [+0.01343,+0.07102] min omission +0.03288 sign tail 0.06250
+  case 72 ms [260.3372 260.3372 260.0594]
+  case 137 ms [96.2417 96.2417 87.768 ]
+  case 143 ms [131.1    124.975  121.0784]
+  case 2675 ms [73.4662 70.6456 72.3533]
+  case 2684 ms [64.7    69.9257 73.919 ]

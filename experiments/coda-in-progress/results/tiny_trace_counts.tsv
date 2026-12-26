@@ -1,0 +1,6 @@
+subset	n	linked	mutual	overflow	breaks	old_overflow	old_breaks	original	drop_new	drop_both	positive	matches_residual
+all	3933	3747	3747	1	14	0	0	3672	3702	3707	3708	3735
+ordinary	3704	3704	3704	1	7	0	0	3671	3671	3671	3671	3702
+S19A	44	42	42	0	6	0	0	1	31	36	37	32
+single_release_match	31	31	31	0	0	0	0	0	31	31	31	31
+affected	43	43	43	0	7	0	0	1	31	36	37	33

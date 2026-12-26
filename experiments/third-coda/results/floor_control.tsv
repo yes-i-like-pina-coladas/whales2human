@@ -1,0 +1,13 @@
+source	batch	timing	runs	marks	raw_first	raw_marks	raw_80	raw_all	screen_first	screen_marks	screen_80	screen_all	broad	template	slow
+clear	all	aligned	6	52	6	33	3	2	5	31	3	2	NA	NA	NA
+clear	all	shift	35	305	4	23	0	0	4	23	0	0	NA	NA	NA
+clear	eligible	aligned	5	42	5	31	3	2	5	31	3	2	2	0	2
+clear	eligible	shift	29	245	3	19	0	0	3	19	0	0	0	0	0
+dev	all	aligned	124	972	83	645	60	44	81	625	56	39	NA	NA	NA
+dev	all	shift	727	5709	113	929	4	0	97	804	2	0	NA	NA	NA
+dev	eligible	aligned	114	902	78	600	55	40	76	582	51	37	27	6	27
+dev	eligible	shift	672	5326	107	890	4	0	91	768	2	0	0	0	0
+held	all	aligned	42	328	29	187	18	9	25	169	15	8	NA	NA	NA
+held	all	shift	248	1934	42	296	1	0	36	243	1	0	NA	NA	NA
+held	eligible	aligned	39	303	27	177	18	9	24	161	15	8	5	0	5
+held	eligible	shift	230	1784	40	282	1	0	34	233	1	0	0	0	0

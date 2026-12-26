@@ -1,0 +1,48 @@
+panel	reason	count
+wearer	no start through 2s	797
+wearer	click number	238
+wearer	C status	1888
+wearer	elapsed	34
+wearer	matched	102
+wearer	no controls	5
+wearer	C tie	5
+wearer	B status or same role	1
+wearer	outside mask	1
+wearer	other view	862
+unfair	no start through 2s	797
+unfair	click number	238
+unfair	C status	1888
+unfair	elapsed	34
+unfair	matched	103
+unfair	no controls	4
+unfair	C tie	5
+unfair	B status or same role	1
+unfair	outside mask	1
+unfair	other view	862
+all	no start through 2s	2019
+all	click number	608
+all	matched	275
+all	elapsed	114
+all	no controls	19
+all	B status or same role	18
+all	C tie	14
+all	outside mask	4
+all	other view	862
+opening	no start through 2s	797
+opening	matched	105
+opening	C status	1888
+opening	click number	243
+opening	elapsed	30
+opening	C tie	5
+opening	B status or same role	1
+opening	outside mask	2
+opening	other view	862
+opening_all	no start through 2s	2019
+opening_all	matched	260
+opening_all	click number	681
+opening_all	elapsed	72
+opening_all	no controls	2
+opening_all	B status or same role	18
+opening_all	C tie	14
+opening_all	outside mask	5
+opening_all	other view	862

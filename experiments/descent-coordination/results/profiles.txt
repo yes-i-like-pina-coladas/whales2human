@@ -1,0 +1,81 @@
+mixture N, profile, with local gates, ±.35 ms (positive arm only)
+all 94 [65 41 66]
+clear 39 [31 30 32]
+sw061b001_3872 6 [4 2 4]
+sw061b001_4333 4 [0 0 1]
+sw061b001_513 36 [34 18 34]
+sw061b001_7071 19 [15 15 15]
+sw061b001_7223 29 [12  6 12]
+copy N, profile, with local gates, ±.35 ms (positive arm only)
+all 94 [1 1 0]
+clear 39 [0 0 0]
+sw061b001_3872 6 [0 0 0]
+sw061b001_4333 4 [0 0 0]
+sw061b001_513 36 [0 0 0]
+sw061b001_7071 19 [0 0 0]
+sw061b001_7223 29 [1 1 0]
+switch N, profile, with local gates, ±.35 ms (positive arm only)
+all 94 [1 1 0]
+clear 39 [0 0 0]
+sw061b001_3872 6 [0 0 0]
+sw061b001_4333 4 [0 0 0]
+sw061b001_513 36 [0 0 0]
+sw061b001_7071 19 [0 0 0]
+sw061b001_7223 29 [1 1 0]
+isolated {'seen': 96, 'available': 63, 'exact': 53, 'partial': 5, 'six-plus': 15, 'spurious': 0}
+9 10 wearer=1 101010110 predictions [all, earlier], varying peak radius
+  radius 240 101010110 -
+  radius 42 101010110 -
+21 20 wearer=1 010101101 predictions [all, earlier], varying peak radius
+  radius 240 010101101 010101101
+  radius 42 010101101 010101101
+32 31 wearer=1 010101101 predictions [all, earlier], varying peak radius
+  radius 240 010101101 -
+  radius 42 111101101 -
+34 33 wearer=1 010101101 predictions [all, earlier], varying peak radius
+  radius 240 010101101 -
+  radius 42 010101101 -
+42 43 too close
+45 44 wearer=1 011111011111110111011 predictions [all, earlier], varying peak radius
+  radius 240 111111111111111111111 -
+  radius 42 111111111111111111111 -
+72 71 too close
+93 92 too close
+95 94 wearer=1 010101101 predictions [all, earlier], varying peak radius
+  radius 240 010101101 -
+  radius 42 010101101 -
+113 112 wearer=1 010101101 predictions [all, earlier], varying peak radius
+  radius 240 010111111 010111111
+  radius 42 010111111 010111111
+116 117 wearer=1 101001110111 predictions [all, earlier], varying peak radius
+  radius 240 - -
+  radius 42 - -
+119 118 too close
+137 136 too close
+143 142 wearer=1 01010111 predictions [all, earlier], varying peak radius
+  scores 240 False vs other and wearer [[0.651, 0.555], [0.652, 0.98], [0.701, 0.608], [0.647, 0.98], [0.729, 0.651], [0.655, 0.989], [0.648, 0.983], [0.648, 0.99]]
+  scores 240 True vs other and wearer [[0.651, 0.555], [0.652, 0.98], [0.701, 0.608], [0.647, 0.98], [0.729, 0.64], [0.655, 0.989], [0.648, 0.983], [0.648, 0.99]]
+  radius 240 01010111 01010111
+  shift / us [1833.33  -25.   1808.33  -25.   -125.    -25.    -25.    -33.33]
+  channel lag us NCC & PHAT [[-3.12, -4.17], [1.56, 2.08], [-2.08, -3.12], [1.56, 2.08], [-4.17, -5.21], [1.56, 2.08], [1.56, 2.08], [1.56, 2.08]]
+   role 0 min, max, median [[-4.17, -5.21], [-2.08, -3.12], [-3.12, -4.17]]
+   role 1 min, max, median [[1.56, 2.08], [1.56, 2.08], [1.56, 2.08]]
+  scores 42 False vs other and wearer [[0.607, 0.447], [0.584, 0.98], [0.576, 0.443], [0.586, 0.98], [0.696, 0.651], [0.579, 0.989], [0.585, 0.983], [0.569, 0.99]]
+  scores 42 True vs other and wearer [[0.607, 0.418], [0.584, 0.98], [0.576, 0.438], [0.586, 0.98], [0.696, 0.64], [0.579, 0.989], [0.585, 0.983], [0.569, 0.99]]
+  radius 42 01010111 01010111
+  shift / us [ -50.    -25.    -41.67  -25.   -125.    -25.    -25.    -33.33]
+  channel lag us NCC & PHAT [[-9.38, -7.29], [1.56, 2.08], [-7.29, -5.21], [1.56, 2.08], [-4.17, -5.21], [1.56, 2.08], [1.56, 2.08], [1.56, 2.08]]
+   role 0 min, max, median [[-9.38, -7.29], [-4.17, -5.21], [-7.29, -5.21]]
+   role 1 min, max, median [[1.56, 2.08], [1.56, 2.08], [1.56, 2.08]]
+173 172 wearer=1 01001010111 predictions [all, earlier], varying peak radius
+  radius 240 01001010111 -
+  radius 42 01001010111 -
+184 183 wearer=1 0101001011 predictions [all, earlier], varying peak radius
+  radius 240 0101001011 0101001011
+  radius 42 0101001011 0101001011
+190 189 too close
+summary all, eligible 17 11
+radius 240 past only False available, correct, combined [10, 8, 6]
+radius 240 past only True available, correct, combined [4, 3, 3]
+radius 42 past only False available, correct, combined [10, 7, 5]
+radius 42 past only True available, correct, combined [4, 3, 3]

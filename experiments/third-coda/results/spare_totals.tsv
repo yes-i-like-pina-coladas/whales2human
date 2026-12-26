@@ -1,0 +1,8 @@
+shift_ms	clicks	hits	calls_matched	four_calls_matched
+-90	100	0	0	0
+-60	100	1	0	0
+-35	100	0	0	0
+0	100	80	13	0
+35	100	0	0	0
+60	100	2	0	0
+90	100	0	0	0

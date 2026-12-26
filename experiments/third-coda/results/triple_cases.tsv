@@ -1,0 +1,7 @@
+tag	arm	A	B	C	prior	stagger_panel	offset_panel	intervening	nA	nB	nC	gap_ms	post_B_ms	span_ms	repeat	matchA	matchB	own_overlap	old	short	double	unresolved	extra	robust	conflict	alt_A	alt_B	alt_C
+061b	near	421	422	423	419	0	0	0	5	4	5	109.200000	400.900000	288.912300	1	1	0	0	0	0	0	0	1	0	1	agrees	agrees	agrees
+061b	near	558	559	560	NA	1	1	0	6	5	5	121.100000	227.300000	382.978200	NA	0	1	0	1	1	0	0	1	0	1	form_disagreement	agrees	agrees
+061b	offset	582	583	584	580	0	1	0	5	4	5	467.100000	156.400000	196.210400	1	1	0	0	1	0	0	0	0	0	0	agrees	agrees	agrees
+061b	near	962	963	964	961	1	0	0	5	5	5	149.400000	588.100000	93.824500	1	1	1	0	1	0	0	0	0	0	0	agrees	agrees	agrees
+061b	offset	1166	1167	1168	1164	0	1	0	5	5	5	223.100000	449.700000	266.172700	1	1	1	0	1	0	0	0	0	0	0	agrees	agrees	agrees
+061b	offset	1169	1170	1171	1168	0	0	0	5	5	5	163.000000	141.900000	619.087900	1	1	1	0	1	0	0	0	0	0	0	agrees	agrees	agrees

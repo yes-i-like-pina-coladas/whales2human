@@ -1,0 +1,14 @@
+3189 collision center ms 35.7501 max available 184 better by rational check 19 excluded True
+1855 slope sign at 0/2 ms 0.00052485 -0.00010119
+  exact fractional clock. better, choices, strictly better, tied 0 181 0 95
+  bound ms 2.0 needed change to interval ms -3.8589241901
+  microsecond offset 0 within 2 ms True better, choices, strictly better ignoring tolerance, tied 0 181 20 95
+  microsecond offset -1 within 2 ms True better, choices, strictly better ignoring tolerance, tied 74 181 74 1
+  microsecond offset 1 within 2 ms True better, choices, strictly better ignoring tolerance, tied 20 181 20 1
+  exact fractional clock. better, choices, strictly better, tied 0 166 0 108
+  bound ms 1.6802905467 needed change to interval ms 3.3605810931
+  microsecond offset 0 within 2 ms True better, choices, strictly better ignoring tolerance, tied 0 166 72 108
+  microsecond offset -1 within 2 ms True better, choices, strictly better ignoring tolerance, tied 72 166 72 1
+  microsecond offset 1 within 2 ms True better, choices, strictly better ignoring tolerance, tied 35 166 35 1
+1 ms simultaneous numerical witnesses 8 [1864, 2270, 2839, 2841, 2935, 3088, 3465, 3714]
+2 ms simultaneous numerical witnesses 12 [143, 246, 1855, 1864, 2270, 2276, 2839, 2841, 2935, 3088, 3465, 3714]

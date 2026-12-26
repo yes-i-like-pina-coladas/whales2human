@@ -1,0 +1,15 @@
+role	comparison	kind	eligible	retained
+wearer	near+stagger	near	24	19
+wearer	near+stagger	stagger	27	20
+wearer	near+offset	near	24	17
+wearer	near+offset	offset	40	22
+wearer	near+stagger+offset	near	24	17
+wearer	near+stagger+offset	stagger	27	19
+wearer	near+stagger+offset	offset	40	18
+prior	near+stagger	near	21	15
+prior	near+stagger	stagger	24	18
+prior	near+offset	near	21	14
+prior	near+offset	offset	40	24
+prior	near+stagger+offset	near	21	13
+prior	near+stagger+offset	stagger	24	16
+prior	near+stagger+offset	offset	40	21

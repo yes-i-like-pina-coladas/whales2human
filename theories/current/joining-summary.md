@@ -55,6 +55,8 @@ The gain is a log score: +0.065 makes the forecast about 7% better per start. In
 
 ## What is open
 
+- **What does a third whale say after two start together?** In [the third-coda test](third-coda.md), five of 19 close starts and five of 20 staggered starts had a listed return by the preselected tag wearer. None was the very next turn after the pair. Only one date had returns after both timings, and no three callers were securely identified. In the stronger [paired recording](../../experiments/third-coda/caller-results.md), two or three callers fit the timing.
+
 - **Reaction, or the same moment?** On the tags of 2014–2016 answers alone do not fit. Two whales start within 0.15 s of each other 2.40 times as often as chance, simulated whales that only answer 1.06 times (0.81–1.33). The real ratio is above 1 on 13 of 14 dates, and without the largest date it is 2.76. The 0.15 s come from trained dolphins, nobody knows how fast a sperm whale can answer ([T-2357](../failed/answering-alone.md)). The [direct check of these 116 pairs](second-voice.md#the-116-pairs-in-the-timing-test) supersedes the 45% versus 22% comparison. Keeping every pair with clicks 1 to under 20 ms apart, it takes at least 56 removals to reach the old 1.33 on fixed clocks. How many series were actually split remains open. In May 2018 and in the remote recordings it is undecided, and at the birth of 2023 it failed its rule. What else links the whales is not known. (*Later:* [T-2507](push-from-outside.md) tried calling that people started, in dolphins. It could not decide either.) (*Later:* on the same tags the near starts are 4.8 times chance while the wearer goes down and 1.9 times at other stages, [T-2821](joint-starts-by-stage.md).)
 - **Does it exist outside the tags?** Not shown, and not excluded:
   - four encounters off Hawaii, callers told apart by direction: 1.19 (0.63–2.25), where the same count on tags gives 3.58 (1.88–6.83). These callers did not call in shared spells, so perhaps they were not talking to each other ([T-1437](near-join.md));
@@ -70,6 +72,8 @@ The gain is a log score: +0.065 makes the forecast about 7% better per start. In
   short ends in May. Keep unequal waits when checking this contrast.
 
 - **Do others join the wearer?** In 2014–2016, without the codas that look like the wearer's own, 1.38 (0.82–2.30) is left ([T-548](join-cycle.md)). But many of those codas may be real other whales: in two stereo hours 24 of 28 came from another direction ([T-2524](second-voice.md)). On the 2018 tags it was undecided ([T-493](may-join.md)). Whether joining weakens when others are already calling is not shown ([T-1952](joining-when-busy.md)).
+
+**Do the rhythms fit after the start?** In a later [descent test](../failed/descent-coordination.md), only 4 of 42 pairs put their clicks in the best tenth for filling gaps. [Keeping the activity in each second](../../experiments/descent-coordination/timing.md#close-starts) gave 86.18 expected close starts against 116 observed overall. A [stereo check](../../experiments/descent-coordination/sound.md#checking-all-close-and-staggered-cases) missed many known mixtures. Two sources still need independent verification.
 
 ## Next test
 

@@ -1,0 +1,109 @@
+model	screen	latency	decisions	consistent	plane	point	reverses	forward	reverse	either	both
+time	all	0	87	87			2	0	79	79	0
+time	all	50	87	87			2	12	87	87	12
+time	all	100	87	87			2	36	87	87	36
+time	independent	0	71	71			1	0	65	65	0
+time	independent	50	71	71			1	9	71	71	9
+time	independent	100	71	71			1	30	71	71	30
+time	other	0	36	36			0	0	35	35	0
+time	other	50	36	36			0	3	36	36	3
+time	other	100	36	36			0	13	36	36	13
+time	all_methods	0	22	22			0	0	21	21	0
+time	all_methods	50	22	22			0	2	22	22	2
+time	all_methods	100	22	22			0	9	22	22	9
+time	opening	0	14	14			1	0	13	13	0
+time	opening	50	14	14			1	1	14	14	1
+time	opening	100	14	14			1	3	14	14	3
+time	main	0	7	7			0	0	7	7	0
+time	main	50	7	7			0	0	7	7	0
+time	main	100	7	7			0	1	7	7	1
+base	all	0	87	87	87	53	2	1	81	81	1
+base	all	50	87	87	87	53	2	16	87	87	16
+base	all	100	87	87	87	53	2	38	87	87	38
+base	independent	0	71	71	71	40	1	0	66	66	0
+base	independent	50	71	71	71	40	1	13	71	71	13
+base	independent	100	71	71	71	40	1	32	71	71	32
+base	other	0	36	36	36	27	0	0	35	35	0
+base	other	50	36	36	36	27	0	6	36	36	6
+base	other	100	36	36	36	27	0	15	36	36	15
+base	all_methods	0	22	22	22	16	0	0	21	21	0
+base	all_methods	50	22	22	22	16	0	5	22	22	5
+base	all_methods	100	22	22	22	16	0	11	22	22	11
+base	opening	0	14	14	14	6	1	1	14	14	1
+base	opening	50	14	14	14	6	1	2	14	14	2
+base	opening	100	14	14	14	6	1	4	14	14	4
+base	main	0	7	7	7	1	0	0	7	7	0
+base	main	50	7	7	7	1	0	0	7	7	0
+base	main	100	7	7	7	1	0	1	7	7	1
+fine	all	0	87	87	75	0	2	2	81	81	2
+fine	all	50	87	87	75	0	2	16	87	87	16
+fine	all	100	87	87	75	0	2	38	87	87	38
+fine	independent	0	71	71	61	0	1	0	66	66	0
+fine	independent	50	71	71	61	0	1	13	71	71	13
+fine	independent	100	71	71	61	0	1	32	71	71	32
+fine	other	0	36	36	35	0	0	0	35	35	0
+fine	other	50	36	36	35	0	0	6	36	36	6
+fine	other	100	36	36	35	0	0	15	36	36	15
+fine	all_methods	0	22	22	21	0	0	0	21	21	0
+fine	all_methods	50	22	22	21	0	0	5	22	22	5
+fine	all_methods	100	22	22	21	0	0	11	22	22	11
+fine	opening	0	14	14	11	0	1	1	14	14	1
+fine	opening	50	14	14	11	0	1	2	14	14	2
+fine	opening	100	14	14	11	0	1	4	14	14	4
+fine	main	0	7	7	5	0	0	0	7	7	0
+fine	main	50	7	7	5	0	0	0	7	7	0
+fine	main	100	7	7	5	0	0	1	7	7	1
+coarse	all	0	87	87	87	87	2	1	80	81	0
+coarse	all	50	87	87	87	87	2	16	87	87	16
+coarse	all	100	87	87	87	87	2	38	87	87	38
+coarse	independent	0	71	71	71	71	1	0	66	66	0
+coarse	independent	50	71	71	71	71	1	13	71	71	13
+coarse	independent	100	71	71	71	71	1	32	71	71	32
+coarse	other	0	36	36	36	36	0	0	35	35	0
+coarse	other	50	36	36	36	36	0	6	36	36	6
+coarse	other	100	36	36	36	36	0	15	36	36	15
+coarse	all_methods	0	22	22	22	22	0	0	21	21	0
+coarse	all_methods	50	22	22	22	22	0	5	22	22	5
+coarse	all_methods	100	22	22	22	22	0	11	22	22	11
+coarse	opening	0	14	14	14	14	1	1	13	14	0
+coarse	opening	50	14	14	14	14	1	2	14	14	2
+coarse	opening	100	14	14	14	14	1	4	14	14	4
+coarse	main	0	7	7	7	7	0	0	7	7	0
+coarse	main	50	7	7	7	7	0	0	7	7	0
+coarse	main	100	7	7	7	7	0	1	7	7	1
+wide	all	0	87	87	87	87	2	0	79	79	0
+wide	all	50	87	87	87	87	2	12	87	87	12
+wide	all	100	87	87	87	87	2	36	87	87	36
+wide	independent	0	71	71	71	71	1	0	65	65	0
+wide	independent	50	71	71	71	71	1	9	71	71	9
+wide	independent	100	71	71	71	71	1	30	71	71	30
+wide	other	0	36	36	36	36	0	0	35	35	0
+wide	other	50	36	36	36	36	0	3	36	36	3
+wide	other	100	36	36	36	36	0	13	36	36	13
+wide	all_methods	0	22	22	22	22	0	0	21	21	0
+wide	all_methods	50	22	22	22	22	0	2	22	22	2
+wide	all_methods	100	22	22	22	22	0	9	22	22	9
+wide	opening	0	14	14	14	14	1	0	13	13	0
+wide	opening	50	14	14	14	14	1	1	14	14	1
+wide	opening	100	14	14	14	14	1	3	14	14	3
+wide	main	0	7	7	7	7	0	0	7	7	0
+wide	main	50	7	7	7	7	0	0	7	7	0
+wide	main	100	7	7	7	7	0	1	7	7	1
+loose	all	0	87	87	87	87	2	0	79	79	0
+loose	all	50	87	87	87	87	2	12	87	87	12
+loose	all	100	87	87	87	87	2	36	87	87	36
+loose	independent	0	71	71	71	71	1	0	65	65	0
+loose	independent	50	71	71	71	71	1	9	71	71	9
+loose	independent	100	71	71	71	71	1	30	71	71	30
+loose	other	0	36	36	36	36	0	0	35	35	0
+loose	other	50	36	36	36	36	0	3	36	36	3
+loose	other	100	36	36	36	36	0	13	36	36	13
+loose	all_methods	0	22	22	22	22	0	0	21	21	0
+loose	all_methods	50	22	22	22	22	0	2	22	22	2
+loose	all_methods	100	22	22	22	22	0	9	22	22	9
+loose	opening	0	14	14	14	14	1	0	13	13	0
+loose	opening	50	14	14	14	14	1	1	14	14	1
+loose	opening	100	14	14	14	14	1	3	14	14	3
+loose	main	0	7	7	7	7	0	0	7	7	0
+loose	main	50	7	7	7	7	0	0	7	7	0
+loose	main	100	7	7	7	7	0	1	7	7	1

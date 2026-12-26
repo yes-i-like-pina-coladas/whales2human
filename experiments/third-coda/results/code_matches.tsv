@@ -1,0 +1,17 @@
+role	control	class	subset	responses	a_known	a	b_known	b	both_known	either	middle_known	any_middle	last_known	last
+wearer	stagger	near	all	5	5	3	5	1	5	3	5	3	5	3
+wearer	stagger	near	five	4	4	3	4	1	4	3	4	3	4	3
+wearer	stagger	stagger	all	5	5	1	5	3	5	3	5	4	5	3
+wearer	stagger	stagger	five	3	3	1	3	3	3	3	3	3	3	3
+wearer	offset	near	all	5	5	3	5	1	5	3	5	3	5	3
+wearer	offset	near	five	4	4	3	4	1	4	3	4	3	4	3
+wearer	offset	offset	all	4	4	2	4	2	4	3	2	2	2	1
+wearer	offset	offset	five	4	4	2	4	2	4	3	2	2	2	1
+prior	stagger	near	all	7	7	3	7	3	7	4	5	2	5	2
+prior	stagger	near	five	5	5	3	5	3	5	4	3	2	3	2
+prior	stagger	stagger	all	5	5	2	5	2	5	4	3	3	3	2
+prior	stagger	stagger	five	4	4	2	4	2	4	4	2	2	2	2
+prior	offset	near	all	7	7	4	7	3	7	5	4	2	4	2
+prior	offset	near	five	5	5	4	5	3	5	5	2	2	2	2
+prior	offset	offset	all	8	8	3	8	5	8	6	3	3	3	2
+prior	offset	offset	five	8	8	3	8	5	8	6	3	3	3	2

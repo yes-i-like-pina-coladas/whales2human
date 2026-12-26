@@ -1,0 +1,112 @@
+verified S08 minutes 4
+{'all': 2360, 'likely': 715}
+SET (429, 430, 431) other species True
+  minute 1706_20170719_004046_861 clip samples 0
+  sensors 5 [0, 1] delay factors [1.1054 1.079 ]
+ line 429 expected ms 9.498
+  marks, valid, matched, wide, other matches, path 5 5 5 5 0 1
+  absolute   marks, valid, matched, wide, other matches, path 5 5 5 5 0 1
+  matched med ms, slope ms/s, range ms 9.51743 0.03239 0.04473
+  correlation rejects, level rejects 0 0
+  clock decoys hits, path [(0, 0), (0, 0), (0, 0), (0, 0)]
+ line 430 expected ms 10.714
+  marks, valid, matched, wide, other matches, path 9 6 6 6 0 1
+  absolute   marks, valid, matched, wide, other matches, path 9 6 6 6 0 1
+  matched med ms, slope ms/s, range ms 10.74885 0.03668 0.05777
+  correlation rejects, level rejects 0 3
+  clock decoys hits, path [(0, 0), (0, 0), (0, 0), (0, 0)]
+ line 431 expected ms 3.951
+  marks, valid, matched, wide, other matches, path 10 7 7 7 0 1
+  absolute   marks, valid, matched, wide, other matches, path 10 7 7 7 0 1
+  matched med ms, slope ms/s, range ms 3.99181 0.06198 0.06492
+  correlation rejects, level rejects 0 3
+  clock decoys hits, path [(0, 0), (0, 0), (0, 0), (0, 0)]
+  passing [429, 430, 431]
+  sensors 3 [2] delay factors [1.]
+ line 429 expected ms 9.498
+  marks, valid, matched, wide, other matches, path 5 5 5 5 0 1
+  absolute   marks, valid, matched, wide, other matches, path 5 5 5 5 0 1
+ line 430 expected ms 10.714
+  marks, valid, matched, wide, other matches, path 9 6 6 6 0 1
+  absolute   marks, valid, matched, wide, other matches, path 9 6 6 6 0 1
+ line 431 expected ms 3.951
+  marks, valid, matched, wide, other matches, path 10 7 7 7 0 1
+  absolute   marks, valid, matched, wide, other matches, path 10 8 7 8 0 1
+  passing [429, 430, 431]
+all supported True
+supported pairs [(429, 430, ('other', (96, 168, -0.01368, 322.2, 0.02236))), (429, 431, ('start', None)), (430, 431, ('top', (3, 167, 0.08074, 247.4, -0.10798)))]
+SET (524, 525) other species False
+  minute 1706_20170719_004746_862 clip samples 0
+  sensors 5 [0, 1] delay factors [1.1054 1.079 ]
+ line 524 expected ms -8.5
+  marks, valid, matched, wide, other matches, path 11 10 10 10 0 1
+  absolute   marks, valid, matched, wide, other matches, path 11 10 10 10 0 1
+  matched med ms, slope ms/s, range ms -8.50939 0.08744 0.1126
+  correlation rejects, level rejects 0 1
+  clock decoys hits, path [(1, 0), (1, 0), (0, 0), (1, 0)]
+ line 525 expected ms -16.134
+  marks, valid, matched, wide, other matches, path 6 1 1 1 0 0
+  absolute   marks, valid, matched, wide, other matches, path 6 1 1 1 0 0
+  correlation rejects, level rejects 0 5
+  clock decoys hits, path [(1, 0), (0, 0), (0, 0), (0, 0)]
+  passing [524]
+  sensors 3 [2] delay factors [1.]
+ line 524 expected ms -8.5
+  marks, valid, matched, wide, other matches, path 11 10 10 10 0 1
+  absolute   marks, valid, matched, wide, other matches, path 11 10 10 10 0 1
+ line 525 expected ms -16.134
+  marks, valid, matched, wide, other matches, path 6 3 3 3 0 0
+  absolute   marks, valid, matched, wide, other matches, path 6 3 3 3 0 0
+  passing [524]
+all supported False
+supported pairs []
+SET (805, 806) other species False
+  minute 1706_20170719_013446_862 clip samples 0
+  sensors 5 [0, 1] delay factors [1.1054 1.079 ]
+ line 805 expected ms -11.631
+  marks, valid, matched, wide, other matches, path 5 5 5 5 0 1
+  absolute   marks, valid, matched, wide, other matches, path 5 5 5 5 0 1
+  matched med ms, slope ms/s, range ms -11.65071 0.0051 0.01377
+  correlation rejects, level rejects 0 0
+  clock decoys hits, path [(0, 0), (0, 0), (0, 0), (0, 0)]
+ line 806 expected ms -2.148
+  marks, valid, matched, wide, other matches, path 7 6 6 6 0 1
+  absolute   marks, valid, matched, wide, other matches, path 7 6 6 6 0 1
+  matched med ms, slope ms/s, range ms -2.13327 0.0662 0.05673
+  correlation rejects, level rejects 0 1
+  clock decoys hits, path [(0, 0), (0, 0), (0, 0), (0, 0)]
+  passing [805, 806]
+  sensors 3 [2] delay factors [1.]
+ line 805 expected ms -11.631
+  marks, valid, matched, wide, other matches, path 5 5 5 5 0 1
+  absolute   marks, valid, matched, wide, other matches, path 5 5 5 5 0 1
+ line 806 expected ms -2.148
+  marks, valid, matched, wide, other matches, path 7 6 6 6 0 1
+  absolute   marks, valid, matched, wide, other matches, path 7 6 5 6 0 1
+  passing [805, 806]
+all supported True
+supported pairs [(805, 806, ('start', None))]
+SET (1314, 1315) other species False
+  minute 1706_20170918_202420_615 clip samples 0
+  sensors 2 [4, 5] delay factors [0.9777 1.    ]
+ line 1314 expected ms -10.368
+  marks, valid, matched, wide, other matches, path 6 2 0 0 0 0
+  absolute   marks, valid, matched, wide, other matches, path 6 2 0 0 0 0
+  correlation rejects, level rejects 0 4
+  clock decoys hits, path [(0, 0), (0, 0), (0, 0), (0, 0)]
+ line 1315 expected ms 8.915
+  marks, valid, matched, wide, other matches, path 4 0 0 0 0 0
+  absolute   marks, valid, matched, wide, other matches, path 4 0 0 0 0 0
+  correlation rejects, level rejects 0 4
+  clock decoys hits, path [(0, 0), (0, 0), (0, 0), (0, 0)]
+  passing []
+  sensors 0 [3] delay factors [1.]
+ line 1314 expected ms -10.368
+  marks, valid, matched, wide, other matches, path 6 4 4 4 0 1
+  absolute   marks, valid, matched, wide, other matches, path 6 4 4 4 0 1
+ line 1315 expected ms 8.915
+  marks, valid, matched, wide, other matches, path 4 0 0 0 0 0
+  absolute   marks, valid, matched, wide, other matches, path 4 0 0 0 0 0
+  passing [1314]
+all supported False
+supported pairs []

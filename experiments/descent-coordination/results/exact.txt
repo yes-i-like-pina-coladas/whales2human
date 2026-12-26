@@ -1,0 +1,55 @@
+width 1.0
+all dates observed=116 mean=86.179520 span=70..103 lower=0.9997749 upper=0.0003411206
+seven descent observed=32 mean=17.945520 span=11..25 lower=0.9998664 upper=0.000325948
+seven other observed=66 mean=54.533860 span=42..68 lower=0.9612246 upper=0.05244643
+given totals observed=32 mean=27.066072 span=22..33 lower=0.9698675 upper=0.06213163
+tilt MLE and central 95% [1.78492 0.86491 3.67885] reject from 33
+conditional rejection chances for 1, 1.5, 2.2, 3, 5 [0.03013 0.24664 0.67297 0.91351 0.9978 ]
+061b given 51 observed=9 mean=7.308401 span=3..11 lower=0.8570639 upper=0.2761689
+085a given 16 observed=2 mean=1.016534 span=0..3 lower=0.9594687 upper=0.2625564
+090a given 11 observed=6 mean=3.106556 span=1..5 lower=0.9991552 upper=0.01581107
+091a given 4 observed=2 mean=2.487780 span=1..4 lower=0.4956735 upper=0.8839945
+100b given 7 observed=5 mean=5.080784 span=3..7 lower=0.6812261 upper=0.7464285
+103a given 8 observed=7 mean=7.541864 span=7..8 lower=0.4581361 upper=1
+134a given 1 observed=1 mean=0.524152 span=0..1 lower=1 upper=0.5241517
+origin 0.0 observed=32 mean=26.830547 span=21..33 lower=0.9744633 upper=0.0535929
+origin 0.1 observed=32 mean=26.766517 span=21..32 lower=0.9779582 upper=0.04787059
+origin 0.2 observed=32 mean=26.712768 span=21..32 lower=0.9805576 upper=0.04347605
+origin 0.3 observed=32 mean=26.573510 span=21..32 lower=0.9830779 upper=0.03854777
+origin 0.4 observed=32 mean=27.374981 span=22..33 lower=0.96602 upper=0.07037644
+origin 0.5 observed=32 mean=27.138742 span=22..33 lower=0.9715387 upper=0.06029083
+origin 0.6 observed=32 mean=27.219264 span=22..33 lower=0.9713511 upper=0.06132145
+origin 0.7 observed=32 mean=26.649251 span=21..32 lower=0.9834083 upper=0.03856543
+origin 0.8 observed=32 mean=27.567245 span=22..33 lower=0.9623218 upper=0.07781425
+origin 0.9 observed=32 mean=27.599906 span=22..33 lower=0.9540872 upper=0.0892029
+drop 2014-04-16 all observed=114 mean=83.069020 span=67..99 lower=0.9998887 upper=0.0001730219
+drop 2014-04-24 all observed=116 mean=85.451900 span=69..102 lower=0.999845 upper=0.000237601
+drop 2014-04-29 all observed=114 mean=84.668170 span=69..101 lower=0.9997507 upper=0.0003779806
+drop 2015-03-02 all observed=65 mean=46.173630 span=34..58 lower=0.9988039 upper=0.001953299
+  given observed=23 mean=19.757671 span=16..24 lower=0.9698127 upper=0.08474695
+drop 2015-03-19 all observed=112 mean=82.093580 span=66..98 lower=0.9998394 upper=0.0002479574
+drop 2015-03-26 all observed=100 mean=72.657140 span=58..88 lower=0.9997882 upper=0.0003338734
+  given observed=30 mean=26.049538 span=21..31 lower=0.9464652 upper=0.1050799
+drop 2015-03-31 all observed=101 mean=76.615890 span=61..92 lower=0.9988831 upper=0.001650989
+  given observed=24 mean=21.471735 span=17..26 lower=0.8873176 upper=0.2061691
+drop 2015-04-07 all observed=107 mean=81.464380 span=66..98 lower=0.9990578 upper=0.001385445
+  given observed=27 mean=21.985288 span=17..27 lower=0.9773678 upper=0.05006972
+drop 2016-04-12 all observed=108 mean=81.633800 span=66..98 lower=0.9993198 upper=0.001009945
+  given observed=25 mean=19.524208 span=14..25 lower=0.9818532 upper=0.04026627
+drop 2016-04-24 all observed=115 mean=85.460550 span=69..102 lower=0.9997582 upper=0.0003662593
+drop 2016-05-12 all observed=108 mean=82.507140 span=67..99 lower=0.9989662 upper=0.00151145
+  given observed=31 mean=26.541920 span=21..32 lower=0.9592215 upper=0.08151691
+width 0.5
+all dates observed=116 mean=98.621680 span=84..114 lower=0.9894048 upper=0.01472468
+seven descent observed=32 mean=22.815520 span=16..30 lower=0.9951157 upper=0.0101173
+seven other observed=66 mean=59.861000 span=48..72 lower=0.8651063 upper=0.1734507
+given totals observed=32 mean=28.973573 span=24..34 lower=0.908678 upper=0.1691271
+tilt MLE and central 95% [1.53079 0.68647 3.42007] reject from 34
+conditional rejection chances for 1, 1.5, 2.2, 3, 5 [0.04387 0.26881 0.65993 0.89192 0.99483]
+width 2.0
+all dates observed=116 mean=64.436950 span=50..80 lower=1 upper=3.207182e-10
+seven descent observed=32 mean=11.425058 span=6..18 lower=1 upper=3.019639e-08
+seven other observed=66 mean=42.971508 span=31..55 lower=0.9998186 upper=0.0003098844
+given totals observed=32 mean=24.459832 span=19..30 lower=0.9963761 upper=0.009139826
+tilt MLE and central 95% [2.25764 1.14083 4.42802] reject from 30
+conditional rejection chances for 1, 1.5, 2.2, 3, 5 [0.04412 0.31894 0.76396 0.95476 0.99952]

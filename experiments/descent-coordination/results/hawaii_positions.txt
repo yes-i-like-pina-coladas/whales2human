@@ -1,0 +1,51 @@
+verified S08 minutes 4
+{'all': 2360, 'likely': 715}
+  minute 1706_20170719_004046_861 clip samples 0
+line, prior spacing, unused/front/rear [spacing, upright, third, pass]
+429 3.594 [[np.float64(3.588), 1, 1.0, 1], [np.float64(3.592), 1, 1.0, 1], [np.float64(3.58), 1, 1.0, 1]]
+430 3.806 [[np.float64(3.756), 1, 0.963, 1], [np.float64(3.744), 0, 0.963, 0], [np.float64(3.772), 1, 0.9752, 1]]
+431 3.604 [[np.float64(3.592), 1, 0.9675, 1], [np.float64(3.584), 1, 0.9756, 1], [np.float64(3.634), 1, 0.9472, 0]]
+PAIR 429 430 rank, choices, gain, gap ms, saved
+  table ('other', (96, 168, -0.01368, 322.2, 0.02236))
+  model 0 ('other', (102, 168, -0.01527, 323.48, 0.01853))
+  model 1 ('other', (101, 168, -0.01579, 323.45, 0.01899))
+  model 2 ('other', (101, 168, -0.01571, 323.42, 0.01903))
+  model 3 ('other', (96, 168, -0.01368, 322.2, 0.02236))
+  model 4 ('other', (95, 168, -0.0142, 322.17, 0.02282))
+  model 5 ('other', (95, 168, -0.01393, 322.14, 0.0229))
+  peak 0 ('other', (102, 168, -0.01555, 323.6, 0.01842))
+  peak 1 ('other', (101, 168, -0.01554, 323.7, 0.0184))
+  peak 2 ('other', (102, 168, -0.01599, 323.56, 0.01886))
+  peak 3 ('other', (96, 168, -0.01472, 322.27, 0.02265))
+  peak 4 ('other', (97, 168, -0.01496, 322.24, 0.02253))
+  peak 5 ('other', (94, 167, -0.01364, 322.12, 0.02273))
+  leave one out {'start': 2, 'other': 12}
+  near hydrophone and detector extras ('other', (95, 168, -0.01393, 322.14, 0.0229))
+PAIR 430 431 rank, choices, gain, gap ms, saved
+  table ('top', (3, 167, 0.08074, 247.4, -0.10798))
+  model 0 ('other', (32, 168, 0.0567, 240.28, -0.07496))
+  model 1 ('other', (31, 168, 0.05796, 240.46, -0.07611))
+  model 2 ('other', (31, 168, 0.05857, 240.64, -0.07604))
+  model 3 ('top', (3, 167, 0.08074, 247.4, -0.10798))
+  model 4 ('top', (3, 168, 0.0803, 247.58, -0.10737))
+  model 5 ('top', (2, 168, 0.08095, 247.76, -0.10853))
+  peak 0 ('other', (32, 168, 0.05618, 240.29, -0.07496))
+  peak 1 ('other', (31, 168, 0.0581, 240.46, -0.07611))
+  peak 2 ('other', (31, 168, 0.05836, 240.67, -0.07603))
+  peak 3 ('top', (3, 168, 0.08062, 247.29, -0.10751))
+  peak 4 ('top', (3, 168, 0.08049, 247.28, -0.1074))
+  peak 5 ('top', (2, 168, 0.08111, 247.69, -0.10856))
+  leave one out {'other': 3, 'top': 15, 'start': 1}
+  near hydrophone and detector extras ('top', (2, 168, 0.08095, 247.76, -0.10853))
+  minute 1706_20170719_004746_862 clip samples 0
+line, prior spacing, unused/front/rear [spacing, upright, third, pass]
+524 3.772 [[np.float64(3.806), 1, 0.9375, 0], [np.float64(3.798), 1, 0.9461, 0], [np.float64(3.822), 0, 0.8828, 0]]
+525 3.599 [[np.float64(3.606), 1, 1.0, 1], [np.float64(3.606), 1, 0.9959, 1], [np.float64(3.584), 1, 0.9919, 1]]
+  minute 1706_20170719_013446_862 clip samples 0
+line, prior spacing, unused/front/rear [spacing, upright, third, pass]
+805 4.096 [[np.float64(4.084), 1, 0.9956, 1], [np.float64(4.08), 1, 1.0, 1], [np.float64(4.088), 1, 0.9912, 1]]
+806 3.912 [[np.float64(3.828), 1, 0.3264, 0], [np.float64(3.864), 1, 0.2363, 0], [np.float64(3.848), 1, 0.479, 0]]
+  minute 1706_20170918_202420_615 clip samples 0
+line, prior spacing, unused/front/rear [spacing, upright, third, pass]
+1314 3.3 [[np.float64(3.38), 0, 0.8245, 0], [np.float64(3.392), 0, 0.5447, 0], [np.float64(3.366), 0, 0.5447, 0]]
+1315 3.913 [[np.float64(3.816), 0, 0.5792, 0], [np.float64(3.816), 0, 0.85, 0], [np.float64(3.888), 1, 0.6102, 0]]

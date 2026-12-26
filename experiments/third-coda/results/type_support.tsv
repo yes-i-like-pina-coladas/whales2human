@@ -1,0 +1,9 @@
+role	control	history_s	near	eligible	pairs	both_observed
+wearer	stagger	10	19	0	0	0
+wearer	stagger	30	19	0	0	0
+wearer	offset	10	17	0	0	0
+wearer	offset	30	17	0	0	0
+prior	stagger	10	15	0	0	0
+prior	stagger	30	15	0	0	0
+prior	offset	10	14	0	0	0
+prior	offset	30	14	0	0	0

@@ -1,0 +1,25 @@
+# Can the same short–long pattern arise at another position?
+
+25 December, after the [pace checks](rebound-plan.md). The five wearer repeats all have an earlier decrease and a later increase. The openings get longer each time. Only three of the five total increases exceed 5%. Two do not recover the preceding length. There are three dates and five distinct scenes. The separate previous-participant roster lacks this pattern. The exact counts below are **conditional reference calculations selected after seeing those results**. They are not confirmatory p values. The motivation for checking the marks includes [#435 on overlap](../../theories/failed/overlap-tempo.md).
+
+## Five timings and five opportunities to look elsewhere
+
+Use precisely the five wearer p,x,y triples from the [previous plan](rebound-plan.md). Keep the first qualifying pair on x→y. In each scene form the set of wearer p,x,y triples, each p→x and x→y an eligible `1+1+3` repeat under the same plan. Each triple is a possible location, including the observed one. Use the actual activity of each location. Calculate how often the full duration of y exceeds x and how often the last x is a trough (p>x and y>x). Also count triples where the opening two gaps total more on y than x. Give the observed position's rank for the signed y/x ratio including ties. No wrapping calls around endpoints.
+
+For each filter enumerate the fractions of locations meeting each event. Compute the fraction of combinations meeting each event in all five scenes by multiplying fractions for a uniform position drawn independently per scene, showing product denominators. Repeat for 061b excluded. Also calculate the range over arbitrary couplings of position draws (lower max of zero and sum of probabilities minus number of scenes plus one, upper smallest probability), allowing dependence within each date and requiring independence **only between dates**. This is a deliberately conditional thought experiment, not evidence that phases were randomly assigned. Some locations may be impossible comparisons.
+
+- Use all locations, then just those with a previous drop in duration.
+- Require room for two other starts. At least one adjacent pair of other untied complete calls with distinct labels, same scene, no shared or copy flags with one another, both starting strictly after x ends but before y starts, regardless of spacing. Also require a previous drop in a separate pass.
+- Require a qualified pair with actual near, later overlap or staggered timing in x→y instead. Separately require any of those pairs sharing ≥100 ms (near or later overlap only).
+- Tight comparison. Require room for two starts, previous drop, x duration within 10% of the target and x→y start interval within factor two. Also show the comparison restricted to locations just with the last three conditions (no requirement for two other starts).
+- Keep the size, in each scene, of the set of positions meeting the filter and the number of scenes with a movable marker. If a location cannot move, report it as such. Show the previous-drop rate before conditioning on it. Do not treat the number of possible assignments as a number of field observations.
+
+## Could requiring room after x alone select a shorter x?
+
+Leave the timing and activity of each case fixed. Transplant the **three lengths** of every eligible local triple to the actual observed p,x,y starts. Require the p end strictly before x starts, x end strictly before the chosen A begins (hence also before y), and the y end before or at tag release. This is only a duration/slot calculation. Preserve serial changes and any shared rhythm within each donor triple. Do not synthesize sound, move starts or claim to reconstruct eligibility, other cues or acoustic detection. Show the same fractions for the positions that fit. Report room after the actual earlier x, and the number of observed intervening starts, distinct other labels and intervening timings.
+
+## Limits of the ordering
+
+Use exact reconstructed full durations, and first-two-gap durations independently. Show the largest per-mark error allowing the signs of both changes to be guaranteed. Each duration from start through last mark (or third mark) can err by twice the per-mark error. A strict difference ≥0 becomes ambiguous at equality, so require a difference strictly above four times that error for a strict sign. Use 0.5, 1, 2, 5 and 10 ms. For the near pair a possible onset error at each end also affects the <150 ms cutoff, ordering and ≥100 ms overlap. Require the extreme orders and shared duration under independent mark errors to qualify. Include the order of x ending before A starts and B starting before y. Preserve labels throughout. No uncertainty on these recordings is thereby estimated.
+
+As a check, separately rebuild eligible transitions, cue labels, all near row numbers and the scene-position fractions with decimal arithmetic from the original CSV and attachment bounds. Preserve any disagreement. No new assay of whale behavior.

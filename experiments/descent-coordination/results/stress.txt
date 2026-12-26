@@ -1,0 +1,28 @@
+rigid ±0.25 wrap=True shared=False all observed=116 mean=103.808345 span=88..119 lower=0.9437673 upper=0.07198653
+  given totals observed=32 mean=28.691403 span=24..34 lower=0.9279033 upper=0.1409483
+rigid ±0.5 wrap=True shared=False all observed=116 mean=94.292417 span=74..115 lower=0.9836636 upper=0.02067853
+  given totals observed=32 mean=27.926554 span=22..34 lower=0.9332774 upper=0.1216546
+rigid ±1 wrap=True shared=False all observed=116 mean=73.901523 span=55..95 lower=0.9999557 upper=6.410785e-05
+  given totals observed=32 mean=25.519903 span=19..32 lower=0.9783458 upper=0.04281437
+rigid ±0.5 wrap=False shared=False all observed=116 mean=93.427900 span=74..114 lower=0.9864689 upper=0.01722517
+  given totals observed=32 mean=27.656697 span=22..34 lower=0.9414915 upper=0.1075732
+rigid ±0.5 wrap=True shared=True all observed=116 mean=94.292417 span=75..113 lower=0.9920741 upper=0.01119583
+  given totals observed=32 mean=31.604090 span=29..34 lower=0.7437174 upper=0.5657546
+allowed rotation fraction across cells min/median/mean [0.2034  1.      0.98928]
+condition on ≥1.0ms all observed=116 mean=84.698469 span=69..101 lower=0.9998908 upper=0.0001689322
+  given totals observed=32 mean=26.925162 span=21..33 lower=0.9730901 upper=0.05630757
+allowed rotation fraction across cells min/median/mean [0.11108 1.      0.9276 ]
+condition on ≥10.0ms all observed=95 mean=62.229484 span=49..76 lower=0.9999957 upper=7.657746e-06
+  given totals observed=26 mean=21.366220 span=17..26 lower=0.9801397 upper=0.04786901
+strong audio all observed=113 mean=85.347200 span=69..102 lower=0.9994729 upper=0.0007811628
+  given totals observed=31 mean=26.453364 span=21..32 lower=0.9617661 upper=0.07706526
+wearer pulses all observed=101 mean=82.059280 span=66..98 lower=0.9898802 upper=0.01370334
+  given totals observed=30 mean=25.589502 span=20..31 lower=0.9591569 upper=0.08203054
+either direction all observed=97 mean=80.978080 span=65..97 lower=0.9768248 upper=0.03041677
+  given totals observed=29 mean=24.569954 span=19..30 lower=0.9638417 upper=0.07520294
+stereo all observed=99 mean=81.581990 span=66..98 lower=0.9845271 upper=0.02064783
+  given totals observed=29 mean=24.467828 span=19..30 lower=0.969571 upper=0.06578486
+drop 133a all observed=109 mean=83.599330 span=68..100 lower=0.9988602 upper=0.001657768
+  given totals observed=32 mean=27.066072 span=22..33 lower=0.9698675 upper=0.06213163
+drop 133a/134a all observed=108 mean=82.507140 span=67..99 lower=0.9989662 upper=0.00151145
+  no seven-date comparison

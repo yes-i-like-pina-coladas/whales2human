@@ -1,0 +1,5 @@
+earlier	later	frame_correction	frames	exact_fraction	worst_diff_int32
+171	172	-1	61747	1.000000	0
+172	173	1	194431	1.000000	0
+174	175	0	144265	1.000000	0
+175	176	-1	208543	1.000000	0

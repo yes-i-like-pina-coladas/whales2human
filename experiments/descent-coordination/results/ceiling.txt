@@ -1,0 +1,16 @@
+band 0.05
+scorable, groups 27 6
+gain, actual-placement ceiling, fixed-library maximum, any-placement ceiling [0.0006483 0.0120834 0.004579  0.0196749]
+actual gain, min omission, tail 0.0006483 0.000198 0.2083 three checks False
+uniform 27 gain, min omission, tail 0.0027318 0.0019924 0.0006 three checks False
+uniform 16 gain, min omission, tail 0.0014344 -2.31e-05 0.0411 three checks False
+double 27 gain, min omission, tail 0.0032964 0.002422 0.0001 three checks False
+double 17 gain, min omission, tail 0.0034539 0.0024678 0.0001 three checks False
+band 0.15
+scorable, groups 27 6
+gain, actual-placement ceiling, fixed-library maximum, any-placement ceiling [0.0007525 0.0349634 0.0081405 0.0546013]
+actual gain, min omission, tail 0.0007525 -0.0031725 0.3292 three checks False
+uniform 27 gain, min omission, tail 0.013523 0.0089549 0.0001 three checks True
+uniform 16 gain, min omission, tail 0.0055084 0.0037379 0.0006 three checks False
+double 27 gain, min omission, tail 0.0089951 0.0048809 0.0001 three checks False
+double 17 gain, min omission, tail 0.0058511 0.0029926 0.0004 three checks False

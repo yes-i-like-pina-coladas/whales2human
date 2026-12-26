@@ -1,0 +1,9 @@
+role	control	arm	windows	scenes	dates	known	known_scenes	known_dates	distinct_C	unlisted	boundary	tied	partial	off	click3_4	click5	click6	click7plus	next_from_B	next_from_cutoff	count_A	count_B	count_either	count_neither	shape_A	shape_B	shape_either
+wearer	stagger	near	19	14	8	5	4	3	5	14	0	0	0	0	0	4	0	1	0	0	4	2	4	1	2	1	2
+wearer	stagger	stagger	20	15	4	5	5	1	5	15	0	0	0	0	0	3	1	1	0	1	3	3	4	1	1	2	3
+wearer	offset	near	17	13	8	5	4	3	5	12	0	0	0	0	0	4	0	1	0	0	4	2	4	1	2	1	2
+wearer	offset	offset	22	16	6	4	4	2	4	18	0	0	0	0	0	4	0	0	2	2	3	3	4	0	1	2	3
+prior	stagger	near	15	12	7	7	6	4	7	8	0	0	0	0	0	5	0	2	2	2	4	4	5	2	3	2	4
+prior	stagger	stagger	18	13	3	5	4	1	5	12	0	0	1	0	0	4	1	0	2	2	4	2	5	0	0	2	2
+prior	offset	near	14	11	6	7	6	3	7	7	0	0	0	0	1	5	0	1	3	3	4	3	5	2	4	2	5
+prior	offset	offset	24	16	6	8	7	3	8	16	0	0	0	0	0	8	0	0	5	5	5	5	6	2	3	5	6

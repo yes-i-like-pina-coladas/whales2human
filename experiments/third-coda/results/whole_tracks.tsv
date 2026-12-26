@@ -1,0 +1,3 @@
+from_track	to_track	n_source	n_target	shift_fit	max_matches	rounded_max	source_minus_target_db	reaches_60	eligible
+128	141	185	63	35	37	37	0.200000	0	0
+141	128	63	185	35	2	1	-0.200000	0	0

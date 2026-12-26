@@ -1,0 +1,9 @@
+subset	sign	supported	n	median_us	max_us	le100	le250	le500	le1000	peak_tol_us	ref_both	same_partner	both_and_same
+current	1	1	8	34.500000	242	6	8	8	8	500	0	8	0
+current	1	1	8	34.500000	242	6	8	8	8	1000	0	8	0
+current	-1	0	8	22085.500000	22338	0	0	0	0	500	0	0	0
+current	-1	0	8	22085.500000	22338	0	0	0	0	1000	0	0	0
+prior	1	1	19	105	757	8	15	17	19	500	0	17	0
+prior	1	1	19	105	757	8	15	17	19	1000	0	19	0
+prior	-1	0	19	22348	23143	0	0	0	0	500	0	0	0
+prior	-1	0	19	22348	23143	0	0	0	0	1000	0	0	0

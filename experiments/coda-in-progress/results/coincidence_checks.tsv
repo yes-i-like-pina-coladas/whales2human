@@ -1,0 +1,13 @@
+panel	rule	n	tags	dates	agree	order	within5	C1	B1	first_lt0	new_lt0	first_lt50	new_lt50	first_lt100	new_lt100	first_lt150	new_lt150	first_lt200	new_lt200	cue_1	cue_5	cue_7.5	cross_1	cross_5	cross_7.5	within_1	within_5	within_7.5
+entry	all	10	1	090a=10	10	10	10	1	0	0	0	1	0	4	0	5	0	6	0	0	0	0	0	0	0	0	0	0
+entry	within5	10	1	090a=10	10	10	10	1	0	0	0	1	0	4	0	5	0	6	0	0	0	0	0	0	0	0	0	0
+entry	whole	8	1	090a=8	8	8	8	0	0	0	0	1	0	3	0	4	0	5	0	0	0	0	0	0	0	0	0	0
+entry	tested	10	1	090a=10	10	10	10	1	0	0	0	1	0	4	0	5	0	6	0	0	0	0	0	0	0	0	0	0
+inside	all	14	1	090a=14	14	14	14	0	0	0	0	0	0	6	0	11	0	13	0	0	0	0	0	0	0	0	0	0
+inside	within5	14	1	090a=14	14	14	14	0	0	0	0	0	0	6	0	11	0	13	0	0	0	0	0	0	0	0	0	0
+inside	whole	14	1	090a=14	14	14	14	0	0	0	0	0	0	6	0	11	0	13	0	0	0	0	0	0	0	0	0	0
+inside	tested	14	1	090a=14	14	14	14	0	0	0	0	0	0	6	0	11	0	13	0	0	0	0	0	0	0	0	0	0
+opening	all	5	1	090a=5	5	5	5	0	0	0	0	0	0	0	0	1	0	2	0	0	0	0	0	0	0	0	0	0
+opening	within5	5	1	090a=5	5	5	5	0	0	0	0	0	0	0	0	1	0	2	0	0	0	0	0	0	0	0	0	0
+opening	whole	4	1	090a=4	4	4	4	0	0	0	0	0	0	0	0	1	0	2	0	0	0	0	0	0	0	0	0	0
+opening	tested	5	1	090a=5	5	5	5	0	0	0	0	0	0	0	0	1	0	2	0	0	0	0	0	0	0	0	0	0

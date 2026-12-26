@@ -1,0 +1,52 @@
+S07-others 061b 39 40 marks 13 2 ms 12.053 flag False within 2 ms False fit [ 0.0124 -0.0011  0.0055]
+S07-others 061b 48 49 marks 14 2 ms 14.21 flag False within 2 ms False fit [0.0018 0.0029 0.0023]
+S07-others 061b 111 110 marks 2 3 ms 3.185 flag True within 2 ms False fit [0.8566 0.8523 0.8544]
+S07-others 061b 121 120 marks 14 4 ms 11.9 flag False within 2 ms False fit [-0.0051 -0.0044 -0.0047]
+S07-others 061b 130 129 marks 2 14 ms 13.075 flag False within 2 ms False fit [-0.0116 -0.0052 -0.0082]
+S07-others 061b 140 141 marks 4 1 ms 9.425 flag True within 2 ms False fit [0.8958 0.8924 0.8941]
+S07-others 061b 218 219 marks 6 2 ms 2.907 flag True within 2 ms False fit [0.3873 0.4636 0.426 ]
+S07-others {'possible': 7, 'scored': 7, 'near peak': 0}
+S07-others flagged n 3 ≥.8 2 ≥.9 0
+S07-others other n 4 ≥.8 0 ≥.9 0
+S07-strict 061b 39 40 marks 13 2 ms 12.053 flag False within 2 ms False fit [ 0.0124 -0.0011  0.0055]
+S07-strict 061b 48 49 marks 14 2 ms 14.21 flag False within 2 ms False fit [0.0018 0.0029 0.0023]
+S07-strict 061b 111 110 marks 2 3 ms 3.185 flag True within 2 ms False fit [0.8566 0.8523 0.8544]
+S07-strict 061b 121 120 marks 14 4 ms 11.9 flag False within 2 ms False fit [-0.0051 -0.0044 -0.0047]
+S07-strict 061b 130 129 marks 2 14 ms 13.075 flag False within 2 ms False fit [-0.0116 -0.0052 -0.0082]
+S07-strict 061b 140 141 marks 4 1 ms 9.425 flag True within 2 ms False fit [0.8958 0.8924 0.8941]
+S07-strict 061b 218 219 marks 6 2 ms 2.907 flag True within 2 ms False fit [0.3873 0.4636 0.426 ]
+S07-strict {'possible': 7, 'scored': 7, 'near peak': 0}
+S07-strict flagged n 3 ≥.8 2 ≥.9 0
+S07-strict other n 4 ≥.8 0 ≥.9 0
+S04 cohort {'files': 30, 'available': 847, 'kept': 399, 'file exclusions': 5, 'file exclusion rows': 205, 'unknown files': 8, 'unknown rows': 243} views 17
+S04 sw140a_Coda_2 4 5 marks 1 5 ms 12.097 flag False within 2 ms False fit [0.0032 0.0032]
+S04 sw140a_Coda_2 7 8 marks 2 5 ms 15.209 flag False within 2 ms False fit [0.4529 0.4529]
+S04 sw140a_Coda_2 17 18 marks 4 5 ms 6.57 flag True within 2 ms False fit [0.9594 0.9594]
+S04 sw140b_Coda_11 34 35 marks 6 4 ms 5.232 flag False within 2 ms False fit [0.3041 0.3041]
+S04 sw140b_Coda_13 10 11 marks 1 2 ms 8.175 flag False within 2 ms False fit [0.0529 0.0529]
+S04 sw140b_Coda_13 12 13 marks 1 2 ms 15.863 flag False within 2 ms False fit [0.0733 0.0733]
+S04 sw140b_Coda_13 19 20 marks 2 5 ms 14.938 flag False within 2 ms False fit [0.0517 0.0517]
+S04 sw140b_Coda_25 16 17 marks 6 4 ms 11.409 flag False within 2 ms False fit [-0.1163 -0.1163]
+S04 sw140b_Coda_25 25 26 marks 2 3 ms 4.73 flag False within 2 ms False fit [0.4538 0.4538]
+S04 sw140b_Coda_25 51 50 marks 2 5 ms 13.978 flag False within 2 ms False fit [-0.0013 -0.0013]
+S04 sw140b_Coda_25 54 53 marks 1 4 ms 10.081 flag True within 2 ms False fit [0. 0.]
+S04 {'possible': 11, 'scored': 11, 'near peak': 0}
+S04 flagged n 2 ≥.8 1 ≥.9 1
+S04 other n 9 ≥.8 0 ≥.9 0
+S04 inside each view {'near': 8, 'eligible': 8, 'shape': 3}
+May 140 8 1 expected 0.826 gain 0.00182
+May 143 0 0 expected 0 gain None
+Additional tags, same dates can duplicate. Rows, W/O known IPI, near, any/first flags
+078b 14 [np.int64(9), np.int64(5)] 0 0 0
+078c 58 [np.int64(22), np.int64(36)] 4 0 0
+090b 295 [np.int64(40), np.int64(255)] 1 0 0
+091b 128 [np.int64(54), np.int64(74)] 7 1 0
+100a 47 [np.int64(25), np.int64(22)] 0 0 0
+106b 68 [np.int64(35), np.int64(33)] 7 1 0
+114a 1 [np.int64(1), 0] 0 0 0
+119b 94 [np.int64(54), np.int64(38)] 1 0 0
+S19A conditional flags on wearer-to-other path only. First, later, any.
+0.00035 133a 7 [1 5 6] [0.2404 0.4424 0.6829]
+0.00035 except 133a 107 [2 7 9] [0.9245 5.7908 6.6303]
+0.00015 133a 7 [1 5 6] [0.0895 0.1917 0.2812]
+0.00015 except 133a 107 [2 6 8] [0.3892 2.4974 2.87  ]

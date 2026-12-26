@@ -67,6 +67,8 @@ Of 318 pages picked by topic and title and read in full, 303 ask the question at
 - **Clocks and lists.** Seconds of clock error turn signs. One click may be listed for both whales. A call that is not listed is not silence.
 - **One date carries the result.** Leave out the largest date and the strongest whale together.
 
+A [third-listener check](../failed/third-listener.md) adds an example outside the original review. In a Norwegian foraging trio an apparent contrast after two overlapping buzzes was already visible before the pair. In the separate Dominica coda test most vocal comparisons came from one date.
+
 ## What would settle it
 
 Sound and movement of two whales of one group, on new days. If one call in five makes the listener briefly move much more, a test needs **12 days with at least 10 calls after a silence, or 19 days with at least 5**, for an 80% chance, which is about 40 days of recording, and these are still lower bounds ([T-1331](../../experiments/listener-days/README.md)). A silence there means 21 s without any marked coda, the listener's own included. A full reaction to 1 coda in 5 asks for 20 to 24 new days ([T-1816](../failed/heard-codas-next-move.md)).

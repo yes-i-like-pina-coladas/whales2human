@@ -1,0 +1,5 @@
+clock	test	n	hit	m10	m5	p5	p10
+constant	earlier	6	5	0	0	0	0
+constant	later	8	0	8	0	0	0
+linear	earlier	6	6	0	0	0	0
+linear	later	8	0	8	0	0	0

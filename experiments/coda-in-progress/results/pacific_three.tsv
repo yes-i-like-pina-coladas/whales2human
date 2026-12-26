@@ -1,0 +1,13 @@
+set	band	index	rows	marks	ordered	first_after_ms	apart_ms	within_150	remaining_ms	max_ms
+spare	main	0	1	0	0					""
+spare	main	1	1	0	0					""
+spare	main	2	1	0	0					""
+first	main	0	1	0	0					""
+first	main	1	1	0	0					""
+first	main	2	1	0	0					""
+spare	other	0	0	0	0					""
+spare	other	1	0	0	0					""
+spare	other	2	0	0	0					""
+first	other	0	0	0	0					""
+first	other	1	0	0	0					""
+first	other	2	0	0	0					""

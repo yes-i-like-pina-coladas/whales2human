@@ -1,0 +1,78 @@
+S07 pairs. All nonwearer marks up to 16 ms after a wearer mark
+42 43 (wear click, other click, ms) [(1, 1, 3.1)]
+93 92 (wear click, other click, ms) [(4, 4, 10.147)]
+137 136 (wear click, other click, ms) [(4, 3, 9.375)]
+190 189 (wear click, other click, ms) [(3, 3, 6.279)]
+down 72 71
+  shift of loud peaks us [-50. -50. -50. -50. -50.]
+  shift of weak peaks us [-142. -142. -142. -142.]
+  weak peaks in ±0.35 ms relative to ±2 ms dB [0. 0. 0. 0.]
+  relative dB near multiples 1-5 of median wearer IPI (±0.35 ms)
+   [ -5.7 -11.9 -16.6 -20.9 -26.4]
+   [ -6.8 -12.8 -17.8 -21.4 -25.4]
+   [ -6.6 -12.7 -17.8 -22.4 -26.2]
+   [ -7.1 -13.6 -18.8 -23.5 -27.6]
+   [ -7.  -13.2 -17.6 -21.6 -25.6]
+down 137 136
+  shift of loud peaks us [ 17. -67. -67. -58. -58.]
+  shift of weak peaks us [-233. -150. -150.]
+  weak peaks in ±0.35 ms relative to ±2 ms dB [0. 0. 0.]
+  relative dB near multiples 1-5 of median wearer IPI (±0.35 ms)
+   [ -5.2 -10.1 -14.9 -19.  -24. ]
+   [ -6.3 -11.9 -17.9 -22.2 -25.7]
+   [ -6.1 -11.8 -18.  -21.9 -25.1]
+   [ -5.9 -10.7 -16.5 -21.  -24.5]
+   [ -5.7 -10.3 -15.7 -19.5 -22.8]
+down 143 142
+  shift of loud peaks us [-25. -25. -25. -25. -33.]
+  shift of weak peaks us [1825. 1800. -133.]
+  weak peaks in ±0.35 ms relative to ±2 ms dB [-1.3 -0.6  0. ]
+  relative dB near multiples 1-5 of median wearer IPI (±0.35 ms)
+   [ -5.9 -12.  -17.5 -23.2 -28.8]
+   [ -5.4 -12.2 -17.8 -23.5 -27.1]
+   [ -6.  -12.4 -18.4 -23.6 -28.2]
+   [ -6.1 -12.6 -18.8 -23.  -26.9]
+   [ -6.2 -12.5 -18.3 -22.5 -27. ]
+target fourth loud click. samples after measured peak 1132 ms 9.4333
+held out, peak shift us, dB, relative dB, corr, residual energy fraction
+projection on each weak pulse [raw, waveform residual, spatial residual]
+1 -225.0 -20.8317 -14.8962 0.8941 0.2085 [[0.30449, 0.10751, 0.02443], [0.35237, 0.11106, 0.02533]]
+2 -141.6667 -22.7205 -17.9351 0.9613 0.0808 [[0.31768, 0.04937, 0.01459], [0.34486, 0.06045, 0.0141]]
+3 -208.3333 -23.5125 -18.0455 0.9721 0.1112 [[0.26112, 0.06848, 0.01606], [0.26336, 0.07046, 0.01729]]
+4 -150.0 -22.5171 -16.4893 0.979 0.0416 [[0.3138, 0.0441, 0.01976], [0.32487, 0.05005, 0.01973]]
+5 -208.3333 -21.2609 -15.692 0.9575 0.1113 [[0.38417, 0.1287, 0.02221], [0.40546, 0.13592, 0.01878]]
+controls (template transfer, none vs native, -24, -30, -36 dBFS)
+reference 95% across isolated cases (pooled single templates) [0.40169 0.11809 0.02841]
+percentile each template [[0.7867 0.6267 0.7567]
+ [0.81   0.6867 0.7567]]
+max-over-templates percentile against control maxima [0.78   0.6533 0.68  ]
+all 150 loud clicks, two templates each
+none of 300 above threshold [15 15 15]
+native of 300 above threshold [ 44 300 296]
+-24 of 300 above threshold [ 91 300 300]
+-30 of 300 above threshold [ 35 270 285]
+-36 of 300 above threshold [ 16  46 128]
+ascent 35 loud clicks, two templates each
+none of 70 above threshold [ 0  0 10]
+native of 70 above threshold [ 2 70 67]
+-24 of 70 above threshold [19 70 70]
+-30 of 70 above threshold [ 0 65 65]
+-36 of 70 above threshold [ 0  1 47]
+descent 65 loud clicks, two templates each
+none of 130 above threshold [15 15  2]
+native of 130 above threshold [ 40 130 129]
+-24 of 130 above threshold [ 65 130 130]
+-30 of 130 above threshold [ 35 109 123]
+-36 of 130 above threshold [16 42 43]
+surface 50 loud clicks, two templates each
+none of 100 above threshold [0 0 3]
+native of 100 above threshold [  2 100 100]
+-24 of 100 above threshold [  7 100 100]
+-30 of 100 above threshold [ 0 96 97]
+-36 of 100 above threshold [ 0  3 38]
+same-coda 4 loud clicks, two templates each
+none of 8 above threshold [1 2 0]
+native of 8 above threshold [3 8 8]
+-24 of 8 above threshold [4 8 8]
+-30 of 8 above threshold [3 7 8]
+-36 of 8 above threshold [0 5 1]

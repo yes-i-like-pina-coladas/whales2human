@@ -1,0 +1,17 @@
+set	band	shift	total	hit	edge	clipped	level	similarity	disagreement	direction	rows	good	choices	passing	all_order	entries	main
+spare	main	0	196	188	0	0	0	2	5	1	32	32	105	88	82	14	7
+spare	main	-90	196	2	1	0	148	16	8	21	32	0	105	0	0	0	0
+spare	main	-60	196	5	0	0	151	10	9	21	32	0	105	0	0	0	0
+spare	main	-35	196	3	0	0	151	12	11	19	32	0	105	0	0	0	0
+spare	main	35	196	3	0	0	152	9	12	20	32	0	105	0	0	0	0
+spare	main	60	196	5	1	0	144	11	8	27	32	0	105	0	0	0	0
+spare	main	90	196	3	1	0	155	10	12	15	32	0	105	0	0	0	0
+first	main	0	196	191	0	0	0	1	4	0	32	32	105	102	97	18	8
+first	main	-90	196	5	1	0	141	13	11	25	32	0	105	0	0	0	0
+first	main	-60	196	5	0	0	153	12	6	20	32	0	105	0	0	0	0
+first	main	-35	196	3	0	0	149	17	14	13	32	0	105	0	0	0	0
+first	main	35	196	2	0	0	147	14	10	23	32	0	105	0	0	0	0
+first	main	60	196	5	1	0	141	19	8	22	32	0	105	0	0	0	0
+first	main	90	196	3	1	0	154	11	12	15	32	0	105	0	0	0	0
+spare	other	0	196	166	0	0	11	10	6	3	32	26	105	48	46	8	3
+first	other	0	196	166	0	0	10	12	3	5	32	25	105	55	50	9	3

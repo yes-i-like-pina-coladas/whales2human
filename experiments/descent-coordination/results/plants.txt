@@ -1,0 +1,57 @@
+Donor pairs 94 clear 39 distinct inputs 50
+  sw061b001_3872 6 clear 4
+  sw061b001_4333 4 clear 4
+  sw061b001_513 36 clear 11
+  sw061b001_7071 19 clear 13
+  sw061b001_7223 29 clear 7
+scope family gain N measured A-exact B-exact level-exact A-pass copy accepted correct
+all two native 600 559 548 207 344 344 33 114 114
+clear two native 248 218 218 97 148 218 12 94 94
+descent two native 253 212 212 104 224 122 12 33 33
+ascent two native 312 312 301 99 85 199 17 77 77
+surface two native 35 35 35 4 35 23 4 4 4
+gate 94 248 0.379 conditional MC 95% 0.3184 0.4426 miss
+  by recording [('sw061b001_3872', 4, 23), ('sw061b001_4333', 0, 28), ('sw061b001_513', 13, 73), ('sw061b001_7071', 77, 86), ('sw061b001_7223', 0, 38)]
+all two equal 600 531 519 210 95 314 32 113 113
+clear two equal 248 206 206 98 30 206 11 95 95
+descent two equal 253 184 184 104 38 91 11 31 31
+ascent two equal 312 312 300 101 51 200 17 77 77
+surface two equal 35 35 35 5 6 23 4 5 5
+gate 95 248 0.3831 conditional MC 95% 0.3223 0.4467 miss
+  by recording [('sw061b001_3872', 5, 23), ('sw061b001_4333', 0, 28), ('sw061b001_513', 13, 73), ('sw061b001_7071', 77, 86), ('sw061b001_7223', 0, 38)]
+all single native 600 567 0 0 0 39 31 0 0
+descent single native 253 221 0 0 0 27 11 0 0
+ascent single native 312 311 0 0 0 11 17 0 0
+surface single native 35 35 0 0 0 1 3 0 0
+gate 0 600 0.0 conditional MC 95% 0.0 0.0061 pass
+  by recording [('sw061b001_3872', 0, 35), ('sw061b001_4333', 0, 28), ('sw061b001_513', 0, 225), ('sw061b001_7071', 0, 132), ('sw061b001_7223', 0, 180)]
+all single equal 600 570 0 0 0 43 31 0 0
+descent single equal 253 223 0 0 0 24 12 0 0
+ascent single equal 312 312 0 0 0 16 16 0 0
+surface single equal 35 35 0 0 0 3 3 0 0
+gate 0 600 0.0 conditional MC 95% 0.0 0.0061 pass
+  by recording [('sw061b001_3872', 0, 35), ('sw061b001_4333', 0, 28), ('sw061b001_513', 0, 225), ('sw061b001_7071', 0, 132), ('sw061b001_7223', 0, 180)]
+all echo native 600 521 0 0 0 392 600 0 0
+descent echo native 253 178 0 0 0 131 253 0 0
+ascent echo native 312 312 0 0 0 234 312 0 0
+surface echo native 35 31 0 0 0 27 35 0 0
+gate 0 600 0.0 conditional MC 95% 0.0 0.0061 pass
+  by recording [('sw061b001_3872', 0, 35), ('sw061b001_4333', 0, 28), ('sw061b001_513', 0, 225), ('sw061b001_7071', 0, 132), ('sw061b001_7223', 0, 180)]
+all echo equal 600 530 0 0 0 405 600 0 0
+descent echo equal 253 185 0 0 0 138 253 0 0
+ascent echo equal 312 312 0 0 0 239 312 0 0
+surface echo equal 35 33 0 0 0 28 35 0 0
+gate 0 600 0.0 conditional MC 95% 0.0 0.0061 pass
+  by recording [('sw061b001_3872', 0, 35), ('sw061b001_4333', 0, 28), ('sw061b001_513', 0, 225), ('sw061b001_7071', 0, 132), ('sw061b001_7223', 0, 180)]
+all partial native 600 518 0 0 0 394 600 0 0
+descent partial native 253 177 0 0 0 132 253 0 0
+ascent partial native 312 311 0 0 0 236 312 0 0
+surface partial native 35 30 0 0 0 26 35 0 0
+gate 0 600 0.0 conditional MC 95% 0.0 0.0061 pass
+  by recording [('sw061b001_3872', 0, 35), ('sw061b001_4333', 0, 28), ('sw061b001_513', 0, 225), ('sw061b001_7071', 0, 132), ('sw061b001_7223', 0, 180)]
+all partial equal 600 533 0 0 0 408 600 0 0
+descent partial equal 253 186 0 0 0 138 253 0 0
+ascent partial equal 312 312 0 0 0 241 312 0 0
+surface partial equal 35 35 0 0 0 29 35 0 0
+gate 0 600 0.0 conditional MC 95% 0.0 0.0061 pass
+  by recording [('sw061b001_3872', 0, 35), ('sw061b001_4333', 0, 28), ('sw061b001_513', 0, 225), ('sw061b001_7071', 0, 132), ('sw061b001_7223', 0, 180)]

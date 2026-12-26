@@ -1,0 +1,5 @@
+file	window	within	across	balanced	equal_or_larger	runs	run_preserving	equal_or_larger_given_runs
+sw140a_Coda_15	short	0.624663	0.519454	3432	52	14	2	2
+sw140a_Coda_15	long	0.545050	0.394719	3432	10	14	2	2
+sw140b_Coda_25	short	0.781427	0.459571	252	2	6	72	2
+sw140b_Coda_25	long	0.753421	0.410394	252	2	6	72	2

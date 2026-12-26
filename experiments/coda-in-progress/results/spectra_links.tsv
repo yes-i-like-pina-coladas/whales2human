@@ -1,0 +1,43 @@
+link	what	role	reason	slots	distinct
+strict	step	C	indices	2	2
+strict	step	C	linked	91	91
+strict	step	C	name	8	8
+strict	step	C	no metadata	1	1
+strict	step	control	indices	2	2
+strict	step	control	linked	369	243
+strict	step	control	name	32	15
+strict	step	control	no metadata	1	1
+strict	step	set	C with control	91	""
+strict	step	set	no C no control	8	""
+strict	step	set	no C with control	3	""
+strict	label	C	indices	2	2
+strict	label	C	linked	91	91
+strict	label	C	name	8	8
+strict	label	C	no metadata	1	1
+strict	label	control	indices	2	2
+strict	label	control	linked	369	243
+strict	label	control	name	32	15
+strict	label	control	no metadata	1	1
+strict	label	set	C with control	91	""
+strict	label	set	no C no control	8	""
+strict	label	set	no C with control	3	""
+ignore_name	step	C	indices	2	2
+ignore_name	step	C	linked	98	98
+ignore_name	step	C	linked without a next mark	1	1
+ignore_name	step	C	no metadata	1	1
+ignore_name	step	control	indices	5	3
+ignore_name	step	control	linked	397	256
+ignore_name	step	control	linked without a next mark	1	1
+ignore_name	step	control	no metadata	1	1
+ignore_name	step	set	C with control	98	""
+ignore_name	step	set	no C with control	4	""
+ignore_name	label	C	indices	2	2
+ignore_name	label	C	linked	98	98
+ignore_name	label	C	linked without a next mark	1	1
+ignore_name	label	C	no metadata	1	1
+ignore_name	label	control	indices	5	3
+ignore_name	label	control	linked	397	256
+ignore_name	label	control	linked without a next mark	1	1
+ignore_name	label	control	no metadata	1	1
+ignore_name	label	set	C with control	98	""
+ignore_name	label	set	no C with control	4	""

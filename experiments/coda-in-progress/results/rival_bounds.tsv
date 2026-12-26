@@ -1,0 +1,5 @@
+set	band	rows	marks	ordered	near	first	later	below_100	excludes_50
+spare	main	1	0						""
+first	main	1	1	1	1	181.61947066	81.83690704	18.16309296	0
+spare	other	0	0						""
+first	other	0	0						""

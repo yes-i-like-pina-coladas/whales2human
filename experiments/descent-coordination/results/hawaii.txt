@@ -1,0 +1,20 @@
+verified S08 minutes 4
+{'all': 2360, 'likely': 715}
+strict False solo False guard 1000 646 {1: 627, 2: 17, 3: 2}
+strict False solo False guard 2000 646 {1: 632, 2: 13, 3: 1}
+strict True solo False guard 1000 428 {1: 417, 2: 10, 3: 1}
+selected [((417, 418), '2017-07-19'), ((420, 422), '2017-07-19'), ((426, 428), '2017-07-19'), ((429, 430), '2017-07-19'), ((429, 430, 431), '2017-07-19'), ((460, 461), '2017-07-19'), ((485, 486), '2017-07-19'), ((490, 491), '2017-07-19'), ((524, 525), '2017-07-19'), ((805, 806), '2017-07-19'), ((1314, 1315), '2017-09-18')]
+  lines, onset ms, status, better, choices, gain, longest ms, saved 429 430 111.5 other (96, 168, -0.01368, 322.2, 0.02236)
+  lines, onset ms, status, better, choices, gain, longest ms, saved 430 431 99.0 top (3, 167, 0.08074, 247.4, -0.10798)
+  lines, onset ms, status, better, choices, gain, longest ms, saved 524 525 1160.1 start None
+  lines, onset ms, status, better, choices, gain, longest ms, saved 805 806 573.4 start None
+  lines, onset ms, status, better, choices, gain, longest ms, saved 1314 1315 1060.7 start None
+unique edges of selected sets 12 {'start': 10, 'other': 1, 'top': 1}
+strict True solo False guard 2000 428 {1: 421, 2: 7}
+strict True solo True guard 1000 335 {1: 332, 2: 3}
+selected [((524, 525), '2017-07-19'), ((805, 806), '2017-07-19'), ((1314, 1315), '2017-09-18')]
+  lines, onset ms, status, better, choices, gain, longest ms, saved 524 525 1160.1 start None
+  lines, onset ms, status, better, choices, gain, longest ms, saved 805 806 573.4 start None
+  lines, onset ms, status, better, choices, gain, longest ms, saved 1314 1315 1060.7 start None
+unique edges of selected sets 3 {'start': 3}
+strict True solo True guard 2000 335 {1: 332, 2: 3}

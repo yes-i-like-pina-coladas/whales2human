@@ -1,0 +1,21 @@
+scored	panel	C	B	C_clip	B_clip	k	base_diff_us	base_C_prior	base_C_next	base_B_cue	alt_diff_us	alt_C_prior	alt_C_next	alt_B_cue	noveto_diff_us	noveto_C_prior	noveto_C_next	noveto_B_cue	separate	supported
+1	entry	79	80	1271	1283	2	2.60416667	ok	ok	ok	2.60416667	ok	ok	ok	2.60416667	ok	ok	ok	0	0
+0	entry	86	87	1287	1290	3	8.59375000	ok	ok	ok	9.63541667	ok	ok	ok	8.59375000	ok	ok	ok	1	1
+1	entry	114	115	1303	1328	2	-21.35416667	ok	ok	ok	-18.35937500	ok	ok	ok	-21.35416667	ok	ok	ok	1	1
+1	entry	174	175	1360	1381	4	17.44791667	ok	near	near	17.44791667	ok	near	near	17.44791667	ok	ok	ok	1	0
+1	k1	9	10	1211	1234	1	-22.39583333	clip	clip	ok	-22.13541667	clip	clip	ok	-22.39583333	clip	clip	ok	1	0
+1	k1	18	19	1215	1239	1	-15.36458333	ok	ok	ok	-15.36458333	ok	ok	ok	-15.36458333	ok	ok	ok	1	1
+1	k1	90	91	1292	1315	1	11.97916667	ok	ok	ok	14.97395833	ok	ok	ok	11.19791667	ok	ok	ok	1	1
+1	k1	116	117	1304	1329	1	-7.94270833	ok	ok	ok	-6.64062500	ok	ok	ok	-7.94270833	ok	ok	ok	1	1
+1	news	12	11	1212	1235	1	-20.83333333	clip	ok	ok	-20.83333333	clip	ok	ok	-20.57291667	clip	ok	ok	1	0
+1	news	14	13	1213	1236	1	-4.29687500	ok	ok	ok	-2.73437500	ok	ok	ok	-4.29687500	ok	ok	ok	0	0
+1	news	17	16	1214	1238	1	7.68229167	ok	ok	ok	8.07291667	ok	ok	ok	7.68229167	ok	ok	ok	1	1
+1	news	21	20	1216	1240	1	-18.35937500	ok	ok	ok	-18.09895833	ok	ok	ok	-18.35937500	ok	ok	ok	1	1
+1	news	23	22	1217	1241	1	-19.79166667	ok	ok	ok	-20.05208333	ok	ok	ok	-19.79166667	ok	ok	ok	1	1
+1	news	32	31	1221	1246	1	-13.93229167	ok	ok	ok	-14.71354167	ok	ok	ok	-13.93229167	ok	ok	ok	1	1
+1	news	34	33	1222	1247	1	-12.23958333	ok	ok	ok		ok	ok	correlation	-12.23958333	ok	ok	ok	0	0
+1	news	93	92	1293	1316	1	26.69270833	ok	ok	ok	27.34375000	ok	ok	ok	26.69270833	ok	ok	ok	1	1
+1	news	104	103	1298	1322	1	-2.34375000	ok	ok	ok	-0.65104167	ok	ok	ok	-2.34375000	ok	ok	ok	0	0
+1	news	108	107	1299	1325	1	-0.13020833	ok	ok	ok	0.00000000	ok	ok	ok	-0.13020833	ok	ok	ok	0	0
+0	news	173	172	1359	1387	1	21.74479167	ok	ok	ok	21.87500000	ok	ok	ok	21.74479167	ok	ok	ok	1	1
+0	news	184	183	1366	1389	1	17.18750000	ok	ok	ok	17.44791667	ok	ok	ok	17.18750000	ok	ok	ok	1	1
