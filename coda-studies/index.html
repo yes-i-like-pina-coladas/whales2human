@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When calls overlap · Five studies of sperm whale codas</title>
+<meta name="description" content="Five exploratory studies of sperm whale click timing, coordination, and what a third voice does next.">
+<style>*{box-sizing:border-box}
+:root{--ink:#10333b;--green:#00675e;--amber:#9a4729;--paper:#f6f5ee;--soft:#dae7e2;--line:#c8d3cd;--ocean:#0a343c;--pale:#c6eee2}
+body{margin:0;color:var(--ink);background:var(--paper);font:17px/1.58 system-ui,-apple-system,Segoe UI,sans-serif;font-variant-numeric:tabular-nums}
+a{color:var(--green);text-underline-offset:.2em;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid #e78343;outline-offset:4px}
+.wrap{width:min(1120px,91vw);margin:auto}header{background:var(--ocean);color:white}header a,footer a{color:var(--pale)}
+nav,.line,.switch,.jump,.links{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+nav{justify-content:space-between;font-size:14px;padding:22px 0;border-bottom:1px solid #527077}
+nav a,.links a,footer a{font-weight:550}
+.name,.key,.num,.num2,.over,.pill{font:600 12px/1.45 ui-monospace,SFMono-Regular,Consolas,monospace;text-transform:uppercase;letter-spacing:.098em}
+.name{letter-spacing:.03em;text-transform:none;font-size:16px;display:inline-flex;align-items:center;gap:12px}.name svg{width:53px;height:26px}
+header .key{color:#93ded5}.key,.num{color:var(--green)} .num2{color:#57706e}
+.splash{display:grid;grid-template-columns:1.04fr 1fr;gap:5%;padding:48px 0 56px;align-items:center}
+h1,h2,h3{font-weight:450;line-height:1.08;letter-spacing:-.033em;font-family:Georgia,Cambria,serif;text-wrap:balance;margin:0}
+h1{font-size:clamp(42px,5.1vw,68px);margin:15px 0 22px}
+.splash p{font-size:clamp(17px,1.42vw,20px);color:#e2eeea;margin:0;max-width:38em}
+figure{margin:0}figure svg{width:100%;display:block}figure figcaption{font-size:14px;line-height:1.48;color:#d0e9e3;padding:8px 6px 0}
+.jump{margin-top:24px;gap:18px;font-size:15px}.jump a{font-weight:600}.big{background:#b3ead3;color:var(--ocean);padding:10px 18px;border-radius:4px;text-decoration:none}.big:hover{background:#e5fff2}
+main h2{font-size:clamp(34px,4vw,47px);margin:.28em 0}
+section{padding:53px 0}main section+section{border-top:1px solid var(--line)}
+.lede{margin:14px 0;max-width:64ch}.comparison{display:grid;grid-template-columns:.94fr 1.15fr;align-items:center;gap:56px}
+.explain p{max-width:47ch}.small{font-size:14px;color:#405c5c}
+.demo{background:#fff;border:1px solid var(--line);border-radius:8px;padding:24px 26px 21px;min-width:0}
+.switch{background:#edf1ec;padding:4px;border-radius:6px;gap:6px;flex-wrap:nowrap}
+.switch button{border:0;border-radius:4px;background:none;color:var(--ink);padding:10px 6px;cursor:pointer;flex:1;font-size:15px;font-family:inherit;font-weight:600}
+.switch button[aria-pressed=true]{background:var(--green);color:white}
+.boxTitle{margin:16px 0 12px;color:#3d6261;font:600 13px/1.45 system-ui}.barline{display:grid;grid-template-columns:minmax(115px,1fr) 1.5fr 62px;gap:14px;align-items:center;font-size:15px;line-height:1.2;padding:7px 0}
+.rail{display:block;height:10px;background:#edf2ee;border-radius:2px}
+.fill{display:block;height:100%;border-radius:2px;background:#7d9d9a}
+.barline b{text-align:right;font-size:16px;font-weight:600}.barline.hot .fill{background:var(--green)}.barline.alt .fill{background:#b85b32}
+.barline.hot b{color:var(--green)}.barline.alt b{color:var(--amber)}
+.readout{border-top:1px solid var(--line);margin:14px 0 0;padding-top:13px;font-size:15px;min-height:84px}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:15px;margin-bottom:25px}.head p{font-size:15px;margin:0 0 8px;max-width:53ch}
+.study{display:grid;grid-template-columns:36px 1.12fr .94fr 1.38fr;gap:24px;border-top:1px solid var(--line);padding:24px 0}
+h3{font-size:clamp(23px,2.4vw,29px);letter-spacing:-.02em}h3 a{color:var(--ink);text-decoration:none}h3 a:hover{text-decoration:underline}
+.links{gap:7px 16px;font-size:14px;margin-top:12px}
+.study p{font-size:16px;margin:0}.study .num{padding-top:5px;font-weight:700}
+.metric strong{display:block;font:normal clamp(27px,2.6vw,34px)/1.14 Georgia,Cambria,serif;color:var(--green);margin-bottom:5px;letter-spacing:-.03em}.metric span{display:block;font-size:14px;color:#415c59}
+#reports{padding-bottom:30px}
+#tools{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+#tools h2{font-size:35px}#tools ul{padding-left:21px;margin:12px 0 0}#tools li{margin:6px 0}code{font-size:.92em;overflow-wrap:anywhere}
+footer{background:var(--ocean);color:#daece8;padding:26px 0;font-size:14px}footer p{max-width:94ch;margin:10px 0}
+@media(max-width:900px){.splash,.comparison{grid-template-columns:1fr;gap:32px}.splash{padding:34px 0}.splash figure{max-width:580px}.splash p,.explain p{max-width:62ch}.comparison{gap:15px}.demo{max-width:650px}.study{grid-template-columns:27px 1fr 1fr;gap:12px 20px}.study p{grid-area:2/2/3/4}.study .metric{grid-area:1/3/2/4}#tools{grid-template-columns:1fr}.readout{min-height:0}section{padding:35px 0}}
+@media(max-width:550px){body{font-size:16px}nav{gap:10px;padding:15px 0}.name{font-size:15px}.jump{gap:13px;font-size:14px}.jump a{padding-left:0}.jump a.big{padding:9px 12px}.splash{padding:32px 0 30px}.splash p{font-size:16px}.study{grid-template-columns:24px 1fr;gap:12px 9px;padding:20px 0}.study .metric{grid-area:2/2/3/3}.study p{grid-area:3/2/4/3}.study h3{font-size:25px}.links{margin-top:9px}.demo{padding:14px}.barline{font-size:13px;grid-template-columns:minmax(95px,1.2fr) 1fr 52px;gap:8px}.barline b{font-size:14px}.switch button{font-size:13px}.key,.num,.over{font-size:11px}figure figcaption{font-size:13px}.head p{font-size:14px}.big{padding:10px 12px}.boxTitle{font-size:12px}}
+@media print{body{background:white;color:black;font-size:11pt}nav .line,.jump,.switch{display:none}header,footer{print-color-adjust:exact}section, .splash{padding:22px 0}.study,.demo,figure,#tools,.barline{break-inside:avoid}.splash{grid-template-columns:1fr 1fr}#reports{break-before:page}.study{padding:13px 0}.study h3{font-size:19pt}h1{font-size:29pt}}
+</style>
+</head><body>
+<header><div class="wrap">
+<nav aria-label="Collection"><div class="name"><svg viewBox="0 0 62 30" aria-hidden="true"><path d="M3 9v12m10-17v22m10-20v17m10-14v12m16-13v16m10-22v26" stroke="#a2e3cd" stroke-width="4" stroke-linecap="round"/></svg>whales2human / T02</div><div class="line"><a href="#case">One exchange</a><a href="#reports">Five studies</a><a href="#tools">Reproduce</a></div></nav>
+<div class="splash"><div><div class="key">Field recordings &nbsp; / &nbsp; 26 December 2026</div>
+<h1>When calls overlap</h1>
+<p>Two sperm whales start a series of clicks almost together. Does that change what a third whale says next? The recordings narrow the possibilities, but they leave the third whale’s response unresolved.</p>
+<div class="jump"><a class="big" href="#reports">Explore all five studies ↓</a><a href="one-more-click.html">Open the latest test →</a></div>
+</div>
+<figure>
+<svg viewBox="0 0 494 252" role="img" aria-labelledby="tracetitle tracedesc">
+<title id="tracetitle">The opening clicks on 2 March 2015</title><desc id="tracedesc">Two annotated roles begin 15.2 milliseconds apart. Both second clicks are marked during the first gap of role C. Time uses C’s first click as zero.</desc>
+<g fill="#c7e4dc" font-family="system-ui,sans-serif" font-size="16"><text x="0" y="16">2 March 2015</text><text x="491" y="16" text-anchor="end">Dominica · 061b</text></g>
+<rect x="176" y="48" width="277.817" height="144" rx="3" fill="#204b50"/>
+<g stroke="#618082" stroke-width="1"><path d="M40 77H485M40 127H485M40 177H485M40 211H485"/></g>
+<g stroke="#8bbab6" stroke-dasharray="3 5"><path d="M176 42V211M453.817 42V211"/></g>
+<g font-family="system-ui,sans-serif" fill="#f3f8f6" font-size="17" font-weight="600"><text x="8" y="83">A</text><text x="8" y="133">B</text><text x="8" y="183">C</text></g>
+<g stroke-linecap="round" stroke-width="5"><path d="M60.6 62V92M274.904 62V92" stroke="#a9ebd0"/><path d="M75.8 112V142M390.726 112V142" stroke="#f8b58c"/><path d="M176 162V192M453.817 162V192" stroke="#fff"/></g>
+<g font-family="system-ui,sans-serif" font-size="15" fill="#d2ece4"><text x="314.9" y="40" text-anchor="middle">C’s first gap</text><text x="76" y="233" text-anchor="middle">−100</text><text x="176" y="233" text-anchor="middle">0</text><text x="276" y="233" text-anchor="middle">100</text><text x="376" y="233" text-anchor="middle">200</text><text x="490" y="233" text-anchor="end">300 ms</text></g>
+<g stroke="#d4ece1"><path d="M76 211v5m100-5v5m100-5v5m100-5v5m100-5v5"/></g>
+</svg>
+<figcaption>First two marked clicks per role, at the recorder. A and B started 15.2 ms apart. Both second clicks fell in C’s first gap. The labels do not establish three separate animals.</figcaption>
+</figure>
+</div></div></header>
+<main class="wrap">
+<section class="comparison" id="case"><div class="explain"><div class="key">One exchange · S19A / C1175</div>
+<h2>Two explanations, one prediction</h2>
+<p>A coda is a short series of clicks. Here C’s last recorded click within one second came 519.37 ms after its second click. Using the overlap of A and B reduced the prediction error from 26.53 to 5.05 ms.</p>
+<p><strong>Adding the two individual effects gave exactly the same answer.</strong> In all six exchanges with enough recent history, the joint forecast tied a simpler one. Only two of those six involved near starts.</p>
+<p class="small">All six came from the same day. These are exploratory tests on reused recordings. Perception, intention and meaning remain unknown.</p>
+<a href="one-more-click.html#next">Try the timing calculator →</a>
+</div>
+<div class="demo"><div class="switch" role="group" aria-label="Choose a comparison"><button aria-pressed="true" id="real">Recorded case</button><button aria-pressed="false" id="made">Synthetic example</button></div>
+<div aria-live="polite" aria-atomic="true">
+<p class="boxTitle" id="caption">Absolute error in milliseconds · shorter is closer</p>
+<div id="bars"><div class="barline"><span>C’s history</span><span class="rail" aria-hidden="true"><span class="fill" style="width:88.41700%"></span></span><b>26.53</b></div><div class="barline"><span>A alone</span><span class="rail" aria-hidden="true"><span class="fill" style="width:44.94900%"></span></span><b>13.48</b></div><div class="barline"><span>B alone</span><span class="rail" aria-hidden="true"><span class="fill" style="width:60.28533%"></span></span><b>18.09</b></div><div class="barline alt"><span>Effects added</span><span class="rail" aria-hidden="true"><span class="fill" style="width:16.81733%"></span></span><b>5.05</b></div><div class="barline hot"><span>Joint overlap</span><span class="rail" aria-hidden="true"><span class="fill" style="width:16.81733%"></span></span><b>5.05</b></div></div>
+<p class="readout" id="explanation">Both rules predicted 524.41 ms. Even an exact match to the recording would leave those rules tied.</p>
+</div></div>
+</section>
+<section id="reports">
+<div class="head"><div><div class="key">Evidence guide</div><h2>Five tests of timing</h2></div>
+<p>Each study has its own comparison. Several draw on the same exchanges, so the counts cannot be added or treated as independent replications.</p></div>
+<article class="study">
+<div class="num">01</div>
+<div><h3><a href="overlap.html">Do the clicks fit each other’s gaps?</a></h3>
+<div class="links"><a href="overlap.html">Open report</a><a href="experiments/arrival-overlap/README.md">Methods</a><a href="https://github.com/DenisSergeevitch/whales2human/pull/3319">PR #3319</a></div>
+</div>
+<div class="metric"><strong>56 of 441</strong><span>overlaps in the best tenth for gap filling</span></div>
+<p>Only one of three recording groups cleared the planned placement target. The best-tenth count came later. A different way of combining clicks remains possible.</p>
+</article>
+<article class="study">
+<div class="num">02</div>
+<div><h3><a href="comparison.html">Does a third voice join in?</a></h3>
+<div class="links"><a href="comparison.html">Open report</a><a href="experiments/third-listener/README.md">Methods</a><a href="https://github.com/DenisSergeevitch/whales2human/pull/3320">PR #3320</a></div>
+</div>
+<div class="metric"><strong>20/52 vs 14/33</strong><span>third-role returns after overlap vs shorter or no overlap</span></div>
+<p>One date supplied 79 of the 85 comparisons. The test required a next marked turn. Unrecorded responses remain possible.</p>
+</article>
+<article class="study">
+<div class="num">03</div>
+<div><h3><a href="descent.html">Are close starts special during descent?</a></h3>
+<div class="links"><a href="descent.html">Open report</a><a href="experiments/descent-coordination/README.md">Methods</a><a href="https://github.com/DenisSergeevitch/whales2human/pull/3322">PR #3322</a></div>
+</div>
+<div class="metric"><strong>4 of 42</strong><span>descent pairs in the best tenth, with 4.27 expected</span></div>
+<p>A majority required 22. Even allowing every click to move by up to 2 ms, the maximum was 12 if assignments stayed fixed.</p>
+</article>
+<article class="study">
+<div class="num">04</div>
+<div><h3><a href="third-coda.html">What does the third voice say next?</a></h3>
+<div class="links"><a href="third-coda.html">Open report</a><a href="experiments/third-coda/README.md">Methods</a><a href="https://github.com/DenisSergeevitch/whales2human/pull/3323">PR #3323</a></div>
+</div>
+<div class="metric"><strong>4/5 vs 3/5</strong><span>five-click returns after near vs staggered starts</span></div>
+<p>On the only date with returns under both timings, the comparison reversed to 1/2 vs 3/5. One to six other calls began before every return.</p>
+</article>
+<article class="study">
+<div class="num">05</div>
+<div><h3><a href="one-more-click.html">Can a caller adjust a coda in progress?</a></h3>
+<div class="links"><a href="one-more-click.html">Open report</a><a href="experiments/coda-in-progress/README.md">Methods</a><a href="https://github.com/DenisSergeevitch/whales2human/pull/3324">PR #3324</a></div>
+</div>
+<div class="metric"><strong>−0.52 ms</strong><span>waiting score difference, with +20 ms predicted</span></div>
+<p>Across 102 matches in nine groups the descriptive 95% interval was −5.02 to +3.99 ms. Small changes and interrupted calls may have been missed.</p>
+</article>
+
+</section>
+<section id="tools">
+<div><div class="key">For readers</div><h2>Read the briefings</h2><ul>
+<li><a href="output/pdf/third-coda-brief.pdf">Two starts and the third coda</a> · 5 pages</li>
+<li><a href="output/pdf/one-more-click.pdf">One more click</a> · 7 pages</li>
+<li><a href="one-more-click.html#entry">Inspect 114 matched cases</a> · <a href="cases.csv">CSV</a></li>
+<li><a href="next-test.md">Proposed next experiment</a> · <a href="listening-guide.md">Recording checks</a></li>
+</ul></div>
+<div><div class="key">For researchers</div><h2>Check the evidence</h2>
+<p>From the extracted folder, run <code>python3 -I -S check.py</code> with Python 3.12. This offline check uses the supplied summaries. A full replay needs the original files.</p>
+<div class="links"><a href="README.md">Reproduction guide</a><a href="CREDITS.md">Sources and rights</a><a href="SHA256SUMS">Checksums</a></div></div>
+</section></main>
+<footer><div class="wrap"><div class="key" style="color:#94d8c9">Contributor research edition &nbsp; / &nbsp; T02</div>
+<p>Prepared by <a href="https://github.com/yes-i-like-pina-coladas">@yes-i-like-pina-coladas</a> with OpenAI Codex for review in <a href="https://github.com/DenisSergeevitch/whales2human">whales2human</a>. See the study records for the original field teams, including the Dominica Sperm Whale Project. No playback or contact with whales was involved.</p>
+<p>Reports work offline. The pull requests, original archives and <a href="https://github.com/yes-i-like-pina-coladas/whales2human/releases/tag/coda-studies-2026-12-26">release page</a> open on the web.</p></div></footer>
+<script>
+const example={"real": "<div class=\"barline\"><span>C’s history</span><span class=\"rail\" aria-hidden=\"true\"><span class=\"fill\" style=\"width:88.41700%\"></span></span><b>26.53</b></div><div class=\"barline\"><span>A alone</span><span class=\"rail\" aria-hidden=\"true\"><span class=\"fill\" style=\"width:44.94900%\"></span></span><b>13.48</b></div><div class=\"barline\"><span>B alone</span><span class=\"rail\" aria-hidden=\"true\"><span class=\"fill\" style=\"width:60.28533%\"></span></span><b>18.09</b></div><div class=\"barline alt\"><span>Effects added</span><span class=\"rail\" aria-hidden=\"true\"><span class=\"fill\" style=\"width:16.81733%\"></span></span><b>5.05</b></div><div class=\"barline hot\"><span>Joint overlap</span><span class=\"rail\" aria-hidden=\"true\"><span class=\"fill\" style=\"width:16.81733%\"></span></span><b>5.05</b></div>", "made": "<div class=\"barline\"><span>C’s history</span><span class=\"rail\" aria-hidden=\"true\"><span class=\"fill\" style=\"width:55.55556%\"></span></span><b>500</b></div><div class=\"barline\"><span>A alone</span><span class=\"rail\" aria-hidden=\"true\"><span class=\"fill\" style=\"width:72.22222%\"></span></span><b>515</b></div><div class=\"barline\"><span>B alone</span><span class=\"rail\" aria-hidden=\"true\"><span class=\"fill\" style=\"width:72.22222%\"></span></span><b>515</b></div><div class=\"barline alt\"><span>Effects added</span><span class=\"rail\" aria-hidden=\"true\"><span class=\"fill\" style=\"width:88.88889%\"></span></span><b>530</b></div><div class=\"barline hot\"><span>Joint overlap</span><span class=\"rail\" aria-hidden=\"true\"><span class=\"fill\" style=\"width:22.22222%\"></span></span><b>470</b></div>"};
+const el=id=>document.getElementById(id);
+function choose(key){
+  const synthetic=key==='made';
+  const d=example[key];
+  for(const id of ['real','made'])el(id).setAttribute('aria-pressed',String(key===id));
+  el('caption').textContent=synthetic?'Forecast in milliseconds · axis begins at 450 ms':'Absolute error in milliseconds · shorter is closer';
+  el('bars').innerHTML=d;
+  el('explanation').textContent=synthetic?'Constructed times only. The second clicks arrive in reverse order. The joint forecast now differs by at least 30 ms from each rival, before any outcome is known.':'Both rules predicted 524.41 ms. Even an exact match to the recording would leave those rules tied.';
+}
+for(const id of ['real','made']) el(id).addEventListener('click',()=>choose(id));
+</script></body></html>

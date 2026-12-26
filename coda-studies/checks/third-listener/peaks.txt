@@ -1,0 +1,28 @@
+sw05_199a 1539 baseline 1539 flags available 1055
+sw05_199b 799 baseline 799 flags available 799
+sw05_199c 772 baseline 772 flags available 772
+minute mismatch sw05_199a flag 1 nearest onset seconds relative to bin 64.7
+minute mismatch sw05_199a flag 1 nearest onset seconds relative to bin -28.1
+sw05_199a detections 70320
+sw05_199b detections 50255
+sw05_199c detections 40236
+peak checks {('overlap', 'all'): 25, ('overlap', 'verified at all shifts'): 25, ('overlap', 'scored'): 24, ('overlap', 'scored verified'): 24, ('overlap', 'post'): 4, ('overlap', 'post verified pair'): 4, ('overlap', 'C verified'): 4, ('overlap', 'pair and C verified'): 4, ('near', 'all'): 24, ('near', 'verified at all shifts'): 0, ('near', 'scored'): 22, ('near', 'scored verified'): 0, ('near', 'post'): 1, ('near', 'post verified pair'): 0, ('near', 'C verified'): 1, ('near', 'pair and C verified'): 0}
+distinct first C events Counter({'overlap': 4, 'near': 1}) distinct overall 5
+C event selection primary
+overlap scored,post,pre [24, 4, 3]
+near scored,post,pre [22, 1, 0]
+post pp, null 2.5/50/97.5%, upper tail [12.121212, -13.636364, 0.0, 20.833333, 0.1188]
+pre pp, null 2.5/50/97.5%, upper tail [12.5, -13.043478, 0.0, 20.086462, 0.1092]
+difference in changes pp, null 2.5/50/97.5%, upper tail [-0.378788, -17.424242, 0.0, 17.805383, 0.5812]
+C event selection all
+overlap scored,post,pre [25, 4, 3]
+near scored,post,pre [24, 1, 2]
+post pp, null 2.5/50/97.5%, upper tail [11.833333, -13.0, 0.0, 19.666667, 0.1163]
+pre pp, null 2.5/50/97.5%, upper tail [3.666667, -12.833333, 0.0, 19.666667, 0.4253]
+difference in changes pp, null 2.5/50/97.5%, upper tail [8.166667, -16.666667, 0.0, 16.666667, 0.1955]
+C event selection symmetric
+overlap scored,post,pre [22, 4, 1]
+near scored,post,pre [22, 1, 0]
+post pp, null 2.5/50/97.5%, upper tail [13.636364, -13.636364, 0.197628, 21.554622, 0.0866]
+pre pp, null 2.5/50/97.5%, upper tail [4.545455, -10.652174, 0.0, 18.181818, 0.2737]
+difference in changes pp, null 2.5/50/97.5%, upper tail [9.090909, -17.391304, 0.0, 17.729067, 0.1257]

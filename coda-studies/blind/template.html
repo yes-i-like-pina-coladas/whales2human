@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Click annotation · Independent review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#16363a;background:#f4f6f1;font:16px/1.48 system-ui,sans-serif;font-variant-numeric:tabular-nums}main{width:min(94%,940px);margin:0 auto 50px}
+header,.panel,.actions,.an,.label{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+header{margin:22px 0 15px}h1{font:normal clamp(30px,5vw,45px)/1.12 Georgia,serif;letter-spacing:-.03em;margin:8px 0}
+p{margin:8px 0}.k{font:600 12px/1.5 monospace;letter-spacing:1px;color:#0b7567;text-transform:uppercase}
+a{color:inherit}button,select,.act{font:600 14px/1.3 system-ui,sans-serif;cursor:pointer;color:#16363a;border-radius:6px;border:1px solid #becfca;background:white;padding:10px 12px}
+button:hover,.act:hover{background:#e2eee8}button:disabled{opacity:.5;cursor:default}
+strong{font-variant-numeric:tabular-nums}button[aria-pressed=true],.solid{background:#006b5f;color:white;border-color:#006b5f}.solid:hover{background:#064c48}
+:focus-visible{outline:3px solid #ba5516;outline-offset:3px}.wrap{border:1px solid #ccdad4;padding:18px 22px;background:#fff;border-radius:15px;margin-top:16px}
+.label{font-size:15px}canvas{display:block;width:100%;height:315px;margin:12px 0 0;background:#082f36;border-radius:8px;cursor:crosshair;touch-action:pan-y}
+.legend{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:14px 0 5px}
+output{color:#006b5f;font-size:19px;font-weight:650}input[type=range]{width:100%;accent-color:#006b5f;height:24px;margin:0}
+.an{display:grid;grid-template-columns:repeat(4,1fr);margin:12px 0;gap:8px}.an button{height:100%}summary{cursor:pointer;font-weight:600}
+.panel{padding:10px 0;border-top:1px solid #d6e0d9}.actions{gap:7px}.muted,footer,details{font-size:14px;color:#405f62}
+footer{padding-top:20px}#msg{min-height:1.55em;margin:8px 0;color:#a33f14;font-size:14px}
+#progress{height:6px;margin:3px 0 0;background:#d6e5de;border-radius:4px}#bar{height:100%;background:#008175;border-radius:4px}#done{font-weight:500;font-size:14px}
+input[type=file]{display:none}
+@media(max-width:600px){body{font-size:15px}header{margin:12px 0}.wrap{padding:13px 10px}.an{grid-template-columns:1fr 1fr}.legend{font-size:14px}button,.act,select{font-size:13px;padding:8px}canvas{height:295px}.panel{gap:6px}.label{gap:5px}}
+</style></head>
+<body><main>
+<header><div><div class="k">Acoustic review &nbsp; / &nbsp; Independent read</div><h1>Is another click visible?</h1></div><div id="done"></div></header>
+<div id="progress"><div id="bar"></div></div>
+<p>A loud click peaks at zero. Look for a distinct, weaker click in the next 2–35 ms. A single click can have several pulses. Some examples include simulated signals. Judge each panel independently, without using outside information.</p>
+<details><summary>How to read these plots</summary>
+<p>The top trace shows the recording or mixture. The middle shows what remains after subtracting a prediction of the loud click from four related clicks. The bottom shows the difference between the second channel and a prediction from the first. Subtraction can leave artifacts. Similar pulses could also be a delayed copy. The three plots use different signals from the same observation.</p>
+<p>The time axis is shared. Each point summarizes 0.05 ms of amplitude as root mean square, in dB relative to the strongest bin of the top trace. Each plot spans +5 to −85 dB with reference lines at 0, −30 and −60 dB. Shaded ends are outside the search. Mark the strongest early pulse of the best candidate. Use “Uncertain” if the traces do not support a judgment. A separate component does not tell you how many animals were present.</p>
+<p>Choose a trial or use Next. Save a draft to resume on this browser or another one. The browser does not keep a copy after you close or reload this page. Export your completed file before any discussion. No answers are sent anywhere.</p></details>
+<div class="wrap">
+<div class="label"><strong id="step"></strong><label>Go to <select id="jump" aria-label="Go to trial"></select></label></div>
+<canvas id="graph" role="img" aria-label="Three amplitude traces, from zero to forty milliseconds. Mark a peak with the slider."></canvas>
+<div class="legend"><label for="loc">Candidate peak &nbsp; <output id="out" for="loc">Unset</output></label><button id="clear">Clear mark</button></div>
+<input type="range" min="2" max="35" step=".05" id="loc" value="18.5">
+<p class="muted">Click a trace or move the slider. A click or echo decision needs a time.</p>
+<div class="an" id="response" role="group" aria-label="Your interpretation">
+<button data-v="distinct">Distinct click</button><button data-v="copy">Likely echo</button><button data-v="none">None separable</button><button data-v="unsure">Uncertain</button>
+</div>
+<div class="panel"><div class="actions"><button id="prev">Previous</button><button id="next">Next</button><button id="missing">Unanswered</button></div>
+<div class="actions"><button id="save" class="solid">Save draft</button><button id="load">Resume</button><input id="file" type="file" accept=".json,application/json"></div></div>
+<div role="status" id="msg"></div>
+</div>
+<footer><span class="k" id="packet"></span><p>Derived from the Dominica Sperm Whale Project. Orr Paradise and colleagues, <a href="https://arxiv.org/abs/2512.02206">WhAM</a>, <a href="https://huggingface.co/datasets/orrp/DSWP/tree/a2e5d6dd02fc60343e1288c33314e14e8b7aa5be">stereo excerpts</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Modified by filtering, signal prediction, mixing and summary. No source audio is embedded. The page works offline. Only optional citation links open external sites.</p></footer>
+</main><script>
+"use strict";
+const packet='__IDENTIFIER__', traces=__SERIES__, $=x=>document.getElementById(x);
+let i=0, answers=traces.map(()=>({choice:null,ms:null}));
+const needs=x=>x==='distinct'||x==='copy';
+const complete=a=>a.choice!==null && (!needs(a.choice)||a.ms!==null);
+const okay=a=>a&&[null,'distinct','copy','none','unsure'].includes(a.choice)&&(a.ms===null||(Number.isFinite(a.ms)&&a.ms>=2&&a.ms<=35));
+const canvas=$('graph'), ctx=canvas.getContext('2d');
+const format=t=>t.toFixed(2)+' ms';
+function draw(){
+ const w=canvas.clientWidth,h=canvas.clientHeight,r=window.devicePixelRatio||1;
+ canvas.width=w*r;canvas.height=h*r;ctx.scale(r,r);
+ const x=t=>31+t*(w-42)/40, col='#9cbbbe',he=(h-25)/3;
+ function line(l,y,m,z,c,width=1){ctx.beginPath();ctx.moveTo(l,y);ctx.lineTo(m,z);ctx.lineWidth=width;ctx.strokeStyle=c;ctx.stroke();}
+ ctx.font="11px system-ui";ctx.textAlign='center';
+ for(let t=0;t<=40;t+=w<490?10:5){
+   ctx.fillStyle=col;ctx.fillText(t===40?'40':t,x(t),h-7);
+   line(x(t),17,x(t),h-24,'#1c424b');
+ }
+ ctx.textAlign='left';ctx.fillText('ms',6,h-7);
+ traces[i].forEach((a,j)=>{
+   const top=j*he+18,y=v=>top+(5-Math.max(-85,Math.min(v,5)))*(he-20)/90;
+   ctx.fillStyle=['#ffffff','#ffbf69','#82e8cd'][j];ctx.fillText(['Recording','After subtracting loud click','Channel prediction error'][j],8,top-5);
+   for(const v of [0,-30,-60]){
+     ctx.fillStyle=col;ctx.fillText(v,4,y(v)+3);line(30,y(v),w-10,y(v),'#27535c');
+   }
+   ctx.fillStyle='#ffffff0b';ctx.fillRect(x(0),top,x(2)-x(0),he-20);ctx.fillRect(x(35),top,x(40)-x(35),he-20);
+   ctx.beginPath();a.forEach((v,k)=>ctx.lineTo(x(.025+k*.05),y(v)));
+   ctx.strokeStyle=['#f1f8f6','#ffbf69','#82e8cd'][j];ctx.lineWidth=1.1;ctx.stroke();
+ });
+ let t=answers[i].ms;
+ if(t!==null)line(x(t),16,x(t),h-24,'#ff815e',1.8);
+ $('out').textContent=t===null?'Unset':format(t);
+}
+function refresh(){
+ $('msg').textContent='';let n=answers.filter(complete).length;
+ $('done').textContent=n+' of '+answers.length+' complete';
+ $('bar').style.width=(n*100/answers.length)+'%';
+ $('step').textContent='Trial '+(i+1)+' of '+answers.length;
+ $('loc').value=answers[i].ms??18.5;
+ $('prev').disabled=i===0;$('next').disabled=i===answers.length-1;
+ $('save').textContent=n===answers.length?'Export answers':'Save draft';
+ $('missing').disabled=n===answers.length;
+ $('response').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(answers[i].choice===b.dataset.v)));
+ $('jump').replaceChildren(...answers.map((a,j)=>new Option((j+1)+(complete(a)?' · done':''),j,j===i,j===i)));
+ draw();
+}
+function mark(t){answers[i].ms=Math.min(35,Math.max(2,Math.round(t*20)/20));if(['none','unsure'].includes(answers[i].choice))answers[i].choice=null;refresh();}
+$('loc').oninput=e=>mark(+e.target.value);
+canvas.onclick=e=>{const t=40*(e.clientX-canvas.getBoundingClientRect().left-31)/(canvas.clientWidth-42);if(t>=2&&t<=35)mark(t)};
+$('clear').onclick=()=>{answers[i].ms=null;refresh()};
+$('response').querySelectorAll('button').forEach(b=>b.onclick=()=>{answers[i].choice=b.dataset.v;if(!needs(answers[i].choice))answers[i].ms=null;refresh();if(!complete(answers[i]))$('msg').textContent='Mark the early peak to finish this trial.'});
+$('prev').onclick=()=>{if(i>0)i--;refresh()};
+$('next').onclick=()=>{if(i<answers.length-1)i++;refresh()};
+$('jump').onchange=e=>{i=+e.target.value;refresh()};
+$('missing').onclick=()=>{i=answers.findIndex(a=>!complete(a));refresh()};
+$('save').onclick=()=>{
+ const link=document.createElement('a'), all=answers.every(complete);
+ link.href=URL.createObjectURL(new Blob([JSON.stringify({packet,answers},null,2)],{type:'application/json'}));
+ link.download=all?'review-answers.json':'review-draft.json';link.click();setTimeout(()=>URL.revokeObjectURL(link.href),1000);
+ $('msg').textContent=all?'Export requested. Check that you have the file before closing.':'Draft requested. Keep the file to resume later.';
+};
+$('load').onclick=()=>$('file').click();
+$('file').onchange=async e=>{
+ const f=e.target.files[0];if(!f)return;
+ try{
+  if(f.size>100000)throw Error();
+  const data=JSON.parse(await f.text());
+  if(data.packet!==packet||!Array.isArray(data.answers)||data.answers.length!==traces.length||!data.answers.every(okay))throw Error();
+  if(answers.some(a=>a.choice!==null||a.ms!==null)&&!confirm('Replace your current answers with this draft?'))return;
+  answers=data.answers.map(a=>({choice:a.choice,ms:a.ms}));i=Math.max(0,answers.findIndex(a=>!complete(a)));refresh();$('msg').textContent='Draft loaded.';
+ }catch{$('msg').textContent='The file does not match this review packet.'}finally{e.target.value=''}
+};
+$('packet').textContent='Packet '+packet;
+window.addEventListener('resize',draw);refresh();
+</script></body></html>

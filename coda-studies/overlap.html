@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Do two whales complete one rhythm?</title>
+<style>
+:root{--ink:#112f3f;--dim:#4a606b;--sea:#006c6d;--a:#e89443;--b:#43d4bf;--line:#cbd8d9}
+*{box-sizing:border-box}body{margin:0;background:#f6f7f2;color:var(--ink);font:16px/1.53 system-ui,sans-serif}
+main{width:min(900px,92%);margin:40px auto 70px}header{border-top:3px solid var(--ink);display:flex;justify-content:space-between;padding-top:12px;gap:12px}
+header,small,.over{font-size:.77rem;letter-spacing:.085em;text-transform:uppercase;font-weight:650}h1,h2{font-family:Georgia,serif;letter-spacing:-.03em;line-height:1.04;font-weight:500}h1{font-size:clamp(2.4rem,5.6vw,4.2rem);margin:.55em 0 .25em}p{margin:.5em 0 1em;max-width:78ch}.lead{font-size:1.12rem;color:var(--dim)}h2{font-size:clamp(1.7rem,4vw,2.4rem);margin:1em 0 .55em}
+.panel{padding:clamp(14px,3vw,26px);background:#102f40;color:#effbf9;border-radius:12px;margin:26px 0 10px}.over{color:#b4d2d7}.panel p{font-size:.94rem;color:#c5dbe2;margin-bottom:0}
+svg{display:block;width:100%;margin:12px auto 6px;overflow:visible}.key{display:flex;gap:18px;flex-wrap:wrap;font-size:.93rem;margin:10px 0 4px}.controls{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:9px 28px}.slide{flex:1;min-width:190px}input{width:100%;accent-color:var(--a);cursor:pointer;margin:8px 0;display:block}button{padding:7px 12px;border:1px solid #6f9aa6;border-radius:6px;cursor:pointer;background:transparent;color:inherit;font:inherit;font-size:.91rem}button:hover,button:focus{background:#345462}output{font-variant-numeric:tabular-nums;font-weight:700;color:white}.read{min-width:130px}#value{font-size:1.9rem;display:block}#msg{min-height:3.3em}#lag{color:#ffb266}
+.grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:24px;padding-top:12px;border-top:1px solid var(--line);margin-top:22px}.grid p{font-size:.94rem;color:var(--dim)}strong{font-weight:690}.big{font-size:clamp(1.65rem,3.8vw,2.2rem);color:var(--sea);font-weight:650;letter-spacing:-.025em;font-variant-numeric:tabular-nums}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:.96rem}th,td{text-align:right;border-bottom:1px solid var(--line);padding:.6em 0 .6em .5em}th:first-child,td:first-child{text-align:left;padding-left:0}th{font-size:.86rem;color:var(--dim);font-weight:650}.note{font-size:.9rem;color:var(--dim);margin-top:1em}
+footer{padding-top:16px;margin-top:24px;border-top:2px solid var(--ink);font-size:.88rem;color:var(--dim)}a{color:var(--sea)}@media(max-width:600px){main{margin-top:20px}.grid{grid-template-columns:1fr;gap:0}.grid p{margin-top:0}.read{min-width:85px}.key{font-size:.85rem}th,td{font-size:.8rem}header{font-size:.68rem}#msg{min-height:5em}}
+</style></head>
+<body><main><header><span>whales2human &nbsp; / &nbsp; T02</span><span>Exploratory study &nbsp; · &nbsp; 15 dates</span></header>
+<h1>Do two whales complete one rhythm?</h1>
+<p class="lead">A coda is a series of clicks. If two whales build a shared rhythm by filling each other’s gaps, the precise alignment of their clicks should matter. We tested that prediction on recordings from Dominica.</p>
+<section class="panel" aria-label="Interactive synthetic example">
+<div class="over">Try the timing test · synthetic example</div>
+<div class="key"><span style="color:#ffb266">● &nbsp;A moves</span><span style="color:#63e2d0">◆ &nbsp;B stays fixed</span><span>Combined clicks below</span></div>
+<svg viewBox="0 0 680 178" role="img" aria-label="Two five-click trains and their combined rhythm. Each train has a click every 100 milliseconds."></svg>
+<div class="controls"><div class="slide"><label for="slider">A starts <output id="lag">23 ms</output> after B</label>
+<input id="slider" type="range" min="3" max="97" step="1" value="23"></div>
+<div class="read"><small class="over">Fit / 1</small><output id="value" for="slider"></output></div>
+<div><button id="centre">Fill gaps</button> <button id="reset">Reset</button></div></div>
+<p id="msg" aria-live="polite"></p></section>
+<p class="note">Each train keeps a steady 100 ms beat. A click at the center of a gap scores 1. A click next to an edge scores near 0. The score averages both directions. The slider omits cross-train distances of 2 ms or less, as in the main analysis.</p>
+<h2>What happened in the recordings?</h2>
+<p>For each pair we slid one intact coda in 1 ms steps, preserving the approximate start delay and the minimum overlap. If the original alignment often came close to the best possible result, this would support precise gap filling.</p>
+<div class="grid">
+<div><div class="big">56 / 441</div><p>Real overlaps ranked in the best tenth of their own allowed positions. Even with 2 ms of leeway the count was 69.</p></div>
+<div><div class="big">3 / 42</div><p>Ranked in the best tenth among pairs with stereo evidence of two directions. This subset comes from one date.</p></div>
+<div><div class="big">1 / 369</div><p>Later calls by the tagged whale matched the combined click count. Its own previous rhythm was a better guide to its next one.</p></div>
+</div>
+<h2>One group looked promising</h2>
+<table><thead><tr><th>Recordings</th><th>Pairs</th><th>Fit above shifts</th><th>Best tenth</th></tr></thead>
+<tbody><tr><td>Training · 7 dates</td><td>325</td><td>+0.0146</td><td>40</td></tr>
+<tr><td>Later · 6 dates</td><td>49</td><td><strong>+0.0657</strong></td><td>9</td></tr>
+<tr><td>May 2018 · 2 dates</td><td>67</td><td>+0.0049</td><td>7</td></tr></tbody></table>
+<p class="note">Fit above shifts is the observed score minus the mean across permitted positions, averaged first within each date and then across dates. Our planned prediction required at least +0.05 in every group. The best-tenth count was an exploratory follow-up.</p>
+<p>The later dates all leaned positive. The two largest gains came from dates with only two pairs each. Weighting individual pairs equally reduced the later gain to +0.0268. The two May dates disagreed.</p>
+<h2>Can they still be listening to both?</h2>
+<p>Yes. A whale could hear the combination without completing or copying it. We also tested whether the exact alignment helped forecast its next click. The small gain was hard to distinguish from matching the two whales’ positions in their respective calls.</p>
+<p><strong>The next test</strong> would follow a third, independently identified listener. We need to know which clicks reached it, what it was already doing, and what it did next when similar calls arrived with different timing.</p>
+<footer>These are previously studied recordings. The synthetic example illustrates one timing score. It contains no animal audio. <a href="theories/failed/arrival-overlap.md">Read the report</a> · <a href="experiments/arrival-overlap/README.md">Methods and credits</a></footer>
+</main><script>
+const byId=id=>document.getElementById(id);
+const input=byId('slider'), svg=document.querySelector('svg');
+const orange='#ffb266',teal='#63e2d0';
+function render(){
+ const lag=Number(input.value),fit=1-Math.abs(2*lag/100-1);
+ const x=t=>26+1.252*t;
+ let s='';
+ for(const y of [26,76,138])s+='<path d="M26 '+y+' H652" stroke="#688595" stroke-width="1"/>';
+ for(let i=0;i<5;i++){
+ const a=x(i*100+lag),b=x(i*100);
+ s+='<path d="M'+a+' 26 V138 M'+b+' 76 V138" stroke="#84a5af" stroke-opacity=".4" stroke-dasharray="4 4"/>';
+ s+='<circle cx="'+a+'" cy="26" r="7" fill="'+orange+'"/><path d="M'+b+' 67 l9 9 -9 9 -9 -9 Z" fill="'+teal+'"/>';
+ s+='<path d="M'+a+' 119 v38" stroke="'+orange+'" stroke-width="4"/><path d="M'+b+' 119 v38" stroke="'+teal+'" stroke-width="4"/>';
+ if(i<4)s+='<path d="M'+x(i*100+50)+' 58 v36" stroke="#c4dbe2" stroke-width="2" stroke-dasharray="3 3"/>';
+ }
+ svg.innerHTML=s;
+ byId('lag').textContent=lag+' ms';byId('value').textContent=fit.toFixed(2);
+ byId('msg').textContent=lag===50?'The combined clicks are exactly 50 ms apart. Every interior click fills the middle of a gap.':'The combined gaps alternate between '+lag+' and '+(100-lag)+' ms. Each individual train is unchanged. The short dashed marks show halfway points in B’s gaps.';
+}
+input.oninput=render;byId('centre').onclick=()=>{input.value=50;render()};byId('reset').onclick=()=>{input.value=23;render()};render();
+</script></body></html>

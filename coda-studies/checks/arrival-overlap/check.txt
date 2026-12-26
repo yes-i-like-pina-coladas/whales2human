@@ -1,0 +1,40 @@
+input exceptions {'S19A incomplete': 19, 'S19A unknown': 157, 'S04 unknown sheets': 8, 'S04 unknown rows': 243}
+conflict rows all views {'090a': 8, '090b': 8, '091a': 8, '091b': 11, '119a': 37, '119b': 37, '140a': 9, '140b': 9}
+view 061b end 26800.0 n 1263 outside 0 disputed 0
+view 078a end 35570.0 n 182 outside 0 disputed 0
+view 085a end 34230.0 n 422 outside 0 disputed 0
+view 090b end 32455.0 n 295 outside 0 disputed 8
+view 091a end 40304.1 n 119 outside 0 disputed 8
+view 097a end 26573.7 n 43 outside 0 disputed 0
+view 100a end 21049.4 n 47 outside 0 disputed 0
+view 103a end 44695.2 n 132 outside 0 disputed 0
+view 106a end 30625.0 n 104 outside 58 disputed 0
+view 114b end 23360.0 n 50 outside 0 disputed 0
+view 115b end 9494.8 n 44 outside 0 disputed 0
+view 119a end 33440.0 n 95 outside 0 disputed 37
+view 134a end 26174.96 n 42 outside 0 disputed 0
+view sw140a_Coda_15 end 169.061 n 17 outside 0 disputed 3
+view sw140a_Coda_16 end 142.541 n 23 outside 0 disputed 6
+view sw140a_Coda_2 end 138.122 n 32 outside 0 disputed 0
+view sw140a_Coda_3 end 55.691 n 16 outside 0 disputed 0
+view sw140b_Coda_11 end 128.177 n 34 outside 0 disputed 0
+view sw140b_Coda_12 end 117.845 n 28 outside 0 disputed 0
+view sw140b_Coda_13 end 68.508 n 20 outside 0 disputed 0
+view sw140b_Coda_14 end 66.133 n 10 outside 0 disputed 0
+view sw140b_Coda_25 end 160.221 n 79 outside 0 disputed 0
+view sw143a_Coda_1 end 29.967 n 8 outside 0 disputed 0
+view sw143a_Coda_2 end 201.105 n 18 outside 0 disputed 0
+view sw143a_Coda_3 end 121.326 n 25 outside 0 disputed 0
+view sw143a_Coda_4 end 44.199 n 6 outside 0 disputed 0
+view sw143a_Coda_5 end 70.773 n 15 outside 0 disputed 0
+view sw143a_Coda_6 end 110.718 n 9 outside 0 disputed 0
+view sw143a_Coda_7 end 209.945 n 54 outside 0 disputed 0
+view sw143a_Coda_9 end 162.431 n 5 outside 0 disputed 0
+independent clock count Counter({('106', 'N'): 15893, ('140', 'N'): 4560, ('091', 'N'): 3397, ('106', 'flags'): 1118, ('106', 'targets'): 634, ('140', 'flags'): 297, ('140', 'targets'): 169, ('091', 'flags'): 157, ('106', 'mismatch'): 142, ('091', 'targets'): 120, ('106', 'hits'): 99, ('140', 'hits'): 37, ('091', 'hits'): 21, ('140', 'mismatch'): 12, ('091', 'mismatch'): 0})
+receiver lines 2745 2746 ms lag, margin 27.2 72.8912
+receiver lines 2754 2755 ms lag, margin 60.4 34.6136
+inputs verified: 220 files
+top tenth 106 325 [40, 53, 278] pair mean 0.010552
+top tenth stereo 42 [3, 5, 34] pair mean 0.001823
+top tenth 091 49 [9, 9, 37] pair mean 0.026756
+top tenth 140 67 [7, 7, 54] pair mean -0.006923

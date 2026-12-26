@@ -1,0 +1,77 @@
+relative to 136, relative to loud 4 in ms 298.61667 13.9
+short follow-up. time, explained, raw and residual delay, spatial ±.35ms
+294.15 0.95844 [0.     0.5208] [1.0417 1.0417] [0.01976 0.01973]
+298.61667 0.01637 [-10.4167 -15.1042] [-10.4167 -15.1042] [0.06412 0.07901]
+301.775 0.12915 [-13.5417 -16.6667] [-14.0625 -16.6667] [0.04445 0.04162]
+304.93333 -0.01742 [-13.5417 -14.5833] [-14.0625 -15.1042] [0.02381 0.02539]
+308.08333 -0.00303 [-15.625  -16.6667] [-15.625  -17.1875] [0.01449 0.0166 ]
+311.25 0.18287 [-13.5417 -13.0208] [-14.0625 -14.0625] [0.00982 0.01021]
+geometry L+R, L only time selection, R only time selection
+residual
+  selected first peak, ms relative to 136 298.61667
+  gap ms [3.1583 3.1583 3.15   3.1667] max err us 3.125 n direction 5 pass True
+   13.9 0.03988 0.03985 -10.41667 -15.10417 0.97554 0.0
+   17.05833 0.02406 0.02347 -14.0625 -16.66667 0.97436 0.0
+   20.21667 0.01891 0.01471 -14.0625 -15.10417 0.97915 0.0
+   23.36667 0.00675 0.00846 -15.625 -17.1875 0.94767 0.0
+   26.53333 0.00581 0.00437 -14.0625 -14.0625 0.96771 0.0
+  single selector 0 relative positions [298.625   301.79167 304.93333 308.1     311.25   ] other abs level [0.03463 0.01146 0.01471 0.00372 0.00437] gaps direction both [1 1 1]
+  single selector 1 relative positions [298.60833 301.76667 304.925   308.08333 311.24167] other abs level [0.03364 0.02076 0.01429 0.00675 0.00469] gaps direction both [1 1 1]
+raw filtered
+  selected first peak, ms relative to 136 287.88333
+  gap ms [3.025  3.0917 3.175  3.3167] max err us 17.7083 n direction 0 pass False
+   3.16667 0.24386 0.25268 0.52083 -0.52083 0.9965 0.0
+   6.19167 0.13434 0.14597 0.52083 0.0 0.99514 0.0
+   9.28333 0.06705 0.07435 0.0 0.52083 0.99288 0.0
+   12.45833 0.03061 0.0256 0.0 0.52083 0.98808 0.0
+   15.775 0.00995 0.01008 -3.125 -3.125 0.98014 0.0
+  single selector 0 relative positions [287.89167 290.90833 294.      297.18333 300.49167] other abs level [0.24568 0.14597 0.07435 0.02602 0.01008] gaps direction both [0 0 0]
+  single selector 1 relative positions [287.80833 290.90833 293.99167 297.1     300.275  ] other abs level [0.23362 0.13434 0.06618 0.03515 0.0143 ] gaps direction both [1 0 0]
+previous only
+  selected first peak, ms relative to 136 298.61667
+  gap ms [3.1583 3.1583 3.15   3.0917] max err us 3.125 n direction 5 pass True
+   13.9 0.04016 0.03983 -10.41667 -15.10417 0.97619 0.0
+   17.05833 0.02359 0.02303 -14.0625 -16.66667 0.97274 0.0
+   20.21667 0.01914 0.01483 -14.0625 -15.10417 0.98017 0.0
+   23.36667 0.00658 0.00841 -15.625 -17.1875 0.94312 0.0
+   26.45833 0.00563 0.00467 -14.0625 -14.0625 0.97223 0.0
+  single selector 0 relative positions [298.625   301.79167 304.93333 308.1     311.18333] other abs level [0.03416 0.01103 0.01483 0.00368 0.00356] gaps direction both [1 1 1]
+  single selector 1 relative positions [298.60833 301.76667 304.925   308.08333 311.24167] other abs level [0.03416 0.02036 0.01465 0.00658 0.00475] gaps direction both [1 1 1]
+on earlier templates. normalized similarity to the other earlier click
+0 [1 1 1] [0.67258]
+1 [1 1 1] [0.67258]
+137 windows, following mark <49 ms 5 0
+  series all 5 timing, direction, both [3 1 1]
+  series descent 5 timing, direction, both [3 1 1]
+  half width (-1 L, -2 R) 8 target ms, maxima [298.525   298.61667] [0.7397  0.87816]
+   other four largest [0.27479 0.27954]
+  half width (-1 L, -2 R) 4 target ms, maxima [298.525   298.61667] [0.74444 0.87928]
+   other four largest [0.2486  0.26983]
+  half width (-1 L, -2 R) 16 target ms, maxima [298.525   298.61667] [0.73468 0.87713]
+   other four largest [0.26621 0.29157]
+  half width (-1 L, -2 R) -1 target ms, maxima [298.525 298.625] [0.83253 0.87587]
+   other four largest [0.42194 0.48618]
+  half width (-1 L, -2 R) -2 target ms, maxima [298.525 298.625] [0.76768 0.84707]
+   other four largest [0.3918  0.45996]
+controls windows, following mark <49 ms 150 0
+  series all 150 timing, direction, both [84  0  0]
+  series ascent 35 timing, direction, both [17  0  0]
+  series descent 65 timing, direction, both [36  0  0]
+  series surface 50 timing, direction, both [31  0  0]
+  half width (-1 L, -2 R) 8 target ms, maxima [298.525   298.61667] [0.7397  0.87816]
+   all 150 p95, equal or higher [0.30289 0.29694] [0 0]
+   descent 65 p95, equal or higher [0.29283 0.27085] [0 0]
+   ascent 35 p95, equal or higher [0.28478 0.26398] [0 0]
+   surface 50 p95, equal or higher [0.33625 0.33507] [0 0]
+  half width (-1 L, -2 R) 4 target ms, maxima [298.525   298.61667] [0.74444 0.87928]
+   all 150 p95, equal or higher [0.31575 0.3065 ] [0 0]
+   descent 65 p95, equal or higher [0.29939 0.2818 ] [0 0]
+  half width (-1 L, -2 R) 16 target ms, maxima [298.525   298.61667] [0.73468 0.87713]
+   all 150 p95, equal or higher [0.30708 0.30883] [0 0]
+   descent 65 p95, equal or higher [0.29625 0.29137] [0 0]
+  half width (-1 L, -2 R) -1 target ms, maxima [298.525 298.625] [0.83253 0.87587]
+   all 150 p95, equal or higher [0.48576 0.52759] [0 0]
+   descent 65 p95, equal or higher [0.41818 0.48119] [0 0]
+  half width (-1 L, -2 R) -2 target ms, maxima [298.525 298.625] [0.76768 0.84707]
+   all 150 p95, equal or higher [0.51593 0.54728] [0 0]
+   descent 65 p95, equal or higher [0.38062 0.44379] [0 0]

@@ -1,0 +1,23 @@
+line pair, stage, class string for published labels/channel 1/channel 2/delay, pass, match, views agree
+9 10 surface 010101001 - - - False False False
+21 20 surface 010101101 010101101 010101101 010101101 True True True
+32 31 surface 010101101 010101101 010101101 010101101 True True True
+34 33 surface 010101101 - - - False False False
+42 43 surface 010000001000000100010 - - - False False False
+45 44 surface 011111011111110111011 - - - False False False
+72 71 descent 011101100 011101100 011101100 011101100 True True True
+93 92 surface 010101101 010101101 010101101 011101101 False False False
+95 94 surface 010101101 010101101 010101101 010101101 True True True
+113 112 surface 010101101 - - - False False False
+116 117 surface 010110001000 010110001000 010110001000 010110001000 True True True
+119 118 surface 0111101111111011110111 - - - False False False
+137 136 descent 01101101 01101101 01101101 01001111 False False False
+143 142 descent 01010111 01010111 01010111 01010111 True True True
+173 172 ascent 01001010111 01001010111 01001010111 01001010111 True True True
+184 183 ascent 0101001011 0101001011 0101001011 0101001011 True True True
+190 189 ascent 0101101010 - - - False False False
+descent tested first-match lag-match pair correct both 3 3 2 2 2 2
+ascent tested first-match lag-match pair correct both 3 2 2 2 2 2
+surface tested first-match lag-match pair correct both 11 5 4 4 4 4
+shallow tested first-match lag-match pair correct both 0 0 0 0 0 0
+all tested first-match lag-match pair correct both 17 10 8 8 8 8

@@ -1,0 +1,8 @@
+subset	arm	n	unknown	early	remaining	triple	triples_dates
+pool	near	29	20	1	5	3	1
+pool	stagger	39	20	6	13	0	0
+pool	offset	49	34	3	9	3	1
+stagger	near	23	15	1	5	2	1
+stagger	stagger	28	16	5	7	0	0
+offset	near	21	14	1	5	1	1
+offset	offset	30	19	3	6	2	1

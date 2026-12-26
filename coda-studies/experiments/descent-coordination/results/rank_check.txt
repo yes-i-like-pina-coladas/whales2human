@@ -1,0 +1,17 @@
+ms 0 certain failures 38 of 42
+ms 1 certain failures 33 of 42
+ms 2 certain failures 29 of 42
+all failed ranks in first bound confirmed? True
+all failed ranks in first bound confirmed? True
+all failed ranks in first bound confirmed? True
+additional failures established []
+061b strict improvements, conservative lower bounds [0, 15, 36, 51, 61, 67, 105, 110, 135]
+085a strict improvements, conservative lower bounds [0, 2]
+090a strict improvements, conservative lower bounds [0, 1, 23, 51, 57, 73]
+091a strict improvements, conservative lower bounds [42, 72]
+097a strict improvements, conservative lower bounds [0, 0]
+100b strict improvements, conservative lower bounds [0, 0, 37, 45, 145]
+103a strict improvements, conservative lower bounds [19, 36, 71, 89, 91, 127, 145]
+115b strict improvements, conservative lower bounds [0]
+133a strict improvements, conservative lower bounds [0, 23, 24, 37, 50, 62, 145]
+134a strict improvements, conservative lower bounds [73]

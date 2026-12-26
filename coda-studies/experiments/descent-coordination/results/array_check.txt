@@ -1,0 +1,65 @@
+20230504_081356_validated_clicks.csv rows, used/keyed, other 835 413 422
+20230504_085315_validated_clicks.csv rows, used/keyed, other 1261 0 1261
+20230504_085452_validated_clicks.csv rows, used/keyed, other 458 263 195
+localization_optical_dataset.csv rows, used/keyed, other 1672 1672 0
+3 Ali 102 linked 90
+3 Daren 95 linked 55
+8 Ali 82 linked 64
+8 Daren 53 linked 38
+4 Ali 74 linked 30
+4 Daren 142 linked 105
+9 Ali 49 linked 20
+9 Daren 79 linked 57
+sweep verified on 880 synthetic sets
+scene 3 all, linked 197 145
+peak offsets ms p05,50,95 [0.1867 2.3164 3.0602] outside 2ms, repeats 137 0
+3 n top E gain gap-ms fracSaved(shift,cycle) 6 1 0.62 -0.00277 129.30664 0.00164 0.107 lost {'few': 2}
+full H0 peak 3 n top E gain gap-ms fracSaved(shift,cycle) 6 1 0.617 -0.00672 129.0293 -0.00054 0.10753 lost {'few': 2}
+T_H0 whitened median |error| samples [0.068139  0.1695836] max 122.00377742 both within 2 120
+short, ties, exact, tried, disagreements, marks 0 0 0 6 74 178
+T_H0 linear median |error| samples [0.5579133 0.6488867] max 132.94903321 both within 2 88
+short, ties, exact, tried, disagreements, marks 0 0 0 6 71 178
+T_H0_loc whitened median |error| samples [0.0670559 0.1673413] max 122.00143346 both within 2 120
+short, ties, exact, tried, disagreements, marks 0 0 0 6 42 133
+T_H0_loc linear median |error| samples [0.5579133 0.6486544] max 132.95113684 both within 2 89
+short, ties, exact, tried, disagreements, marks 0 0 0 6 48 133
+optical delay coordinates short, ties, exact, tried, disagreements, marks 0 0 0 6 42 133
+scene 8 all, linked 135 102
+peak offsets ms p05,50,95 [0.1758 1.7656 2.9684] outside 2ms, repeats 55 0
+8 n top E gain gap-ms fracSaved(shift,cycle) 3 0 0.307 0.00196 213.3099 0.01679 0.11692 lost {'few': 9}
+full H0 peak 8 n top E gain gap-ms fracSaved(shift,cycle) 3 0 0.307 0.00323 213.52865 0.01775 0.11584 lost {'few': 9}
+T_H0 whitened median |error| samples [0.3820937 0.4071329] max 108.09781568 both within 2 77
+short, ties, exact, tried, disagreements, marks 0 0 0 3 17 58
+T_H0 linear median |error| samples [0.7521171 0.6011631] max 112.23969196 both within 2 59
+short, ties, exact, tried, disagreements, marks 0 0 0 3 16 58
+T_H0_loc whitened median |error| samples [0.3593909 0.3809874] max 108.04039158 both within 2 77
+short, ties, exact, tried, disagreements, marks 0 0 0 3 11 46
+T_H0_loc linear median |error| samples [0.7531947 0.6058519] max 112.23931268 both within 2 59
+short, ties, exact, tried, disagreements, marks 0 0 0 3 12 46
+optical delay coordinates short, ties, exact, tried, disagreements, marks 0 0 0 3 10 46
+scene 4 all, linked 216 135
+peak offsets ms p05,50,95 [0.1445 1.582  3.0127] outside 2ms, repeats 70 0
+4 n top E gain gap-ms fracSaved(shift,cycle) 4 2 0.411 0.05255 102.52734 0.02091 0.15458 lost {'few': 6}
+full H0 peak 4 n top E gain gap-ms fracSaved(shift,cycle) 4 0 0.412 0.05003 101.62891 0.02611 0.16181 lost {'few': 6}
+T_H0 whitened median |error| samples [0.0935796 0.1353099] max 134.5752746 both within 2 115
+short, ties, exact, tried, disagreements, marks 0 0 0 4 41 129
+T_H0 linear median |error| samples [0.6446057 0.981891 ] max 133.0611403 both within 2 76
+short, ties, exact, tried, disagreements, marks 0 0 0 4 34 129
+T_H0_loc whitened median |error| samples [0.0923746 0.1342869] max 134.5752746 both within 2 115
+short, ties, exact, tried, disagreements, marks 1 0 0 3 19 54
+T_H0_loc linear median |error| samples [0.6446409 0.9825982] max 133.0611403 both within 2 77
+short, ties, exact, tried, disagreements, marks 1 0 0 3 15 54
+optical delay coordinates short, ties, exact, tried, disagreements, marks 1 0 0 3 21 54
+scene 9 all, linked 128 77
+peak offsets ms p05,50,95 [0.3047 1.9551 4.3053] outside 2ms, repeats 63 0
+9 n top E gain gap-ms fracSaved(shift,cycle) 3 0 0.311 0.01147 138.01562 0.0116 0.10102 lost {'few': 5}
+full H0 peak 9 n top E gain gap-ms fracSaved(shift,cycle) 3 0 0.312 0.00865 138.2526 0.00783 0.09907 lost {'few': 5}
+T_H0 whitened median |error| samples [0.3295037 0.4998696] max 84.13026861 both within 2 44
+short, ties, exact, tried, disagreements, marks 0 0 0 3 33 83
+T_H0 linear median |error| samples [1.1292924 0.8366516] max 133.04944438 both within 2 30
+short, ties, exact, tried, disagreements, marks 0 0 0 3 34 83
+T_H0_loc whitened median |error| samples [0.3016481 0.484493 ] max 90.24462671 both within 2 43
+short, ties, exact, tried, disagreements, marks 1 0 0 2 15 37
+T_H0_loc linear median |error| samples [1.1297358 0.8389839] max 133.0569321 both within 2 30
+short, ties, exact, tried, disagreements, marks 1 0 0 2 14 37
+optical delay coordinates short, ties, exact, tried, disagreements, marks 1 0 0 2 13 37

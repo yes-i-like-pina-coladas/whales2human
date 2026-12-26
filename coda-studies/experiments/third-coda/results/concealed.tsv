@@ -1,0 +1,5 @@
+predictor	subtract	n_cal	n_check	threshold	false_hits	target	checks_ge_target	decision
+1	1	16	21	0.069730	3	0.021922	20	abstain
+1	0	16	21	0.598054	1	0.478605	16	abstain
+2	1	16	21	0.081883	2	0.023951	19	abstain
+2	0	16	21	0.623121	0	0.473054	16	abstain

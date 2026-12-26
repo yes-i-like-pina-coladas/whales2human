@@ -1,0 +1,114 @@
+20230504_081356_validated_clicks.csv rows, used/keyed, other 835 413 422
+20230504_085315_validated_clicks.csv rows, used/keyed, other 1261 0 1261
+20230504_085452_validated_clicks.csv rows, used/keyed, other 458 263 195
+localization_optical_dataset.csv rows, used/keyed, other 1672 1672 0
+3 Ali 102 linked 90
+3 Daren 95 linked 55
+8 Ali 82 linked 64
+8 Daren 53 linked 38
+4 Ali 74 linked 30
+4 Daren 142 linked 105
+9 Ali 49 linked 20
+9 Daren 79 linked 57
+3 n top E gain gap-ms fracSaved(shift,cycle) 6 1 0.62 -0.00277 129.30664 0.00164 0.107 lost {'few': 2}
+8 n top E gain gap-ms fracSaved(shift,cycle) 3 0 0.307 0.00196 213.3099 0.01679 0.11692 lost {'few': 9}
+4 n top E gain gap-ms fracSaved(shift,cycle) 4 2 0.411 0.05255 102.52734 0.02091 0.15458 lost {'few': 6}
+9 n top E gain gap-ms fracSaved(shift,cycle) 3 0 0.311 0.01147 138.01562 0.0116 0.10102 lost {'few': 5}
+search radius samples 128
+scene 3
+  peak error us med, absolute 95%, repeated peaks [226.563 199.219  50.781] [480.469 481.25  481.25 ] [0, 0, 0]
+  correlation medians [0.8433 0.8213]
+  linked 145
+  versus sign 1 median |error| samples [3.761 7.525] within 2 samples per axis and both 49 18 11
+  versus sign -1 median |error| samples [ 7.505 89.534] within 2 samples per axis and both 25 1 0
+  delay split measured {'large': 6}
+  delay split measured-linked {'conflict': 1, 'large': 5}
+  delay split published-linked {'conflict': 1, 'large': 5}
+  H0 3 n top E gain gap-ms fracSaved(shift,cycle) 6 1 0.62 -0.0025 129.40495 0.00189 0.10638 lost {'few': 2}
+  H1 3 n top E gain gap-ms fracSaved(shift,cycle) 6 1 0.63 -0.00307 129.45703 0.00153 0.10621 lost {'few': 2}
+  H2 3 n top E gain gap-ms fracSaved(shift,cycle) 6 1 0.625 -0.00309 129.22591 0.00086 0.10732 lost {'few': 2}
+scene 8
+  peak error us med, absolute 95%, repeated peaks [226.562 242.188 164.062] [490.625 493.359 488.281] [0, 0, 0]
+  correlation medians [0.8961 0.8049]
+  linked 102
+  versus sign 1 median |error| samples [ 8.855 20.428] within 2 samples per axis and both 20 18 5
+  versus sign -1 median |error| samples [ 9.855 76.654] within 2 samples per axis and both 16 0 0
+  delay split measured {'conflict': 1, 'large': 2}
+  delay split measured-linked {'conflict': 1, 'large': 2}
+  delay split published-linked {'conflict': 1, 'large': 2}
+  H0 8 n top E gain gap-ms fracSaved(shift,cycle) 3 0 0.307 0.00213 213.14062 0.01698 0.11774 lost {'few': 9}
+  H1 8 n top E gain gap-ms fracSaved(shift,cycle) 3 0 0.308 0.00152 213.24609 0.01713 0.11762 lost {'few': 9}
+  H2 8 n top E gain gap-ms fracSaved(shift,cycle) 3 0 0.308 0.00159 213.13151 0.01699 0.11776 lost {'few': 9}
+scene 4
+  peak error us med, absolute 95%, repeated peaks [224.609 287.109  93.75 ] [451.172 437.5   406.25 ] [0, 0, 0]
+  correlation medians [0.8473 0.8088]
+  linked 135
+  versus sign 1 median |error| samples [ 2.121 12.802] within 2 samples per axis and both 67 44 30
+  versus sign -1 median |error| samples [36.024 71.12 ] within 2 samples per axis and both 5 2 0
+  delay split measured {'large': 4}
+  delay split measured-linked {'conflict': 1, 'large': 2, 'short': 1}
+  delay split published-linked {'conflict': 1, 'large': 2, 'short': 1}
+  H0 4 n top E gain gap-ms fracSaved(shift,cycle) 4 2 0.41 0.05287 102.49316 0.02092 0.15482 lost {'few': 6}
+  H1 4 n top E gain gap-ms fracSaved(shift,cycle) 4 2 0.411 0.05263 102.50977 0.02097 0.15462 lost {'few': 6}
+  H2 4 n top E gain gap-ms fracSaved(shift,cycle) 4 2 0.405 0.05205 102.4082 0.02135 0.15549 lost {'few': 6}
+scene 9
+  peak error us med, absolute 95%, repeated peaks [375.    355.469 179.688] [486.914 498.633 432.227] [0, 0, 0]
+  correlation medians [0.8429 0.7641]
+  linked 77
+  versus sign 1 median |error| samples [13.686 19.193] within 2 samples per axis and both 23 14 2
+  versus sign -1 median |error| samples [14.432 83.068] within 2 samples per axis and both 3 1 0
+  delay split measured {'large': 3}
+  delay split measured-linked {'large': 2, 'short': 1}
+  delay split published-linked {'large': 2, 'short': 1}
+  H0 9 n top E gain gap-ms fracSaved(shift,cycle) 3 0 0.31 0.01158 137.97786 0.01213 0.10136 lost {'few': 5}
+  H1 9 n top E gain gap-ms fracSaved(shift,cycle) 3 0 0.308 0.01159 137.86458 0.01217 0.10182 lost {'few': 5}
+  H2 9 n top E gain gap-ms fracSaved(shift,cycle) 3 0 0.31 0.01199 137.80729 0.01245 0.10213 lost {'few': 5}
+search radius samples 512
+scene 3
+  peak error us med, absolute 95%, repeated peaks [ 777.344 1128.906 1757.812] [1989.063 1992.969 2000.   ] [0, 0, 0]
+  correlation medians [0.8489 0.8202]
+  linked 145
+  versus sign 1 median |error| samples [4.091 8.004] within 2 samples per axis and both 49 33 22
+  versus sign -1 median |error| samples [12.147 97.382] within 2 samples per axis and both 19 1 0
+  delay split measured {'large': 6}
+  delay split measured-linked {'conflict': 1, 'large': 5}
+  delay split published-linked {'conflict': 1, 'large': 5}
+  H0 3 n top E gain gap-ms fracSaved(shift,cycle) 6 1 0.622 -0.00148 129.08073 0.00046 0.10789 lost {'few': 2}
+  H1 3 n top E gain gap-ms fracSaved(shift,cycle) 6 1 0.623 -0.00301 129.38086 0.00116 0.10655 lost {'few': 2}
+  H2 3 n top E gain gap-ms fracSaved(shift,cycle) 6 1 0.625 -0.00346 129.19792 0.00179 0.10855 lost {'few': 2}
+scene 8
+  peak error us med, absolute 95%, repeated peaks [1375.    1324.219 1093.75 ] [1985.547 1989.453 1984.375] [0, 0, 0]
+  correlation medians [0.8588 0.7981]
+  linked 102
+  versus sign 1 median |error| samples [ 5.375 30.616] within 2 samples per axis and both 36 13 8
+  versus sign -1 median |error| samples [11.162 75.463] within 2 samples per axis and both 11 0 0
+  delay split measured {'conflict': 1, 'large': 2}
+  delay split measured-linked {'conflict': 1, 'large': 2}
+  delay split published-linked {'conflict': 1, 'large': 2}
+  H0 8 n top E gain gap-ms fracSaved(shift,cycle) 3 0 0.307 0.00322 213.74479 0.01756 0.11613 lost {'few': 9}
+  H1 8 n top E gain gap-ms fracSaved(shift,cycle) 3 0 0.307 0.00271 213.79167 0.01693 0.11478 lost {'few': 9}
+  H2 8 n top E gain gap-ms fracSaved(shift,cycle) 3 0 0.308 0.00272 213.54427 0.0158 0.11595 lost {'few': 9}
+scene 4
+  peak error us med, absolute 95%, repeated peaks [345.703 380.859 226.562] [1958.008 1970.703 1949.219] [0, 0, 0]
+  correlation medians [0.8546 0.826 ]
+  linked 135
+  versus sign 1 median |error| samples [ 3.091 15.444] within 2 samples per axis and both 60 41 29
+  versus sign -1 median |error| samples [29.955 73.666] within 2 samples per axis and both 6 1 0
+  delay split measured {'large': 4}
+  delay split measured-linked {'conflict': 1, 'large': 2, 'short': 1}
+  delay split published-linked {'conflict': 1, 'large': 2, 'short': 1}
+  H0 4 n top E gain gap-ms fracSaved(shift,cycle) 4 2 0.407 0.05282 102.79785 0.01943 0.15531 lost {'few': 6}
+  H1 4 n top E gain gap-ms fracSaved(shift,cycle) 4 2 0.412 0.05125 102.13281 0.0212 0.15852 lost {'few': 6}
+  H2 4 n top E gain gap-ms fracSaved(shift,cycle) 4 2 0.414 0.05123 102.73145 0.01793 0.15393 lost {'few': 6}
+scene 9
+  peak error us med, absolute 95%, repeated peaks [554.687 574.219 255.859] [1658.594 1743.555 1913.867] [0, 0, 0]
+  correlation medians [0.8191 0.7533]
+  linked 77
+  versus sign 1 median |error| samples [18.04  25.364] within 2 samples per axis and both 20 14 2
+  versus sign -1 median |error| samples [21.951 83.652] within 2 samples per axis and both 3 0 0
+  delay split measured {'large': 3}
+  delay split measured-linked {'large': 2, 'short': 1}
+  delay split published-linked {'large': 2, 'short': 1}
+  H0 9 n top E gain gap-ms fracSaved(shift,cycle) 3 0 0.312 0.01212 137.98828 0.01287 0.10221 lost {'few': 5}
+  H1 9 n top E gain gap-ms fracSaved(shift,cycle) 3 0 0.309 0.01135 137.64844 0.01252 0.10324 lost {'few': 5}
+  H2 9 n top E gain gap-ms fracSaved(shift,cycle) 3 0 0.308 0.01274 137.61979 0.01258 0.10276 lost {'few': 5}

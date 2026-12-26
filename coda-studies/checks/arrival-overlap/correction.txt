@@ -1,0 +1,84 @@
+input exceptions {'S19A incomplete': 19, 'S19A unknown': 157, 'S04 unknown sheets': 8, 'S04 unknown rows': 243}
+conflict rows all views {'090a': 8, '090b': 8, '091a': 8, '091b': 11, '119a': 37, '119b': 37, '140a': 9, '140b': 9}
+view 061b end 26800.0 n 1263 outside 0 disputed 0
+view 078a end 35570.0 n 182 outside 0 disputed 0
+view 085a end 34230.0 n 422 outside 0 disputed 0
+view 090b end 32455.0 n 295 outside 0 disputed 8
+view 091a end 40304.1 n 119 outside 0 disputed 8
+view 097a end 26573.7 n 43 outside 0 disputed 0
+view 100a end 21049.4 n 47 outside 0 disputed 0
+view 103a end 44695.2 n 132 outside 0 disputed 0
+view 106a end 30625.0 n 104 outside 58 disputed 0
+view 114b end 23360.0 n 50 outside 0 disputed 0
+view 115b end 9494.8 n 44 outside 0 disputed 0
+view 119a end 33440.0 n 95 outside 0 disputed 37
+view 134a end 26174.96 n 42 outside 0 disputed 0
+view sw140a_Coda_15 end 169.061 n 17 outside 0 disputed 3
+view sw140a_Coda_16 end 142.541 n 23 outside 0 disputed 6
+view sw140a_Coda_2 end 138.122 n 32 outside 0 disputed 0
+view sw140a_Coda_3 end 55.691 n 16 outside 0 disputed 0
+view sw140b_Coda_11 end 128.177 n 34 outside 0 disputed 0
+view sw140b_Coda_12 end 117.845 n 28 outside 0 disputed 0
+view sw140b_Coda_13 end 68.508 n 20 outside 0 disputed 0
+view sw140b_Coda_14 end 66.133 n 10 outside 0 disputed 0
+view sw140b_Coda_25 end 160.221 n 79 outside 0 disputed 0
+view sw143a_Coda_1 end 29.967 n 8 outside 0 disputed 0
+view sw143a_Coda_2 end 201.105 n 18 outside 0 disputed 0
+view sw143a_Coda_3 end 121.326 n 25 outside 0 disputed 0
+view sw143a_Coda_4 end 44.199 n 6 outside 0 disputed 0
+view sw143a_Coda_5 end 70.773 n 15 outside 0 disputed 0
+view sw143a_Coda_6 end 110.718 n 9 outside 0 disputed 0
+view sw143a_Coda_7 end 209.945 n 54 outside 0 disputed 0
+view sw143a_Coda_9 end 162.431 n 5 outside 0 disputed 0
+guard 2000 106 wearer, selected, unknown [781, 313, 1]
+guard 2000 091 wearer, selected, unknown [158, 55, 1]
+guard 2000 140 wearer, selected, unknown [219, 57, 0]
+injection 0 intercept, sine, cosine [-0.00656, 0.002672, 0.004003]
+day 106 3 [0.6344, 0.63628, 0.6378, 0.6344]
+day 114 5 [2.20197, 2.20084, 2.20227, 2.20197]
+day 119 5 [0.03038, 0.02992, 0.03103, 0.03038]
+day 061 185 [0.13669, 0.13691, 0.13691, 0.13669]
+day 078 28 [0.10834, 0.10624, 0.10437, 0.10834]
+day 085 77 [0.08793, 0.08681, 0.08663, 0.08793]
+day 090 9 [0.16958, 0.17145, 0.17114, 0.16958]
+panel 106 last matched,median,fit,known shift [0.481327, 0.481206, 0.48145, 0.481327] gain vs each % [-0.0255, -0.0506] wins 2 omit vs each % [[-0.1481, -0.1095], [0.0926, -0.0067]] bootstrap vs repeat [-0.0016, 0.0016]
+day 091 21 [0.21676, 0.21501, 0.2152, 0.21676]
+day 097 3 [0.01758, 0.01945, 0.02109, 0.01758]
+day 100 3 [0.08833, 0.08646, 0.08339, 0.08833]
+day 103 19 [0.03305, 0.03069, 0.03091, 0.03305]
+day 115 1 [0.0126, 0.00698, 0.00423, 0.0126]
+day 134 7 [0.05154, 0.04913, 0.04538, 0.05154]
+panel 091 last matched,median,fit,known shift [0.069975, 0.067954, 0.066699, 0.069975] gain vs each % [4.6815, 1.8456] wins 5 omit vs each % [[2.772, 1.0523], [8.9114, 4.0036]] bootstrap vs repeat [0.0001, 0.0061]
+day 140 43 [0.12854, 0.12762, 0.12711, 0.12854]
+day 143 14 [0.0624, 0.05758, 0.05592, 0.0624]
+panel 140 last matched,median,fit,known shift [0.095467, 0.092603, 0.091516, 0.095467] gain vs each % [4.1386, 1.1738] wins 2 omit vs each % [[1.1112, 0.4027], [10.375, 2.8825]] bootstrap vs repeat -
+injection 0.1 intercept, sine, cosine [-0.00656, 0.102672, 0.004003]
+panel 106 last matched,median,fit,known shift [0.51303, 0.503706, 0.48145, 0.481327] gain vs each % [6.1556, 4.4185] wins 6 omit vs each % [[5.0333, 3.3301], [16.1648, 12.5586]] bootstrap vs repeat [0.0183, 0.042]
+panel 091 last matched,median,fit,known shift [0.094753, 0.09513, 0.066699, 0.069975] gain vs each % [29.6074, 29.8864] wins 6 omit vs each % [[24.5586, 23.2091], [42.5034, 43.0285]] bootstrap vs repeat [0.019, 0.035]
+panel 140 last matched,median,fit,known shift [0.116279, 0.120081, 0.091516, 0.095467] gain vs each % [21.2965, 23.7883] wins 2 omit vs each % [[13.1465, 14.4391], [35.1315, 38.9503]] bootstrap vs repeat -
+guard 10000 106 wearer, selected, unknown [781, 311, 1]
+guard 10000 091 wearer, selected, unknown [158, 52, 1]
+guard 10000 140 wearer, selected, unknown [219, 56, 0]
+injection 0 intercept, sine, cosine [-0.006926, 0.001535, 0.005281]
+day 106 3 [0.6344, 0.63628, 0.63867, 0.6344]
+day 114 5 [2.20197, 2.20084, 2.20237, 2.20197]
+day 119 5 [0.03038, 0.02992, 0.03067, 0.03038]
+day 061 184 [0.13738, 0.13762, 0.13756, 0.13738]
+day 078 28 [0.10834, 0.10624, 0.10409, 0.10834]
+day 085 76 [0.09011, 0.0891, 0.08901, 0.09011]
+day 090 9 [0.1615, 0.16337, 0.16446, 0.1615]
+panel 106 last matched,median,fit,known shift [0.480583, 0.48048, 0.480975, 0.480583] gain vs each % [-0.0816, -0.103] wins 2 omit vs each % [[-0.2149, -0.1723], [0.0557, -0.0392]] bootstrap vs repeat [-0.0022, 0.0015]
+day 091 19 [0.22571, 0.22378, 0.22374, 0.22571]
+day 097 3 [0.01758, 0.01945, 0.02142, 0.01758]
+day 100 3 [0.08833, 0.08646, 0.08211, 0.08833]
+day 103 19 [0.03305, 0.03069, 0.03071, 0.03305]
+day 115 1 [0.0126, 0.00698, 0.00217, 0.0126]
+day 134 6 [0.05235, 0.0486, 0.04349, 0.05235]
+panel 091 last matched,median,fit,known shift [0.071603, 0.069328, 0.067272, 0.071603] gain vs each % [6.0488, 2.9654] wins 5 omit vs each % [[3.7309, 1.8394], [11.7783, 6.3982]] bootstrap vs repeat [0.0003, 0.0081]
+day 140 42 [0.11607, 0.115, 0.11434, 0.11607]
+day 143 14 [0.0624, 0.05758, 0.05498, 0.0624]
+panel 140 last matched,median,fit,known shift [0.089236, 0.086294, 0.084656, 0.089236] gain vs each % [5.1317, 1.8975] wins 2 omit vs each % [[1.4974, 0.5811], [11.8923, 4.5266]] bootstrap vs repeat -
+injection 0.1 intercept, sine, cosine [-0.006926, 0.101535, 0.005281]
+panel 106 last matched,median,fit,known shift [0.511955, 0.503267, 0.480975, 0.480583] gain vs each % [6.0514, 4.4294] wins 6 omit vs each % [[4.9531, 3.3274], [15.9561, 12.6034]] bootstrap vs repeat [0.0182, 0.0404]
+panel 091 last matched,median,fit,known shift [0.096771, 0.098061, 0.067272, 0.071603] gain vs each % [30.4835, 31.3985] wins 6 omit vs each % [[25.2357, 25.1352], [42.5187, 44.0358]] bootstrap vs repeat [0.0201, 0.0381]
+panel 140 last matched,median,fit,known shift [0.110176, 0.114563, 0.084656, 0.089236] gain vs each % [23.1627, 26.1049] wins 2 omit vs each % [[14.7646, 16.7326], [36.2296, 40.1214]] bootstrap vs repeat -

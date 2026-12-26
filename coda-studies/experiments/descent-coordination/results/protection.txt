@@ -1,0 +1,30 @@
+O, E 116 48.351624775
+eligible protections, protected descents, minimum O/E, deletion count at minimum,
+additional ideal/arbitrary verifications above 1.33, minimum deletions for date ratio ≤1 by published and block1 (— if unreachable)
+raw min3 False marks masked 0 short 0 gap 46 direction 16 lost gaps [] lost directions []
+  gap 46 17 1.036232 70 14 15 — —
+  union 55 18 1.22377 61 5 6 — —
+audio min3 False marks masked 3 short 1 gap 45 direction 15 lost gaps [189] lost directions [136]
+  gap 45 17 1.014562 71 15 16 — —
+  union 55 18 1.22377 61 5 6 — —
+audio min3 True marks masked 3 short 1 gap 44 direction 15 lost gaps [136, 189] lost directions [136]
+  gap 44 16 0.992856 72 16 17 — 12
+  union 54 17 1.202523 62 6 7 — —
+tight min3 False marks masked 15 short 1 gap 39 direction 15 lost gaps [189, 1448, 1665, 2838, 3707, 3720, 3731] lost directions [136]
+  gap 39 17 0.886218 77 21 22 — —
+  union 49 18 1.098748 67 11 12 — —
+tight min3 True marks masked 15 short 1 gap 38 direction 15 lost gaps [136, 189, 1448, 1665, 2838, 3707, 3720, 3731] lost directions [136]
+  gap 38 16 0.864231 78 22 23 — 12
+  union 48 17 1.07723 68 12 13 — —
+flag min3 False marks masked 17 short 1 gap 38 direction 15 lost gaps [189, 1448, 1662, 1665, 2838, 3707, 3720, 3731] lost directions [136]
+  gap 38 17 0.864969 78 22 23 — —
+  union 48 18 1.078138 68 12 13 — —
+flag min3 True marks masked 17 short 1 gap 37 direction 15 lost gaps [136, 189, 1448, 1662, 1665, 2838, 3707, 3720, 3731] lost directions [136]
+  gap 37 16 0.842926 79 23 24 — 12
+  union 47 17 1.056566 69 13 14 — —
+both min3 False marks masked 21 short 1 gap 35 direction 15 lost gaps [189, 352, 1157, 1190, 1448, 1662, 1665, 2838, 3707, 3720, 3731] lost directions [136]
+  gap 35 16 0.799754 81 25 26 — 12
+  union 45 17 1.0146 71 15 16 — —
+both min3 True marks masked 21 short 1 gap 34 direction 15 lost gaps [136, 189, 352, 1157, 1190, 1448, 1662, 1665, 2838, 3707, 3720, 3731] lost directions [136]
+  gap 34 15 0.77757 82 26 27 — 9
+  union 44 16 0.992893 72 16 17 — 13

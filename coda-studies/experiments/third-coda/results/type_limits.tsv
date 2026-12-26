@@ -1,0 +1,9 @@
+role	control	unresolved	codes	verified0	verified1	best_accuracy	min_switch	max_switch
+wearer	stagger	missing	3	0.250000	0.263158	0.156579	0.000000	1.000000
+wearer	stagger	quiet	3	0.250000	0.263158	0.156579	0.000000	0.152632
+wearer	offset	missing	2	0.181818	0.294118	0.147059	0.000000	1.000000
+wearer	offset	quiet	2	0.181818	0.294118	0.147059	0.000000	0.058824
+prior	stagger	missing	5	0.277778	0.466667	0.261111	0.000000	1.000000
+prior	stagger	quiet	5	0.277778	0.466667	0.261111	0.000000	0.255556
+prior	offset	missing	5	0.333333	0.500000	0.273810	0.000000	1.000000
+prior	offset	quiet	5	0.333333	0.500000	0.273810	0.000000	0.255952

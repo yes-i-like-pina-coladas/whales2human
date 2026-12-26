@@ -1,0 +1,18 @@
+date	tag	start_s	end_s	reference_tag	first_line	last_line	question
+2015-03-31	sw15_090a	29052	29144	sw15_090a	2171	2185	match four onsets and test caller identity
+2015-03-31	sw15_090b	27603	27695	sw15_090a	2171	2185	match four onsets and test caller identity
+2015-03-31	sw15_090c	24263	24355	sw15_090a	2171	2185	match four onsets and test caller identity
+2015-03-02	sw15_061b	14537	14546	sw15_061b	418	423	421.3 and 423.1 could be the same click
+2015-03-02	sw15_061b	15608	15614	sw15_061b	558	560	558.5 and 558.6 near 560.2
+2015-03-02	sw15_061b	15641	15652	sw15_061b	576	580	579.2 near 580.1
+2015-03-02	sw15_061b	16167	16176	sw15_061b	752	756	754.3 and 754.5 near 755.1 and 755.2
+2015-03-02	sw15_061b	16816	16827	sw15_061b	823	826	825.2 near 826.1
+2015-03-02	sw15_061b	16827	16836	sw15_061b	830	832	831.5 near 832.1
+2015-03-02	sw15_061b	17431	17438	sw15_061b	962	964	first onsets and the final click of 962
+2015-03-02	sw15_061c	10673	10744	sw15_061b	418	423	seek direct counterparts in the guarded interval for lines 418 to 423
+2015-03-02	sw15_061c	11744	11812	sw15_061b	558	560	seek direct counterparts in the guarded interval for lines 558 to 560
+2015-03-02	sw15_061c	11777	11850	sw15_061b	576	580	seek direct counterparts in the guarded interval for lines 576 to 580
+2015-03-02	sw15_061c	12303	12374	sw15_061b	752	756	seek direct counterparts in the guarded interval for lines 752 to 756
+2015-03-02	sw15_061c	12952	13025	sw15_061b	823	826	seek direct counterparts in the guarded interval for lines 823 to 826
+2015-03-02	sw15_061c	12963	13034	sw15_061b	830	832	seek direct counterparts in the guarded interval for lines 830 to 832
+2015-03-02	sw15_061c	13567	13636	sw15_061b	962	964	seek direct counterparts in the guarded interval for lines 962 to 964

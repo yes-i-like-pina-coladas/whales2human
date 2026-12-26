@@ -1,0 +1,26 @@
+S19A and 219 S07 files checked. Crop join 218
+selected 65 stretches 2559 rows 116 pairs
+date tag group rows shared shape stretches W O near down other unknown stereo-window
+2014-04-16 106a 2014-04-16 105 2 0 4 49 49 2 0 0 2 0
+2014-04-24 114b 2014-04-24 50 0 0 1 13 15 0 0 0 0 0
+2014-04-29 119a 2014-04-29 95 0 0 2 16 36 2 0 2 0 0
+2015-03-02 061b 2015-03-02 1270 45 0 17 405 801 51 9 42 0 17
+2015-03-19 078a 2015-03-19 182 16 0 3 66 78 4 0 4 0 0
+2015-03-26 085a 2015-03-26 427 20 0 9 185 146 16 2 14 0 0
+2015-03-31 090a 2015-03-31 333 15 1 12 138 121 11 6 5 0 0
+2015-04-01 091a 2015-03-31 119 11 4 4 53 42 4 2 2 0 0
+2015-04-07 097a 2015-04-07 44 3 2 1 12 20 2 2 0 0 0
+2015-04-10 100b 2015-04-07 173 12 5 3 55 46 7 5 2 0 0
+2016-04-12 103a 2016-04-12 134 3 1 5 44 61 8 7 1 0 0
+2016-04-24 115b 2016-04-24 45 0 0 1 7 38 1 1 0 0 0
+2016-05-12 133a 2016-05-12 52 3 0 1 16 17 7 7 0 0 0
+2016-05-13 134a 2016-05-12 42 3 0 2 17 13 1 1 0 0 0
+overlap of nominal wear intervals at both starts, estimated clocks of PR 2858
+061b extra tag has own S19A? False
+061b 0 [('down', 2), ('down-stereo', 2), ('other', 8), ('other-stereo', 8)]
+061b 5 [('down', 2), ('down-stereo', 2), ('other', 8), ('other-stereo', 8)]
+061b 10 [('down', 2), ('down-stereo', 2), ('other', 8), ('other-stereo', 8)]
+090a extra tag has own S19A? False
+090a 0 [('down', 6), ('other', 2)]
+090a 5 [('down', 6), ('other', 2)]
+090a 10 [('down', 6), ('other', 2)]

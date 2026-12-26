@@ -1,0 +1,6 @@
+tag	clock_s	ms	individually	common_max
+106a	150	10	1	1
+134a	30	2	2	1
+134a	30	10	5	2
+134a	150	2	15	1
+134a	150	10	25	5

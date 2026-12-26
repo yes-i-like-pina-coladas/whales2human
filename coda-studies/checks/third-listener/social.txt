@@ -1,0 +1,111 @@
+timing only {'rows': 3840, 'matches': 1470} {'rows': 5731, 'matches': 5731}
+calls guard,offset 2 0 {'candidate': 850, 'no unique C': 554, 'short': 120, 'collision': 20, 'fast': 56, 'kept': 85, 'fast C': 38, 'unknown': 11, 'ambiguous': 1, 'tied': 3}
+panel 106a n,overlap,fit 85 52 51
+overlap False n 33 total,mean [14.0, 0.424242]  
+overlap True n 52 total,mean [20.0, 0.384615]  
+106a n,ov,fit 3 1 1 outcome sum ov,other [0.0, 0.0] errors [0.016284, 0.020414, 0.019062]
+061b n,ov,fit 79 50 49 outcome sum ov,other [20.0, 13.0] errors [0.284738, 0.292493, 0.285393]
+078a n,ov,fit 2 0 0 outcome sum ov,other [0.0, 1.0] errors [0.342196, 0.31545, 0.323391]
+085a n,ov,fit 1 1 1 outcome sum ov,other [0.0, 0.0] errors [0.092671, 0.070418, 0.052965]
+dates 4 loss [0.183972, 0.174694, 0.170202] gain [0.009278, 0.004491]
+omit range [0.003456, 0.000171] [0.014956, 0.008635]
+fit only 3 [0.126351, 0.12279, 0.112501] gain 0.010289
+panel 091a n,overlap,fit 0 0 0
+C recent 10s
+panel 106a n,overlap,fit 69 44 44
+overlap False n 25 total,mean [13.0, 0.52]  
+overlap True n 44 total,mean [20.0, 0.454545]  
+dates 3 loss [0.197147, 0.185488, 0.18314] gain [0.011659, 0.002349]
+omit range [0.003784, -0.00104] [0.02005, 0.008621]
+fit only 2 [0.152748, 0.151532, 0.140981] gain 0.010551
+panel 091a n,overlap,fit 0 0 0
+motion guard,offset 2 0 {'candidate': 242, 'fast': 22, 'fast C': 15, 'kept': 80, 'short': 121, 'collision': 18, 'tied': 1}
+panel 106a n,overlap,fit 73 44 43
+overlap False n 29 total,mean [69.46877, 2.395475] before,mean_abs_before,mean_abs_after [2.15018, 2.966456, 3.395455]
+overlap True n 44 total,mean [110.711928, 2.51618] before,mean_abs_before,mean_abs_after [2.188205, 3.601859, 3.817488]
+106a n,ov,fit 2 1 1 outcome sum ov,other [9.479151, 8.930384] errors [0.834433, 0.772761, 0.793979]
+061b n,ov,fit 55 31 30 outcome sum ov,other [40.744501, 59.552215] errors [1.698761, 1.705129, 1.794165]
+078a n,ov,fit 5 2 2 outcome sum ov,other [1.380152, 1.616956] errors [1.430146, 1.389211, 1.387988]
+085a n,ov,fit 4 3 3 outcome sum ov,other [-2.725635, -0.630784] errors [0.76539, 0.765038, 0.74273]
+090b n,ov,fit 7 7 7 outcome sum ov,other [61.833759, 0.0] errors [2.401923, 2.411923, 2.565658]
+dates 5 loss [1.426131, 1.408813, 1.456904] gain [1.214342, -3.41362]
+omit range [0.395763, -4.27386] [2.042625, -1.872182]
+fit only 5 [1.633163, 1.659909, 1.722117] gain -3.747659
+panel 091a n,overlap,fit 7 4 4
+overlap False n 3 total,mean [29.093184, 9.697728] before,mean_abs_before,mean_abs_after [8.280361, 8.280361, 9.697728]
+overlap True n 4 total,mean [40.099088, 10.024772] before,mean_abs_before,mean_abs_after [10.493558, 10.493558, 10.024772]
+103a n,ov,fit 1 1 1 outcome sum ov,other [14.391905, 0.0] errors [1.805382, 1.784735, 1.911967]
+115b n,ov,fit 5 2 2 outcome sum ov,other [14.366416, 29.093184] errors [1.309058, 1.349008, 1.353324]
+134a n,ov,fit 1 1 1 outcome sum ov,other [11.340767, 0.0] errors [0.018158, 0.020141, 0.035332]
+dates 3 loss [1.044199, 1.051295, 1.100208] gain [-0.679488, -4.652656]
+omit range [-3.159442, -7.891055] [1.023527, -1.424754]
+fit only 3 [0.717444, 0.709103, 0.76732] gain -8.209956
+inputs verified: 220 files
+stereo movement 0 Counter()
+calls guard,offset 10 0 {'candidate': 850, 'no unique C': 554, 'short': 120, 'collision': 23, 'fast': 56, 'kept': 82, 'fast C': 38, 'unknown': 11, 'ambiguous': 1, 'tied': 3}
+panel 106a n,overlap,fit 82 49 47
+overlap False n 33 total,mean [14.0, 0.424242]  
+overlap True n 49 total,mean [20.0, 0.408163]  
+106a n,ov,fit 2 0 0 outcome sum ov,other [0.0, 0.0] errors [0.017397, 0.024028, 0.023516]
+061b n,ov,fit 77 48 46 outcome sum ov,other [20.0, 13.0] errors [0.292482, 0.298469, 0.29499]
+078a n,ov,fit 2 0 0 outcome sum ov,other [0.0, 1.0] errors [0.324843, 0.302249, 0.306593]
+085a n,ov,fit 1 1 1 outcome sum ov,other [0.0, 0.0] errors [0.092152, 0.072263, 0.052313]
+dates 4 loss [0.181719, 0.174252, 0.169353] gain [0.007466, 0.004899]
+omit range [0.002424, -0.000118] [0.012166, 0.00798]
+fit only 2 [0.19078, 0.186608, 0.173962] gain 0.012646
+panel 091a n,overlap,fit 0 0 0
+C recent 10s
+panel 106a n,overlap,fit 67 42 41
+overlap False n 25 total,mean [13.0, 0.52]  
+overlap True n 42 total,mean [20.0, 0.47619]  
+dates 3 loss [0.188646, 0.180126, 0.177927] gain [0.00852, 0.002199]
+omit range [0.001797, -0.00046] [0.015707, 0.005685]
+fit only 2 [0.156405, 0.15766, 0.151362] gain 0.006298
+panel 091a n,overlap,fit 0 0 0
+motion guard,offset 10 0 {'candidate': 242, 'fast': 22, 'fast C': 15, 'kept': 71, 'short': 121, 'collision': 27, 'tied': 1}
+panel 106a n,overlap,fit 64 36 35
+overlap False n 28 total,mean [70.099554, 2.503556] before,mean_abs_before,mean_abs_after [2.237237, 3.062136, 3.494193]
+overlap True n 36 total,mean [79.651084, 2.21253] before,mean_abs_before,mean_abs_after [1.948427, 3.447336, 3.722791]
+106a n,ov,fit 1 0 0 outcome sum ov,other [0.0, 8.930384] errors [0.609021, 0.535565, 0.550327]
+061b n,ov,fit 50 26 25 outcome sum ov,other [32.742507, 59.552215] errors [1.653401, 1.645621, 1.641341]
+078a n,ov,fit 5 2 2 outcome sum ov,other [1.380152, 1.616956] errors [1.815619, 1.79293, 1.785193]
+085a n,ov,fit 3 3 3 outcome sum ov,other [-2.725635, 0.0] errors [0.668379, 0.705688, 0.719087]
+090b n,ov,fit 5 5 5 outcome sum ov,other [48.25406, 0.0] errors [2.896227, 2.969016, 2.956203]
+dates 5 loss [1.52853, 1.529764, 1.53043] gain [-0.080749, -0.043569]
+omit range [-1.132104, -0.344985] [1.403514, 0.160686]
+fit only 4 [1.971701, 1.996457, 1.988584] gain 0.394323
+panel 091a n,overlap,fit 7 4 4
+overlap False n 3 total,mean [29.093184, 9.697728] before,mean_abs_before,mean_abs_after [8.280361, 8.280361, 9.697728]
+overlap True n 4 total,mean [40.099088, 10.024772] before,mean_abs_before,mean_abs_after [10.493558, 10.493558, 10.024772]
+103a n,ov,fit 1 1 1 outcome sum ov,other [14.391905, 0.0] errors [1.893092, 1.911268, 2.08484]
+115b n,ov,fit 5 2 2 outcome sum ov,other [14.366416, 29.093184] errors [1.296134, 1.319181, 1.357063]
+134a n,ov,fit 1 1 1 outcome sum ov,other [11.340767, 0.0] errors [0.264677, 0.278168, 0.241026]
+dates 3 loss [1.151301, 1.169539, 1.227643] gain [-1.584123, -4.968105]
+omit range [-2.340964, -6.54564] [-1.292568, -0.04637]
+fit only 3 [0.823191, 0.832108, 0.921431] gain -10.734513
+motion guard,offset 2 -2 {'candidate': 242, 'fast': 22, 'fast C': 15, 'kept': 80, 'short': 121, 'collision': 18, 'tied': 1}
+panel 106a n,overlap,fit 73 44 43
+overlap False n 29 total,mean [67.252988, 2.319069] before,mean_abs_before,mean_abs_after [2.076865, 2.934475, 3.352016]
+overlap True n 44 total,mean [110.715147, 2.516253] before,mean_abs_before,mean_abs_after [2.09615, 3.484394, 3.852845]
+dates 5 loss [1.565215, 1.563051, 1.613157] gain [0.138247, -3.205656]
+omit range [-0.32679, -3.820525] [0.543916, -1.484198]
+fit only 5 [1.801838, 1.815973, 1.878318] gain -3.433143
+panel 091a n,overlap,fit 7 4 4
+overlap False n 3 total,mean [28.5809, 9.526967] before,mean_abs_before,mean_abs_after [8.139959, 8.139959, 9.526967]
+overlap True n 4 total,mean [40.07256, 10.01814] before,mean_abs_before,mean_abs_after [10.553824, 10.553824, 10.01814]
+dates 3 loss [1.046246, 1.05627, 1.072283] gain [-0.958066, -1.515967]
+omit range [-1.583835, -3.618113] [-0.691729, 4.500306]
+fit only 3 [0.910835, 0.916366, 0.930939] gain -1.59025
+motion guard,offset 2 2 {'candidate': 242, 'fast': 22, 'fast C': 15, 'kept': 80, 'short': 121, 'collision': 18, 'tied': 1}
+panel 106a n,overlap,fit 73 44 43
+overlap False n 29 total,mean [71.708964, 2.472723] before,mean_abs_before,mean_abs_after [2.196505, 3.042176, 3.374434]
+overlap True n 44 total,mean [115.731624, 2.630264] before,mean_abs_before,mean_abs_after [2.201606, 3.655772, 3.888016]
+dates 5 loss [1.375208, 1.395668, 1.439444] gain [-1.487779, -3.13653]
+omit range [-2.930154, -3.839911] [1.372865, -2.452142]
+fit only 5 [1.646594, 1.688583, 1.755951] gain -3.989604
+panel 091a n,overlap,fit 7 4 4
+overlap False n 3 total,mean [29.425882, 9.808627] before,mean_abs_before,mean_abs_after [8.484727, 8.484727, 9.808627]
+overlap True n 4 total,mean [40.163869, 10.040967] before,mean_abs_before,mean_abs_after [10.468197, 10.468197, 10.040967]
+dates 3 loss [1.040779, 1.046863, 0.988927] gain [-0.584551, 5.534238]
+omit range [-4.135124, 2.805876] [2.695539, 9.744653]
+fit only 3 [0.942325, 0.92338, 0.856956] gain 7.193591

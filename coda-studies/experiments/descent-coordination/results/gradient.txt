@@ -1,0 +1,6 @@
+line 2276 max choices 152
+  left slope bounds per ms -0.016876504 -0.005919851
+  right slope bounds per ms 0.000851091 0.015121417
+  boxes 7 unresolved 0 min proven gain over certified boxes 0.0008972808
+  boxes 7 unresolved 0 min proven gain over certified boxes 0.0029378422
+all actual retained cases precluded True

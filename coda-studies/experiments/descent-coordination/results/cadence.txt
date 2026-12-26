@@ -1,0 +1,48 @@
+history 2 other starts with period 811 of 1483
+training sizes [301, 740, 753, 783, 786, 801] near (descent, available) {(False, False): 29, (False, True): 37, (True, False): 15, (True, True): 17}
+uniform 32.0 66.0 17.94552 54.53386 1.44272 1.06567 2.05794 1.30326 0.07812 6.0 0.0
+renewal 32.0 66.0 17.58473 55.54911 1.50791 1.05453 2.00972 1.41066 0.09375 6.0 0.0
+stable 32.0 66.0 17.58473 55.54911 1.50791 1.05453 2.00972 1.41066 0.09375 6.0 0.0
+next start 2 waits {('down', 'no follow-up'): 17, ('down', 'no unique other'): 49, ('down', 'other history'): 58, ('down', 'own history'): 95, ('down', 'scored'): 47, ('other', 'no follow-up'): 49, ('other', 'no unique other'): 129, ('other', 'other history'): 161, ('other', 'own history'): 220, ('other', 'scored'): 224}
+down scored cases [('061b', 14), ('085a', 1), ('090a', 4), ('091a', 6), ('097a', 2), ('100b', 4), ('103a', 5), ('106a', 2), ('115b', 2), ('133a', 7)]
+  cap 2.0 mean seconds own, pace only, shifted, joint [0.76063 0.89435 0.98572 1.07037]
+    own G=8 mean -0.30975 range [-0.64633,-0.03327] min omission -0.38341 sign tail 0.96484
+    pace G=8 mean -0.17602 range [-0.59999,+0.22095] min omission -0.33144 sign tail 0.76172
+    shifted G=8 mean -0.08466 range [-0.68880,+0.39999] min omission -0.21705 sign tail 0.58594
+  cap inf mean seconds own, pace only, shifted, joint [1.02862 1.17727 1.34374 1.37994]
+    own G=8 mean -0.35131 range [-0.68812,-0.05251] min omission -0.45068 sign tail 0.96875
+    pace G=8 mean -0.20267 range [-0.60479,+0.15641] min omission -0.33622 sign tail 0.78906
+    shifted G=8 mean -0.03620 range [-0.66798,+0.49603] min omission -0.17494 sign tail 0.54297
+other scored cases [('061b', 140), ('078a', 11), ('085a', 48), ('090a', 9), ('100b', 4), ('114b', 7), ('119a', 4), ('134a', 1)]
+  cap 2.0 mean seconds own, pace only, shifted, joint [0.59866 0.72558 0.8974  0.80884]
+    own G=8 mean -0.21017 range [-0.31932,-0.08111] min omission -0.26372 sign tail 0.98828
+    pace G=8 mean -0.08325 range [-0.25599,+0.07388] min omission -0.14130 sign tail 0.81250
+    shifted G=8 mean +0.08857 range [-0.27177,+0.34656] min omission +0.00881 sign tail 0.31250
+  cap inf mean seconds own, pace only, shifted, joint [0.68769 0.76113 0.95275 0.93103]
+    own G=8 mean -0.24333 range [-0.35522,-0.12469] min omission -0.28777 sign tail 0.99609
+    pace G=8 mean -0.16990 range [-0.40977,+0.04039] min omission -0.24032 sign tail 0.90625
+    shifted G=8 mean +0.02172 range [-0.42115,+0.32408] min omission -0.06759 sign tail 0.48047
+history 1 other starts with period 1029 of 1483
+training sizes [412, 933, 941, 991, 998, 1013] near (descent, available) {(False, False): 18, (False, True): 48, (True, True): 22, (True, False): 10}
+uniform 32.0 66.0 17.94552 54.53386 1.44272 1.06567 2.05794 1.30326 0.07812 6.0 0.0
+renewal 32.0 66.0 18.47035 54.65479 1.40431 0.99046 1.92975 1.29782 0.09375 6.0 0.0
+stable 32.0 66.0 18.47035 54.65479 1.40431 0.99046 1.92975 1.29782 0.09375 6.0 0.0
+next start 1 waits {('down', 'no follow-up'): 24, ('down', 'no unique other'): 72, ('down', 'other history'): 31, ('down', 'own history'): 49, ('down', 'scored'): 90, ('other', 'no follow-up'): 63, ('other', 'no unique other'): 152, ('other', 'other history'): 123, ('other', 'own history'): 115, ('other', 'scored'): 330}
+down scored cases [('061b', 22), ('085a', 3), ('090a', 6), ('091a', 13), ('097a', 4), ('100b', 11), ('103a', 12), ('106a', 5), ('115b', 3), ('133a', 8), ('134a', 3)]
+  cap 2.0 mean seconds own, pace only, shifted, joint [0.55961 0.75733 0.87682 0.87002]
+    own G=8 mean -0.31041 range [-0.48686,-0.19176] min omission -0.33879 sign tail 1.00000
+    pace G=8 mean -0.11268 range [-0.26085,+0.03537] min omission -0.16137 sign tail 0.90625
+    shifted G=8 mean +0.00680 range [-0.24803,+0.23155] min omission -0.05490 sign tail 0.48438
+  cap inf mean seconds own, pace only, shifted, joint [0.71871 0.94026 1.06408 1.07532]
+    own G=8 mean -0.35661 range [-0.52307,-0.23423] min omission -0.39256 sign tail 1.00000
+    pace G=8 mean -0.13506 range [-0.30964,+0.04986] min omission -0.19277 sign tail 0.89062
+    shifted G=8 mean -0.01124 range [-0.26543,+0.21942] min omission -0.06618 sign tail 0.52734
+other scored cases [('061b', 188), ('078a', 18), ('085a', 66), ('090a', 28), ('091a', 4), ('100b', 7), ('114b', 8), ('119a', 5), ('134a', 6)]
+  cap 2.0 mean seconds own, pace only, shifted, joint [0.74359 0.80173 0.90595 0.93131]
+    own G=8 mean -0.18772 range [-0.32822,-0.05411] min omission -0.23388 sign tail 0.99219
+    pace G=8 mean -0.12958 range [-0.26076,-0.00782] min omission -0.16410 sign tail 0.95312
+    shifted G=8 mean -0.02536 range [-0.27736,+0.18512] min omission -0.06566 sign tail 0.58984
+  cap inf mean seconds own, pace only, shifted, joint [0.90273 0.91189 1.08661 1.11399]
+    own G=8 mean -0.21126 range [-0.35066,-0.08967] min omission -0.23487 sign tail 1.00000
+    pace G=8 mean -0.20210 range [-0.31615,-0.09195] min omission -0.23359 sign tail 0.99609
+    shifted G=8 mean -0.02738 range [-0.28596,+0.19998] min omission -0.07841 sign tail 0.60156

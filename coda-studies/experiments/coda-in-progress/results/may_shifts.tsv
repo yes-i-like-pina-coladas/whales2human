@@ -1,0 +1,3 @@
+panel	worlds	scored	no_cases	observed	n	wins	loss	low	median	high	as_high	signs
+all	9999	9999	0	24.83045258	12	7	0	-21.67652578	-0.19779568	31.08202218	423	5
+same_or_more	9999	3305	0	24.83045258	12	7	0	-18.70439499	-0.22747447	23.56269653	71	1

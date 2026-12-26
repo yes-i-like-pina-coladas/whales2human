@@ -1,0 +1,48 @@
+candidate
+  one ms subtracted fraction 0.01637
+  ref shifts, rates, channel gains scalar, FIR [10 11] [1.025 1.024] [[0.20857, 0.2593], [0.07458, 0.25312]]
+  ref shifts, rates, channel gains scalar, FIR [12 11] [1.0035 1.001 ] [[0.38421, 0.60829], [0.32926, 0.73294]]
+  ref shifts, rates, channel gains scalar, FIR [0 0] [1.002 1.002] [[0.69152, 0.66834], [0.65804, 0.6334]]
+  mean channel scores, echo then each weak reference [[0.233939, 0.16385], [0.496249, 0.531101], [0.679932, 0.645718]]
+  both beat echo and zero [ True  True]
+annotated
+  one ms subtracted fraction 0.95844
+  ref shifts, rates, channel gains scalar, FIR [-8 -8] [1.001  1.0005] [[-0.00043, -0.00163], [-5e-05, 0.00087]]
+  ref shifts, rates, channel gains scalar, FIR [-7 -8] [0.975 0.977] [[-0.00714, 0.00502], [-0.00927, 0.00881]]
+  ref shifts, rates, channel gains scalar, FIR [ 3 46] [1.032  0.9785] [[-0.01827, 0.00644], [-0.0184, 0.00572]]
+  mean channel scores, echo then each weak reference [[-0.00103, 0.000407], [-0.001061, -0.00023], [-0.005912, -0.006341]]
+  both beat echo and zero [False False]
+counts favoring a second sound at known lag. columns none, stretch, colored stretch, genuine implant
+template pair 136
+  scalar all 300 [117   8  16 254]
+  scalar down 130 [69  8 13 97]
+  scalar other 170 [ 48   0   3 157]
+  trains with a pass 30 [25  5  6 30]
+  both targets False
+  FIR all 300 [103  15  20 262]
+  FIR down 130 [ 58  15  15 103]
+  FIR other 170 [ 45   0   5 159]
+  trains with a pass 30 [26  7  9 30]
+  both targets False
+template pair 134
+  scalar all 300 [ 76   6  11 205]
+  scalar down 130 [42  6  9 80]
+  scalar other 170 [ 34   0   2 125]
+  trains with a pass 30 [24  2  7 30]
+  both targets False
+  FIR all 300 [ 68   7   9 220]
+  FIR down 130 [40  7  6 86]
+  FIR other 170 [ 28   0   3 134]
+  trains with a pass 30 [23  2  5 30]
+  both targets False
+template pair 138
+  scalar all 300 [ 36   2   0 249]
+  scalar down 130 [ 23   2   0 102]
+  scalar other 170 [ 13   0   0 147]
+  trains with a pass 30 [20  2  0 30]
+  both targets False
+  FIR all 300 [ 31   0   0 238]
+  FIR down 130 [21  0  0 93]
+  FIR other 170 [ 10   0   0 145]
+  trains with a pass 30 [18  0  0 30]
+  both targets False

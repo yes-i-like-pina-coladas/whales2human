@@ -1,0 +1,60 @@
+labeled wearer starts 897 usable 897 with pressure repairs 0 movement cutpoints [0.013043 0.021427]
+ascent 97 near 7.0 depth 10/50/90 [ 43.2  133.38 232.59] speed [-1.66 -1.32 -1.1 ]
+descent 209 near 32.0 depth 10/50/90 [ 61.1  129.55 198.84] speed [0.92 1.17 1.38]
+shallow 346 near 25.0 depth 10/50/90 [ 8.1  15.14 92.11] speed [-0.2   0.05  0.53]
+surface 245 near 34.0 depth 10/50/90 [1.86 3.14 6.71] speed [-0.16 -0.01  0.13]
+all block1 strata 7 dates 7 groups 6 W [209 688] near [32 66] expected [17.946 54.534] ratio 1.4427 min omission 1.3033
+boundary≥5s block1 strata 7 dates 7 groups 6 W [209 688] near [32 66] expected [17.946 54.534] ratio 1.4427 min omission 1.3033
+boundary≥15s block1 strata 7 dates 7 groups 6 W [209 688] near [32 66] expected [17.946 54.534] ratio 1.4427 min omission 1.3033
+depth>2m block1 strata 7 dates 7 groups 6 W [209 652] near [32 62] expected [17.946 52.438] ratio 1.551 min omission 1.4283
+depth>5m block1 strata 5 dates 5 groups 4 W [173 487] near [26 39] expected [14.712 37.719] ratio 1.6892 min omission 1.5849
+depth>10m block1 strata 5 dates 5 groups 4 W [173 386] near [26 29] expected [14.712 27.95 ] ratio 1.7097 min omission 1.6008
+depth>20m block1 strata 5 dates 5 groups 4 W [173 200] near [26 19] expected [14.712 16.611] ratio 1.3297 min omission 0.926
+surface block1 strata 6 dates 6 groups 5 W [177 245] near [25 34] expected [13.668 22.228] ratio 1.222 min omission 1.0649
+shallow block1 strata 3 dates 3 groups 3 W [105 346] near [17 25] expected [ 8.459 26.333] ratio 2.07 min omission 1.8547
+ascent block1 strata 4 dates 4 groups 3 W [162  97] near [24  7] expected [13.85   5.973] ratio 1.4209 min omission 0.8893
+band block1 strata 6 dates 4 groups 3 W [135 169] near [23 15] expected [11.587 15.018] ratio 1.4824 min omission 0.9319
+band published strata 7 dates 4 groups 3 W [154 178] near [24 15] expected [ 4.805 10.535] ratio 2.9837 min omission 2.1645
+duration block1 strata 6 dates 5 groups 5 W [ 77 203] near [21 33] expected [10.111 21.009] ratio 1.5808 min omission 1.3934
+duration published strata 8 dates 6 groups 6 W [159 206] near [30 33] expected [ 5.072 11.577] ratio 3.0883 min omission 2.7617
+five block1 strata 9 dates 7 groups 6 W [180 649] near [25 65] expected [14.307 52.76 ] ratio 1.4079 min omission 1.2749
+five published strata 11 dates 7 groups 6 W [205 660] near [32 65] expected [ 6.606 33.169] ratio 2.5026 min omission 2.3792
+prior block1 strata 14 dates 7 groups 6 W [168 632] near [28 62] expected [15.222 49.522] ratio 1.4427 min omission 1.2953
+prior published strata 19 dates 7 groups 6 W [195 688] near [30 66] expected [ 6.054 34.174] ratio 2.5476 min omission 2.3221
+motion block1 strata 13 dates 6 groups 5 W [156 589] near [26 60] expected [13.803 49.124] ratio 1.5351 min omission 1.4215
+motion published strata 20 dates 6 groups 5 W [206 688] near [31 66] expected [ 6.503 34.174] ratio 2.6598 min omission 2.435
+band+duration block1 strata 4 dates 2 groups 2 W [24 36] near [12  8] expected [4.677 4.215] ratio 1.287 min omission 0.6356
+band+duration published strata 5 dates 2 groups 2 W [43 44] near [13  8] expected [1.839 2.771] ratio 3.0904 min omission 2.1423
+band+five block1 strata 6 dates 3 groups 2 W [113 157] near [17 14] expected [ 8.59  14.335] ratio 1.6804 min omission 1.2532
+band+five published strata 11 dates 4 groups 3 W [150 176] near [24 14] expected [ 4.805 10.394] ratio 3.2425 min omission 2.9044
+band+prior block1 strata 11 dates 4 groups 3 W [ 95 159] near [16 15] expected [ 8.993 14.868] ratio 1.655 min omission 0.9635
+band+prior published strata 17 dates 4 groups 3 W [126 178] near [22 15] expected [ 4.149 10.535] ratio 3.3987 min omission 2.5721
+band+motion block1 strata 9 dates 4 groups 3 W [ 90 142] near [18 13] expected [ 8.58  13.043] ratio 1.4644 min omission 1.1194
+band+motion published strata 17 dates 4 groups 3 W [138 173] near [23 14] expected [ 4.543 10.329] ratio 2.9539 min omission 2.8201
+duration+prior block1 strata 8 dates 5 groups 5 W [ 47 171] near [16 29] expected [ 7.271 17.962] ratio 1.3288 min omission 0.9803
+duration+prior published strata 15 dates 6 groups 6 W [ 95 190] near [24 29] expected [ 3.198 10.703] ratio 2.9957 min omission 2.8683
+duration+five+prior+motion block1 strata 9 dates 4 groups 4 W [ 25 102] near [10 17] expected [ 4.182 10.002] ratio 1.5943 min omission 0.818
+duration+five+prior+motion published strata 21 dates 5 groups 5 W [ 68 120] near [20 17] expected [2.663 6.528] ratio 3.9767 min omission 2.9949
+band+duration+five+prior+motion block1 strata 3 dates 1 groups 1 W [ 4 12] near [2 4] expected [0.897 2.525] ratio 1.5726 min omission —
+band+duration+five+prior+motion published strata 8 dates 2 groups 2 W [13 19] near [4 4] expected [0.663 1.396] ratio 4.3198 min omission 4.1711
+stereo descent 72 71 depth, prior slope, activity, repaired [1.280124e+02 1.112400e+00 7.400000e-03] False
+  shift ± 0 surface lag bounds 158.73 183.47 observed o-w ms -12.0 compatible either way False
+  shift ± 10 surface lag bounds 144.29 200.31 observed o-w ms -12.0 compatible either way False
+  partial pooled constant-drift lag match counts from two up
+  tolerance ms 1.0 max tracks matched 2 lag bounds of possible pairings [12.    13.788]
+  tolerance ms 2.0 max tracks matched 2 lag bounds of possible pairings [12.    89.608]
+  tolerance ms 5.0 max tracks matched 2 lag bounds of possible pairings [ 12.    143.721]
+stereo descent 137 136 depth, prior slope, activity, repaired [1.223143e+02 1.238500e+00 2.300000e-03] False
+  shift ± 0 surface lag bounds 151.37 175.61 observed o-w ms -28.9 compatible either way False
+  shift ± 10 surface lag bounds 135.37 191.0 observed o-w ms -28.9 compatible either way False
+  partial pooled constant-drift lag match counts from two up
+  tolerance ms 1.0 max tracks matched 2 lag bounds of possible pairings [74.552 96.242]
+  tolerance ms 2.0 max tracks matched 2 lag bounds of possible pairings [ 74.552 131.333]
+  tolerance ms 5.0 max tracks matched 2 lag bounds of possible pairings [  9.375 131.333]
+stereo descent 143 142 depth, prior slope, activity, repaired [1.38402e+02 1.00620e+00 4.90000e-03] False
+  shift ± 0 surface lag bounds 172.13 197.8 observed o-w ms -131.1 compatible either way False
+  shift ± 10 surface lag bounds 158.7 212.12 observed o-w ms -131.1 compatible either way False
+  partial pooled constant-drift lag match counts from two up
+  tolerance ms 1.0 max tracks matched 1 lag bounds of possible pairings [ 41.913 152.97 ]
+  tolerance ms 2.0 max tracks matched 1 lag bounds of possible pairings [ 41.913 152.97 ]
+  tolerance ms 5.0 max tracks matched 2 lag bounds of possible pairings [ 41.913 112.672]

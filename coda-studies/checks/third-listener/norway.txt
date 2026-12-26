@@ -1,0 +1,105 @@
+sw05_199a 1539 baseline 1539 flags available 1055
+sw05_199b 799 baseline 799 flags available 799
+sw05_199c 772 baseline 772 flags available 772
+sw19_255b 1059 baseline 854 flags available 854
+sw19_255c 492 baseline 473 flags available 473
+sw19_255d 260 baseline 235 flags available 235
+cross-check sw05_199a 143 flag mismatches 2 of 1055
+cross-check sw05_199b 201 flag mismatches 0 of 799
+cross-check sw05_199c 242 flag mismatches 0 of 772
+common seconds 39783.0
+C sw05_199c {'minus': 8, 'nominal': 7, 'plus': 8, 'any': 9, 'stable': 7, 'near': 6}
+C sw05_199b {'minus': 16, 'nominal': 17, 'plus': 17, 'any': 19, 'stable': 14, 'near': 8}
+C sw05_199a {'minus': 4, 'nominal': 5, 'plus': 6, 'any': 6, 'stable': 4, 'near': 10}
+fine-scale total {'minus': 28, 'nominal': 29, 'plus': 31, 'any': 34, 'stable': 25, 'near': 24}
+stable threshold reached, response check required
+sw05_199a 30 0 {'C edge/mask/missing': 489, 'donor edge/mask/missing': 388, 'kept': 662}
+sw05_199b 30 0 {'C edge/mask/missing': 6, 'donor edge/mask/missing': 134, 'kept': 659}
+sw05_199c 30 0 {'C edge/mask/missing': 6, 'kept': 662, 'donor edge/mask/missing': 104}
+sw19_255b 30 0 {'C edge/mask/missing': 229, 'donor edge/mask/missing': 598, 'kept': 232}
+sw19_255c 30 0 {'C edge/mask/missing': 25, 'donor edge/mask/missing': 235, 'kept': 232}
+counts sw05_199a [(0, 395, 31), (1, 246, 25), (2, 21, 5)]
+counts sw05_199b [(0, 468, 116), (1, 173, 22), (2, 18, 3)]
+counts sw05_199c [(0, 472, 109), (1, 177, 32), (2, 13, 4)]
+counts sw19_255b [(0, 74, 23), (1, 99, 27), (2, 59, 20)]
+counts sw19_255c [(0, 88, 45), (1, 103, 46), (2, 41, 11)]
+buzz history,additive,product
+sw19_255b [0.131205, 0.13142, 0.134065] gains [-0.000215, -0.002645]
+both [0.150287, 0.151061, 0.168828]
+rotation median,tail [-0.003072, 0.488]
+sw19_255c [0.088479, 0.088479, 0.088448] gains [-1e-06, 3.1e-05]
+both [0.070851, 0.070735, 0.073104]
+rotation median,tail [0.00182, 0.6305]
+depth history,additive,product
+sw19_255b [21.50897, 21.497191, 21.477027] gains [0.054764, 0.0938]
+both [21.733415, 21.642392, 21.5596]
+rotation median,tail [-0.032069, 0.0095]
+sw19_255c [23.089348, 23.124637, 23.133017] gains [-0.152837, -0.036237]
+both [13.715916, 13.797775, 13.847131]
+rotation median,tail [0.016541, 0.9815]
+sw19_255b 30 60 {'C edge/mask/missing': 229, 'donor edge/mask/missing': 658, 'kept': 172}
+sw19_255c 30 60 {'C edge/mask/missing': 25, 'donor edge/mask/missing': 295, 'kept': 172}
+counts sw05_199a [(0, 395, 31), (1, 246, 25), (2, 21, 5)]
+counts sw05_199b [(0, 468, 116), (1, 173, 22), (2, 18, 3)]
+counts sw05_199c [(0, 472, 109), (1, 177, 32), (2, 13, 4)]
+counts sw19_255b [(0, 62, 20), (1, 60, 13), (2, 50, 15)]
+counts sw19_255c [(0, 65, 29), (1, 85, 41), (2, 22, 9)]
+buzz history,additive,product
+sw19_255b [0.131391, 0.131742, 0.135918] gains [-0.000351, -0.004176]
+both [0.147637, 0.148624, 0.170084]
+rotation median,tail [-0.004492, 0.5]
+sw19_255c [0.084361, 0.084304, 0.083613] gains [5.7e-05, 0.000691]
+both [0.073177, 0.072564, 0.068849]
+rotation median,tail [0.001388, 0.5395]
+depth history,additive,product
+sw19_255b [21.180373, 21.172912, 21.153008] gains [0.035226, 0.094005]
+both [21.953815, 21.877145, 21.802294]
+rotation median,tail [-0.031348, 0.025]
+sw19_255c [23.495327, 23.515338, 23.517851] gains [-0.085169, -0.01069]
+both [16.402995, 16.428468, 16.44794]
+rotation median,tail [0.015314, 0.8805]
+sw05_199a 90 0 {'C edge/mask/missing': 489, 'donor edge/mask/missing': 388, 'kept': 662}
+sw05_199b 90 0 {'C edge/mask/missing': 6, 'donor edge/mask/missing': 135, 'kept': 658}
+sw05_199c 90 0 {'C edge/mask/missing': 6, 'kept': 663, 'donor edge/mask/missing': 103}
+sw19_255b 90 0 {'C edge/mask/missing': 229, 'donor edge/mask/missing': 598, 'kept': 232}
+sw19_255c 90 0 {'C edge/mask/missing': 25, 'donor edge/mask/missing': 235, 'kept': 232}
+counts sw05_199a [(0, 395, 34), (1, 246, 21), (2, 21, 5)]
+counts sw05_199b [(0, 467, 110), (1, 173, 29), (2, 18, 2)]
+counts sw05_199c [(0, 473, 111), (1, 177, 30), (2, 13, 4)]
+counts sw19_255b [(0, 74, 20), (1, 99, 29), (2, 59, 21)]
+counts sw19_255c [(0, 88, 47), (1, 103, 46), (2, 41, 8)]
+buzz history,additive,product
+sw19_255b [0.131737, 0.131683, 0.134067] gains [5.4e-05, -0.002384]
+both [0.164959, 0.164632, 0.176641]
+rotation median,tail [-0.002384, 0.503]
+sw19_255c [0.090974, 0.090976, 0.091781] gains [-1e-06, -0.000805]
+both [0.048556, 0.048462, 0.053181]
+rotation median,tail [0.000748, 0.7185]
+depth history,additive,product
+sw19_255b [21.520919, 21.550167, 21.651906] gains [-0.135905, -0.472104]
+both [23.317733, 23.441208, 23.913488]
+rotation median,tail [0.169387, 0.991]
+sw19_255c [23.217108, 23.223343, 23.267628] gains [-0.026851, -0.190694]
+both [15.491068, 15.512353, 15.752871]
+rotation median,tail [-0.08679, 0.75]
+sw19_255b 90 60 {'C edge/mask/missing': 229, 'donor edge/mask/missing': 658, 'kept': 172}
+sw19_255c 90 60 {'C edge/mask/missing': 25, 'donor edge/mask/missing': 295, 'kept': 172}
+counts sw05_199a [(0, 395, 34), (1, 246, 21), (2, 21, 5)]
+counts sw05_199b [(0, 467, 110), (1, 173, 29), (2, 18, 2)]
+counts sw05_199c [(0, 473, 111), (1, 177, 30), (2, 13, 4)]
+counts sw19_255b [(0, 62, 17), (1, 60, 13), (2, 50, 18)]
+counts sw19_255c [(0, 65, 31), (1, 85, 41), (2, 22, 6)]
+buzz history,additive,product
+sw19_255b [0.132005, 0.131952, 0.134161] gains [5.3e-05, -0.002209]
+both [0.142307, 0.142024, 0.153068]
+rotation median,tail [-0.003165, 0.455]
+sw19_255c [0.089142, 0.089152, 0.089902] gains [-1.1e-05, -0.000749]
+both [0.048301, 0.048249, 0.052771]
+rotation median,tail [0.000776, 0.727]
+depth history,additive,product
+sw19_255b [21.213914, 21.236745, 21.3402] gains [-0.107622, -0.487153]
+both [23.796531, 23.90195, 24.332631]
+rotation median,tail [0.175213, 0.962]
+sw19_255c [23.814504, 23.820901, 23.876581] gains [-0.02686, -0.233745]
+both [21.257801, 21.358369, 21.760392]
+rotation median,tail [-0.079401, 0.9925]

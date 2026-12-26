@@ -1,0 +1,74 @@
+S07 reference rows by phase, isolated / at least three measured
+descent 35 34
+ascent 39 39
+surface 29 28
+shallow 0 0
+wearer other phase #refs views correlation offset supplied A B level pastB stereoB result copy QC strict
+9 10 surface 8 2 1.00000 0 010101001 - 000000000 000000000 - 010000000 unmeasured False - -
+21 20 surface 3 2 1.00000 0 010101101 010101101 010101101 010101101 010101101 010101101 pass False - 010101101
+32 31 surface 5 2 1.00000 0 010101101 010101101 011101101 010101101 - 000010010 pass False - -
+34 33 surface 5 2 1.00000 0 010101101 - 000000010 010101101 - 010101101 unmeasured False - -
+42 43 surface 4 2 1.00000 1 010000001000000100010 - 000000000000000000000 010000001000000100010 - 000000000000000000000 unmeasured None - -
+45 44 surface 4 2 1.00000 -1 011111011111110111011 - 000000000000000000000 011111011111110111011 - 000000000000000000000 unmeasured None - -
+72 71 descent 11 2 1.00000 0 011101100 011101100 011101100 011101100 011101100 011101100 pass False - 011101100
+  signal QC ok ok ok ok ok ok ok ok ok
+  delay range us (across marks) [ 9.9  10.42]
+  median contrast us A [9.9  8.85]
+  marks with level above -6 dBFS 5
+93 92 surface 5 2 1.00000 0 010101101 010101101 010101101 010101101 - 010101101 pass False - 010101101
+95 94 surface 6 2 1.00000 0 010101101 010101101 010101111 010101101 - 010101111 pass False - -
+113 112 surface 3 2 1.00000 0 010101101 - 010101101 011101101 010101101 010101101 unmeasured False - -
+116 117 surface 2 2 1.00000 0 010110001000 010110001000 - - - - pass False - -
+119 118 surface 2 2 1.00000 0 0111101111111011110111 - - - - - unmeasured None - -
+137 136 descent 5 2 1.00000 0 01101101 01101101 01111111 01101101 01111111 01111111 pass False - -
+  signal QC ok ok ok ok ok ok ok ok
+  delay range us (across marks) [14.58 19.79]
+  median contrast us A [12.5  18.23]
+  marks with level above -6 dBFS 4
+143 142 descent 8 2 1.00000 1 01010111 01010111 00000000 01010111 00000000 00000000 pass False - -
+  signal QC ok ok ok ok ok ok ok ok
+  delay range us (across marks) [5.73 7.29]
+  median contrast us A [4.69 6.25]
+  marks with level above -6 dBFS 5
+173 172 ascent 13 2 1.00000 -1 01001010111 01001010111 01001010111 00100000000 - 01001010111 pass False - 01001010111
+184 183 ascent 9 2 1.00000 0 0101001011 0101001011 0111011111 0100001011 0101001011 0101011011 pass False - -
+190 189 ascent 5 2 1.00000 0 0101101010 - - - - - unmeasured False - -
+all 17 A guard Counter({'pass': 10, 'unmeasured': 7})
+  A available 10 same as annotation 10
+  B available 14 same as annotation 5
+  L available 14 same as annotation 10
+  past available 6 same as annotation 4
+  both available 14 same as annotation 6
+  strict available 4 same as annotation 4
+  A and B same 4
+  unrelated partition match under random mark assignment, fixed supplied counts
+  A 0.0875
+  B 0.0339
+  L 0.0837
+  strict 0.026
+descent 3 A guard Counter({'pass': 3})
+  A available 3 same as annotation 3
+  B available 3 same as annotation 1
+  L available 3 same as annotation 3
+  past available 3 same as annotation 1
+  both available 3 same as annotation 1
+  strict available 1 same as annotation 1
+  A and B same 1
+  unrelated partition match under random mark assignment, fixed supplied counts
+  A 0.0437
+  B 0.0079
+  L 0.0437
+  strict 0.0079
+other 14 A guard Counter({'unmeasured': 7, 'pass': 7})
+  A available 7 same as annotation 7
+  B available 11 same as annotation 4
+  L available 11 same as annotation 7
+  past available 3 same as annotation 3
+  both available 11 same as annotation 5
+  strict available 3 same as annotation 3
+  A and B same 3
+  unrelated partition match under random mark assignment, fixed supplied counts
+  A 0.0439
+  B 0.026
+  L 0.04
+  strict 0.018

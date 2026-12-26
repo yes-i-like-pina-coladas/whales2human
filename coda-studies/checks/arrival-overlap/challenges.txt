@@ -1,0 +1,53 @@
+input exceptions {'S19A incomplete': 19, 'S19A unknown': 157, 'S04 unknown sheets': 8, 'S04 unknown rows': 243}
+conflict rows all views {'090a': 8, '090b': 8, '091a': 8, '091b': 11, '119a': 37, '119b': 37, '140a': 9, '140b': 9}
+view 061b end 26800.0 n 1263 outside 0 disputed 0
+view 078a end 35570.0 n 182 outside 0 disputed 0
+view 085a end 34230.0 n 422 outside 0 disputed 0
+view 090b end 32455.0 n 295 outside 0 disputed 8
+view 091a end 40304.1 n 119 outside 0 disputed 8
+view 097a end 26573.7 n 43 outside 0 disputed 0
+view 100a end 21049.4 n 47 outside 0 disputed 0
+view 103a end 44695.2 n 132 outside 0 disputed 0
+view 106a end 30625.0 n 104 outside 58 disputed 0
+view 114b end 23360.0 n 50 outside 0 disputed 0
+view 115b end 9494.8 n 44 outside 0 disputed 0
+view 119a end 33440.0 n 95 outside 0 disputed 37
+view 134a end 26174.96 n 42 outside 0 disputed 0
+view sw140a_Coda_15 end 169.061 n 17 outside 0 disputed 3
+view sw140a_Coda_16 end 142.541 n 23 outside 0 disputed 6
+view sw140a_Coda_2 end 138.122 n 32 outside 0 disputed 0
+view sw140a_Coda_3 end 55.691 n 16 outside 0 disputed 0
+view sw140b_Coda_11 end 128.177 n 34 outside 0 disputed 0
+view sw140b_Coda_12 end 117.845 n 28 outside 0 disputed 0
+view sw140b_Coda_13 end 68.508 n 20 outside 0 disputed 0
+view sw140b_Coda_14 end 66.133 n 10 outside 0 disputed 0
+view sw140b_Coda_25 end 160.221 n 79 outside 0 disputed 0
+view sw143a_Coda_1 end 29.967 n 8 outside 0 disputed 0
+view sw143a_Coda_2 end 201.105 n 18 outside 0 disputed 0
+view sw143a_Coda_3 end 121.326 n 25 outside 0 disputed 0
+view sw143a_Coda_4 end 44.199 n 6 outside 0 disputed 0
+view sw143a_Coda_5 end 70.773 n 15 outside 0 disputed 0
+view sw143a_Coda_6 end 110.718 n 9 outside 0 disputed 0
+view sw143a_Coda_7 end 209.945 n 54 outside 0 disputed 0
+view sw143a_Coda_9 end 162.431 n 5 outside 0 disputed 0
+alias 106 opening,postgap 1 1 clocks,hits 981 93
+alias 106 opening,postgap 1 0 clocks,hits 137 6
+alias 106 opening,postgap 0 1 clocks,hits 5 0
+alias 106 opening,postgap 0 0 clocks,hits 14770 535
+alias 091 opening,postgap 1 1 clocks,hits 157 21
+alias 091 opening,postgap 1 0 clocks,hits 0 0
+alias 091 opening,postgap 0 1 clocks,hits 0 0
+alias 091 opening,postgap 0 0 clocks,hits 3240 99
+alias 140 opening,postgap 1 1 clocks,hits 285 37
+alias 140 opening,postgap 1 0 clocks,hits 12 0
+alias 140 opening,postgap 0 1 clocks,hits 0 0
+alias 140 opening,postgap 0 0 clocks,hits 4263 132
+pairs 100000 shared False N 441 omitted {'no eligible overlap': 625, 'collision only': 92, 'no marked return by 8s': 71, 'early return': 1}
+calibration 106 random mean,interval,P(>=.05) [1e-05, -0.02945, 0.02881, 0.0002]
+calibration 106 25% forced mean,interval,P(>=.05) [0.03386, 0.00197, 0.06336, 0.1686]
+calibration 091 random mean,interval,P(>=.05) [0.00067, -0.06116, 0.06288, 0.0694]
+calibration 091 25% forced mean,interval,P(>=.05) [0.04502, -0.02744, 0.1092, 0.463]
+calibration 140 random mean,interval,P(>=.05) [-8e-05, -0.02766, 0.02813, 0.0]
+calibration 140 25% forced mean,interval,P(>=.05) [0.03379, 0.00202, 0.06429, 0.1588]
+substitution 091 single,joint,relative %,fake median,tail [0.130172, 0.09841] [0.124597, 0.100886] [4.282597, -2.515701] [0.118599, 0.103274] [0.755, 0.364]
+substitution 140 single,joint,relative %,fake median,tail [0.136272, 0.095258] [0.12286, 0.085633] [9.841811, 10.103996] [0.125781, 0.08607] [0.164, 0.436]

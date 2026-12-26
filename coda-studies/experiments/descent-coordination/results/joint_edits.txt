@@ -1,0 +1,13 @@
+tick recount pairs and allowed single deletions, passing, possibly passing pairs 432 41 16
+uncertainty pool 10 worst upper 26
+061b 241 eligible edits incl unchanged 1 witness False ordered draws 2000
+061b 1191 eligible edits incl unchanged 1 witness False ordered draws 2000
+090a 2269 eligible edits incl unchanged 2 witness True ordered draws 27
+090a 2275 eligible edits incl unchanged 5 witness True ordered draws 48
+100b 3085 eligible edits incl unchanged 4 witness True ordered draws 2001
+100b 3088 eligible edits incl unchanged 10 witness True ordered draws 1
+103a 3189 eligible edits incl unchanged 9 witness False ordered draws 18000
+133a 3711 eligible edits incl unchanged 1 witness False ordered draws 2000
+133a 3719 eligible edits incl unchanged 2 witness True ordered draws 29
+134a 3920 eligible edits incl unchanged 1 witness True ordered draws 27
+nominal max 16 joint witnesses 22 survive other wearer changes 22

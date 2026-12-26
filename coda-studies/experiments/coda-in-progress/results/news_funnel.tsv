@@ -1,0 +1,36 @@
+panel	status	count
+wearer	no earlier other	227
+wearer	C status	1888
+wearer	eligible	65
+wearer	latest interior	833
+wearer	C2 observed	10
+wearer	lag	24
+wearer	no C history	3
+wearer	no B history	6
+wearer	no B or C history	2
+wearer	C tie	5
+wearer	B2 too early	6
+wearer	mask	2
+all	no earlier other	539
+all	no C history	11
+all	latest interior	2192
+all	eligible	194
+all	lag	54
+all	C2 observed	28
+all	no B history	10
+all	no B or C history	4
+all	B2 too early	21
+all	C tie	14
+all	mask	4
+onset	no earlier other	227
+onset	C status	1888
+onset	eligible	69
+onset	lag	810
+onset	C2 observed	10
+onset	B2 too early	48
+onset	no C history	3
+onset	no B history	6
+onset	no B or C history	2
+onset	C tie	5
+onset	latest tied	1
+onset	mask	2

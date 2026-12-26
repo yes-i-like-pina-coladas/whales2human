@@ -1,0 +1,82 @@
+verified S08 minutes 4
+{'all': 2360, 'likely': 715}
+SET (429, 430, 431)
+  ordered matches 429 430 (2, 2) unpaired 10
+  ordered matches 429 431 (2, 1) unpaired 11
+  ordered matches 430 431 (2, 2) unpaired 15
+  minute 1706_20170719_004046_861 clip samples 0
+ threshold, separation, peaks, retained 10 15 33 22
+  clusters ms, count [(-19.217, 3), (3.9918, 7), (9.5174, 5), (10.7489, 6)]
+  displaced median matches at -1,+1,-2,+2 0 0 0 0
+  line, hits, lost, extra-inside, total 429 5 0 0 5
+  line, hits, lost, extra-inside, total 430 6 3 0 6
+  line, hits, lost, extra-inside, total 431 7 3 0 7
+  width, clusters, supported 0.25 4 [429, 430, 431]
+  ordered matches 429 430 (2, 1) unpaired 7
+  ordered matches 429 431 (2, 1) unpaired 8
+  ordered matches 430 431 (2, 2) unpaired 9
+  continuous near 429 430 ('other', (132, 200, -0.00448, 353.87, 0.0))
+  continuous near 429 431 ('start', None)
+  continuous near 430 431 ('start', None)
+  width, clusters, supported 0.15 4 [429, 430, 431]
+  width, clusters, supported 0.5 4 [429, 430, 431]
+ threshold, separation, peaks, retained 8 5 55 24
+  clusters ms, count [(-19.217, 5), (3.9918, 7), (9.5174, 5), (10.7489, 6)]
+  displaced median matches at -1,+1,-2,+2 0 0 0 0
+  line, hits, lost, extra-inside, total 429 5 0 0 5
+  line, hits, lost, extra-inside, total 430 6 3 0 6
+  line, hits, lost, extra-inside, total 431 7 3 0 7
+  width, clusters, supported 0.25 4 [429, 430, 431]
+SET (524, 525)
+  ordered matches 524 525 (3, 1) unpaired 11
+  minute 1706_20170719_004746_862 clip samples 0
+ threshold, separation, peaks, retained 10 15 30 16
+  clusters ms, count [(-8.5057, 13)]
+  displaced median matches at -1,+1,-2,+2 0 0 0 0
+  line, hits, lost, extra-inside, total 524 9 2 3 13
+  line, no cluster 525
+  width, clusters, supported 0.25 1 [524]
+  width, clusters, supported 0.15 1 [524]
+  width, clusters, supported 0.5 1 [524]
+ threshold, separation, peaks, retained 8 5 71 19
+  clusters ms, count [(-10.054, 4), (-8.5025, 14)]
+  displaced median matches at -1,+1,-2,+2 0 0 0 0
+  line, hits, lost, extra-inside, total 524 10 1 3 14
+  line, no cluster 525
+  width, clusters, supported 0.25 2 [524]
+SET (805, 806)
+  ordered matches 805 806 (2, 1) unpaired 8
+  minute 1706_20170719_013446_862 clip samples 0
+ threshold, separation, peaks, retained 10 15 20 11
+  clusters ms, count [(-11.6507, 5), (-2.1333, 6)]
+  displaced median matches at -1,+1,-2,+2 0 0 0 0
+  line, hits, lost, extra-inside, total 805 5 0 0 5
+  line, hits, lost, extra-inside, total 806 6 1 0 6
+  width, clusters, supported 0.25 2 [805, 806]
+  ordered matches 805 806 (2, 1) unpaired 7
+  continuous near 805 806 ('start', None)
+  width, clusters, supported 0.15 2 [805, 806]
+  width, clusters, supported 0.5 2 [805, 806]
+ threshold, separation, peaks, retained 8 5 33 11
+  clusters ms, count [(-11.6507, 5), (-2.1333, 6)]
+  displaced median matches at -1,+1,-2,+2 0 0 0 0
+  line, hits, lost, extra-inside, total 805 5 0 0 5
+  line, hits, lost, extra-inside, total 806 6 1 0 6
+  width, clusters, supported 0.25 2 [805, 806]
+SET (1314, 1315)
+  ordered matches 1314 1315 (2, 1) unpaired 6
+  minute 1706_20170918_202420_615 clip samples 0
+ threshold, separation, peaks, retained 10 15 12 1
+  clusters ms, count []
+  displaced median matches at -1,+1,-2,+2 0 0 0 0
+  line, no cluster 1314
+  line, no cluster 1315
+  width, clusters, supported 0.25 0 []
+  width, clusters, supported 0.15 0 []
+  width, clusters, supported 0.5 0 []
+ threshold, separation, peaks, retained 8 5 29 1
+  clusters ms, count []
+  displaced median matches at -1,+1,-2,+2 0 0 0 0
+  line, no cluster 1314
+  line, no cluster 1315
+  width, clusters, supported 0.25 0 []

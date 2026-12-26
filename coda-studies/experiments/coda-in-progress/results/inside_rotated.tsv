@@ -1,0 +1,5 @@
+method	rule	numbers	blocks	groups	observed	reassigned	difference
+separate	ordinals	91	40	7	0.38965822	1.03795659	-0.64829837
+separate	role	182	43	9	-1.21267671	-1.61065601	0.39797930
+joint	ordinals	91	40	7	5.32801800	-1.35631065	6.68432864
+joint	role	182	43	9	3.84793852	-2.49182950	6.33976801

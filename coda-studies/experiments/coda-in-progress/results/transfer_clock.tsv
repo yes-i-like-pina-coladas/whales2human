@@ -1,0 +1,9 @@
+path	subset	start_ms	end_ms	threshold	bound_1	bound_2	bound_3	min_80	min_100	min_150	min_200	min_stop
+direct	core_wearer	0	200	common	197.01408957	inf	inf	0	0	0	1	1
+direct	core_wearer	0	200	individual	332.50769327	inf	inf	0	0	0	0	1
+direct	core_wearer	50	150	common	197.01408957	inf	inf	0	0	0	1	1
+direct	core_wearer	50	150	individual	282.50769327	inf	inf	0	0	0	0	1
+direct	disputed_wearer	0	200	common	inf	inf	inf	0	0	0	0	0
+direct	disputed_wearer	0	200	individual	inf	inf	inf	0	0	0	0	0
+direct	disputed_wearer	50	150	common	inf	inf	inf	0	0	0	0	0
+direct	disputed_wearer	50	150	individual	inf	inf	inf	0	0	0	0	0

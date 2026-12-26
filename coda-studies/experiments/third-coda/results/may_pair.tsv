@@ -1,0 +1,3 @@
+file	start_ms	min_delta_ms	max_delta_ms	best_translated_hits	robust_2ms	C_n	C_strong	C_end_after_A_ms
+sw140a_Coda_15	53.150000	50.798656	53.272849	7	1	NA	NA	NA
+sw140b_Coda_25	73.790323	73.790323	285.483871	2	1	6	6	19.450000

@@ -1,0 +1,1114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>What does the third whale say? · A test of joint starts</title>
+<style>
+:root{--ink:#112f36;--deep:#0b323c;--soft:#51656a;--sub:#e9efec;--paper:#f8f7f1;--sea:#076d68;--sea2:#075951;--surf:#8de3c7;--salt:#edf7ef;--sand:#f3be75;--copper:#a14325;--rule:#c7d3ce;--serif:Georgia,'Times New Roman',serif;--mono:'SFMono-Regular',Consolas,'Liberation Mono',monospace}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:17px/1.53 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+html{scroll-padding-top:1rem}
+.wrap{width:min(1110px,91vw);margin-inline:auto}
+a{color:var(--sea2);text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{color:var(--copper)}
+p{margin:.65em 0;max-width:70ch}
+header{background:var(--deep);color:#fffefa;padding:25px 0 42px;overflow:hidden}
+.top{display:flex;justify-content:space-between;align-items:center;gap:14px;padding-bottom:19px;border-bottom:1px solid #40616b}
+.label,.sectionNo,small.kicker{font-family:var(--mono);letter-spacing:.085em;text-transform:uppercase;font-size:12px;font-weight:600;line-height:1.55}
+.top .label{display:flex;gap:10px;align-items:center;color:var(--surf)}
+.top span:last-child{font-family:var(--mono);font-size:13px;color:#c3d6d3}
+h1,h2,.big{font-family:var(--serif);font-weight:400;line-height:1.06;letter-spacing:-.036em}
+h1{font-size:clamp(44px,6.1vw,80px);margin:0 0 .28em;max-width:16ch}
+h2{font-size:clamp(32px,3.8vw,50px);margin:9px 0 18px;max-width:25ch}
+h3{font-weight:650;font-size:1.15em;line-height:1.25;letter-spacing:-.025em;margin:.4em 0}
+.hero{display:grid;grid-template-columns:58fr 42fr;align-items:center;gap:4%;padding:43px 0 13px}
+.lead{font-size:clamp(17px,1.58vw,21px);line-height:1.49;color:#d9e7e4;margin:.65em 0;max-width:52ch}
+.lead b{font-weight:700;color:var(--surf)}
+.heroVisual{background:#0b3039;border:1px solid #42636b;border-radius:4px;padding:24px 22px 18px;min-width:0;margin:0}
+.heroVisual svg{width:100%;display:block}
+.heroVisual figcaption{color:#d2e7de;font-size:14px;line-height:1.43;padding-top:12px;border-top:1px solid #385761}
+.textChart{font:13px var(--mono);fill:#bcdbd9}
+.nav{border-bottom:1px solid var(--rule)}
+.nav .wrap{display:flex;gap:9px 32px;flex-wrap:wrap;padding:16px 0}
+.nav a{font-size:14px;font-weight:600;text-decoration:none}
+.nav a:hover{text-decoration:underline}
+section.wrap{padding:52px 0 58px;border-bottom:1px solid var(--rule)}
+.sectionNo{display:block;color:var(--sea);font-size:12px}
+.desc{max-width:74ch;color:var(--soft);font-size:17px}
+.panel{padding:26px 28px;background:#fff;border:1px solid var(--rule);border-radius:5px}
+.tabs{display:flex;align-items:stretch;gap:7px;flex-wrap:wrap;margin:23px 0 16px}
+button,input,select{font:inherit}
+button,select{color:var(--ink);border:1px solid #aebfba;font-size:14px;font-weight:600;line-height:1.28;padding:11px 15px;border-radius:4px;background:transparent;cursor:pointer}
+button:hover,select:hover{border-color:var(--sea);background:#e5efeb}
+button[aria-pressed=true]{color:white;background:var(--sea2);border-color:var(--sea2)}
+:focus-visible{outline:3px solid #ce6827;outline-offset:4px}
+.matrix{display:grid;grid-template-columns:1fr minmax(192px,27%);gap:30px}
+.arms{display:grid;align-content:center;gap:22px;min-width:0}
+.arm{display:grid;align-items:center;grid-template-columns:126px auto 116px;gap:14px}
+.armTitle{font-size:16px;font-weight:650}
+.sub{display:block;color:var(--soft);font-size:13.5px;font-weight:400;line-height:1.45}
+.cells{display:flex;flex-wrap:wrap;gap:5px;max-width:360px;align-items:center}
+.cells i,.key i{width:17px;height:17px;border-radius:50%;display:inline-block;background:var(--sea);border:1px solid var(--sea);flex:0 0 auto}
+.cells .other,.key .other{background:#cc673c;border:1px solid #a74525;border-radius:3px}
+.cells .none,.key .none{background:repeating-linear-gradient(135deg,#fff,#fff 3px,#d8e2de 3px,#d8e2de 5px);border:1.25px solid #9aaca7}
+.key{display:flex;gap:8px 18px;align-items:center;flex-wrap:wrap;margin:4px 0 1px;color:var(--soft);font-size:13px}
+.key span{display:flex;align-items:center;gap:7px}
+.key i{height:13px;width:13px}
+.armStat{text-align:right;font-size:25px;line-height:1.2;font-family:var(--serif);font-variant-numeric:tabular-nums}
+.armStat small{font-family:Arial,sans-serif;line-height:1.4;margin-top:3px}
+.delta{padding:20px 20px 18px;background:var(--salt);border-left:3px solid var(--sea2)}
+.delta .num{font-family:var(--serif);font-size:clamp(42px,4vw,55px);line-height:1.04;letter-spacing:-.03em;color:var(--sea2)}
+.delta p{font-size:14px;line-height:1.4;margin:8px 0}
+.why{border-top:1px solid var(--rule);margin-top:24px;padding-top:15px;display:grid;grid-template-columns:1fr 1fr;gap:10px 24px}
+.why p{font-size:15px;margin:0}
+.hint{font-size:14px;color:var(--soft);margin-top:14px}
+.twoCol{display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,1fr);gap:5%;align-items:start}
+.eyebrow{color:var(--sea2);font-family:var(--mono);font-size:12px;line-height:1.45;letter-spacing:.05em;text-transform:uppercase}
+.sequence{list-style:none;padding:0;display:grid;gap:8px;margin:19px 0 9px}
+.sequence li{display:grid;grid-template-columns:2em auto auto;gap:13px;align-items:center;padding:11px 13px;background:#f2f4f0;border-left:3px solid #91aaa7}
+.sequence .c{background:#e8f4ec;border-color:var(--sea)}
+.who{font:19px var(--serif);color:var(--sea2);text-align:left}
+.sequence b{font:600 16px var(--mono);line-height:1.2}
+.sequence .sub{font-size:12px}
+.sequence span:last-child{text-align:right}
+.sequence li.mini{padding:4px 10px 4px 14px;background:white;border-left:3px dotted #b6c8c0;color:var(--soft);font-size:13px;display:block}
+details{margin-top:16px;border-top:1px solid var(--rule);padding:12px 0 0;font-size:15px}
+summary{cursor:pointer;font-weight:600;color:var(--sea2)}
+details p,details li{font-size:15px}
+ul{padding-left:1.2em}
+li{margin:3px 0}
+.control{display:block;margin:10px 0}
+.sliderline{display:flex;gap:8px;align-items:baseline;justify-content:space-between;font-size:15px;font-weight:600}
+.sliderline output{color:var(--sea2);font:600 19px var(--mono)}
+input[type=range]{width:100%;height:28px;display:block;cursor:pointer;accent-color:var(--sea);margin:3px 0 0}
+.ends{display:flex;justify-content:space-between;color:var(--soft);font:12px var(--mono)}
+.calc{margin-top:18px;border-top:1px solid var(--rule);padding-top:16px}
+.calc strong{display:block;font:normal 35px/1.1 var(--serif);letter-spacing:-.02em;color:var(--sea2);margin-top:2px}
+.calc p{margin:5px 0;font-size:14px}
+#track{position:relative;margin:28px 0 10px;height:16px;border:1px solid #9ab6ae;background:repeating-linear-gradient(135deg,#f8f3ed,#f8f3ed 4px,#efdfce 4px,#efdfce 7px)}
+#fit{height:100%;background:#a2d4bf;border-right:2px solid var(--sea2);position:relative}
+#marker{position:absolute;background:var(--ink);height:32px;width:3px;top:-9px;transform:translateX(-1px)}
+#fit::after{content:"19.68 km";position:absolute;right:0;transform:translateX(50%);white-space:nowrap;top:-20px;font:12px var(--mono);color:var(--sea2)}
+.presets{display:flex;gap:8px;flex-wrap:wrap;margin:13px 0}
+.presets button{font-size:13px;background:white;padding:7px 10px;font-weight:500}
+.presets button:hover{background:#ecf5f0}
+.def{font-variant-numeric:tabular-nums;color:var(--sea2);font-weight:600}
+#selection{margin-top:12px}
+#selection .bar{display:flex;background:#e8eee8;height:14px;border:1px solid #c8d6ce;overflow:hidden}
+#minShare{background:var(--sea);width:0}
+.final{background:var(--deep);color:#f9fbf7}
+.final .sectionNo{color:var(--surf)}
+.final p{color:#d6e5e3}
+.final b,.final strong{color:#fff}
+.final .wrap{border-bottom:0}
+.final .twoCol{align-items:center}
+.final a{color:var(--surf)}
+.dataCard{margin-top:8px;border:1px solid #50717a;padding:20px;border-radius:4px}
+.dataCard h3{margin:0 0 12px;color:var(--surf);font:normal 29px var(--serif)}
+table{font:14px/1.4 var(--mono);font-variant-numeric:tabular-nums;width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:9px 0;border-top:1px solid #557077}
+td:last-child,th:last-child{text-align:right}
+.final .hint{font-size:13px;color:#c1d9d4}
+footer.wrap{padding:32px 0;color:var(--soft);font-size:14px}
+footer p{max-width:100ch}
+footer .refs{display:flex;gap:8px 20px;flex-wrap:wrap;margin-bottom:16px}
+.sr{position:absolute;clip:rect(0,0,0,0);white-space:nowrap;width:1px;height:1px;overflow:hidden}
+@media(max-width:900px){.hero,.twoCol{gap:28px}.matrix{gap:20px}.arm{grid-template-columns:105px auto 90px;gap:10px}.armStat{font-size:22px}.panel{padding:22px}.cells i{width:14px;height:14px}.nav .wrap{gap:9px 21px}.heroVisual{padding:17px}.twoCol h2{font-size:36px}}
+@media(max-width:740px){body{font-size:16px}.wrap{width:min(91vw,570px)}header{padding:20px 0 28px}.top .label{font-size:10px}.top span:last-child{font-size:11px}.hero,.twoCol,.matrix,.why{grid-template-columns:1fr}.hero{padding:30px 0 0;gap:14px}.heroVisual{padding:17px 20px}.heroVisual svg{max-height:160px}.heroVisual figcaption{font-size:13px}.nav .wrap{gap:7px 18px;padding:13px 0}.nav a{font-size:13px}.tabs{display:grid;grid-template-columns:1fr 1fr;gap:7px}button{padding:10px 7px}.panel{padding:18px}.matrix{gap:20px}.arm{grid-template-columns:auto 102px;gap:5px}.armStat{grid-column:2;grid-row:1}.cells{grid-row:2;grid-column:1/-1;margin-top:6px;max-width:100%}.arms{gap:19px}.delta{display:grid;grid-template-columns:1fr 1fr;gap:4px 16px;padding:14px}.delta p{grid-row:1/3;grid-column:2;margin:0;align-self:center}.delta .num{font-size:35px}.delta .sub{font-size:12px}.why{margin-top:16px;gap:8px}.twoCol{gap:14px}.twoCol h2{font-size:34px}.desc{font-size:16px}section.wrap{padding:32px 0 36px}.label{letter-spacing:.035em}.top{align-items:flex-start}.top span:last-child{text-align:right}.sequence li{padding:9px 8px;grid-template-columns:1.7em auto auto;gap:7px}.sequence b{font-size:14px}.sequence .sub{font-size:12px}.nav a{font-size:13px}.key{gap:8px 11px}.sliderline output{font-size:17px}.sectionNo{font-size:11px}.dataCard{padding:16px}.dataCard td,.dataCard th{font-size:13px}h1{font-size:clamp(39px,10.8vw,55px)}}
+@media(max-width:380px){.top .label svg{display:none}.arm{grid-template-columns:auto 86px}.panel{padding:14px}.delta{grid-template-columns:1fr}.delta p{grid-column:1;grid-row:3}.sequence .sub{font-size:11px}.sequence b{font-size:13px}}
+@media print{body{background:white;color:#111;font-size:11pt}html{print-color-adjust:exact}section.wrap{padding:24px 0}.panel,.twoCol{break-inside:avoid}.nav,.tabs,.presets{display:none}.wrap{width:95%}header{padding:10px 0}.hero{padding:16px 0}h1{font-size:36pt}h2{font-size:24pt}a{text-decoration:none}.hint{font-size:10pt}footer{break-inside:avoid}}
+.key [hidden]{display:none}.cells .before{border:none;background:none;display:inline-grid;place-items:center}.before::before{content:"×";font:bold 20px/14px var(--mono);color:var(--ink)}
+.traceGrid{display:grid;grid-template-columns:1.55em minmax(0,1fr);padding:3px 14px 0 0;margin-top:22px}
+.traceKey{display:grid;grid-template-rows:repeat(3,52px);align-items:center;font:21px var(--serif);color:var(--sea2)}
+#traces{height:156px;position:relative;background:linear-gradient(to bottom,transparent 49%,#d1dcd7 49%,#d1dcd7 51%,transparent 51%) repeat 0 0/100% 52px}
+#traces i{position:absolute;display:block;transform:translate(-50%,-50%);border-radius:1px}
+#traces .mainSpike,.mainSpike{width:3.5px;height:34px;background:var(--sea2)}
+#traces .sideSpike,.sideSpike{width:2.5px;height:21px;background:var(--copper)}
+#traces .tick{width:0;height:100%;border-left:1px solid #e4ece7;top:50%}
+#traces .origin{border-color:#9bb2ab;border-left-style:dashed}
+#tickLabels{height:29px;position:relative;color:var(--soft);font:13px var(--mono);border-top:1px solid var(--rule)}
+#tickLabels span{position:absolute;top:5px;transform:translateX(-50%)}
+.traceBottom{display:flex;align-items:center;gap:8px 26px;flex-wrap:wrap;font-size:13px;color:var(--soft);margin-top:5px}
+.traceBottom span{display:flex;gap:8px;align-items:center}
+.traceBottom span:first-child{margin-right:auto}
+.traceBottom .mainSpike{height:18px}
+.traceBottom .sideSpike{height:13px}
+.traceNote{padding-top:18px;margin-top:19px;border-top:1px solid var(--rule);display:grid;grid-template-columns:minmax(0,35%) auto;gap:24px;align-items:center}
+.traceNote strong{font:normal clamp(24px,2.4vw,32px)/1.08 var(--serif);color:var(--sea2);letter-spacing:-.03em}
+.traceNote p{font-size:15px;margin:0}
+@media(max-width:740px){.traceNote{grid-template-columns:1fr;gap:9px}.traceGrid{padding-right:7px;grid-template-columns:1.1em auto}.traceBottom{gap:4px 16px}.traceBottom span:first-child{flex-basis:100%}#tickLabels{font-size:11px}#traces .mainSpike{width:2.4px}#traces .sideSpike{width:1.85px}}
+#depthChart{padding:10px 0 0;margin:6px 0 16px;border-bottom:1px solid var(--rule)}
+.drow{display:flex;align-items:baseline;justify-content:space-between;font-size:15px;line-height:1.75;font-weight:600;gap:12px}
+.drow strong{font:normal 23px/1.35 var(--mono);letter-spacing:-.04em;color:var(--sea2)}
+.dk{position:relative;height:16px;background:#e7efec;margin:6px 0 17px}
+.dk:after{content:'';position:absolute;left:50%;top:-5px;height:26px;width:2px;background:#10292e}
+.dk div{height:100%;background:#12867d}
+.dk .weak{background:#cc673c}
+#bar0{width:86.1%}#bar1{width:56.77%}
+#depthChart .ends{display:grid;grid-template-columns:1fr auto 1fr}
+#depthChart .ends span:last-child{text-align:right}
+#verdict{font-size:15px;color:var(--sea2);font-weight:550;min-height:3em;line-height:1.44;margin:13px 0 12px}
+#depth .controlName{font-weight:600;font-size:14px}
+#depth .tabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin:6px 0 15px}
+#depth .tabs button{padding:10px 4px;line-height:1.3}
+#depth .hint:last-child{margin-bottom:0}
+@media(max-width:380px){.drow strong{font-size:19px}.drow{font-size:14px}#depth .tabs button{font-size:13px}}
+@media print{#depth .tabs{display:flex}#depth .tabs button[aria-pressed=false]{display:none}}
+#pace .twoCol{margin-top:24px}
+#pace .tabs,#pace .presets{display:flex;flex-wrap:wrap;gap:6px;margin:17px 0}
+#pace button{padding:9px 10px;font-size:13px;font-weight:600}
+#pace h3{margin-top:4px}
+.pLine{display:grid;grid-template-columns:90px minmax(0,1fr) 63px;align-items:center;font-size:13px;gap:8px;color:var(--soft)}
+.paceRows{margin:17px 0 7px}
+.paceRows .pLine{padding:11px 0;border-top:1px solid #e4eae7;font-weight:600;color:var(--ink)}
+.pLine .value{text-align:right;font:500 14px var(--mono);letter-spacing:-.03em}
+.pTrack,.pAxis,.clockTrack,.cAxis{position:relative}
+.pTrack{height:19px;background:#f3f6f3}
+.pTrack::before{content:"";position:absolute;height:140%;top:-20%;left:28.5714%;border-left:1.5px solid #57746f}
+.pTrack b{display:block;position:absolute;top:3px;height:13px;background:var(--sea)}
+.pTrack b.negative{background:var(--copper)}
+.pAxis{display:flex;justify-content:flex-end;font:12px var(--mono)}
+.pAxis b{position:absolute;left:28.5714%;transform:translateX(-50%);font-weight:500}
+.poolStat{padding:15px 19px;border-left:3px solid var(--sea);background:#e8f3ed}
+.poolStat strong{font:normal clamp(27px,2.4vw,36px)/1.2 var(--serif);color:var(--sea2)}
+.poolStat span{margin-left:9px;font-size:13px;color:var(--sea2);display:inline-block}
+.poolStat p{margin:6px 0;font-size:15px;line-height:1.45}
+.voicePanel{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:38px;align-items:start}
+.voiceText{background:var(--salt);padding:21px 24px;border-left:3px solid var(--sea);height:100%}
+.voiceText h3{font:normal clamp(26px,2.32vw,32px)/1.12 var(--serif);margin:13px 0}
+.voiceText p{font-size:16px;line-height:1.48}
+.voiceText p.hint{font-size:14px;margin-bottom:0}
+#callers{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin:18px 0 11px;text-align:center}
+.whoCard strong{display:block;font:normal 24px var(--serif)}
+.whoCard>span{display:block;font-weight:600;font-size:13px;margin:0 0 7px}
+.whoCard>div{border:1px solid #91b7ba;border-radius:4px;background:#eff5f5;color:#2c5361;padding:8px 0}
+.whoCard[data-whale=U]>div{border-color:#5d9c8b;background:#daf2e7;color:#0b5b4b}
+.whoCard[data-whale=C]>div{border-color:#ce9961;background:#fff0d5;color:#763915}
+.whoCard svg{display:block;width:78%;margin:7px auto 4px;max-width:72px}
+.clockPlot{border-top:1px solid var(--rule);margin-top:19px;padding-top:6px}
+.clockRow{display:grid;grid-template-columns:110px auto;gap:12px;align-items:center;margin-top:8px;font-size:14px}
+.clockTrack{height:1.25px;background:#8ca8a3}
+.clockTrack i{position:absolute;left:41.6667%;height:34px;top:-17px;border-left:1.5px solid #354f4d}
+.clockTrack b{position:absolute;transform:translate(-50%,-46%);top:0;width:16px;height:16px;border:2px solid white;box-shadow:0 0 0 1px var(--sea);border-radius:50%;background:var(--sea)}
+.clockRow strong{display:block;font:600 16px var(--mono);color:var(--sea2)}
+.cAxis{display:flex;justify-content:space-between;color:var(--soft)}
+.cAxis span{position:absolute;left:41.6667%;transform:translateX(-50%);font:600 14px var(--mono)}
+@media(max-width:980px){.voicePanel{gap:20px;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}.voiceText{padding:16px}.pLine{grid-template-columns:78px auto 54px;gap:6px}#callers{gap:4px}.whoCard>span{font-size:12px}.clockRow{grid-template-columns:98px auto}.whoCard svg{width:85%}.poolStat span{margin:0 0 0 4px}}
+@media(max-width:740px){.voicePanel{grid-template-columns:1fr}.clockRow{grid-template-columns:91px auto}.clockRow strong{font-size:14px}.voiceText h3{font-size:27px}.pLine{grid-template-columns:86px auto 55px}.poolStat span{margin-left:9px}.whoCard>span{font-size:12px}.pLine .value{font-size:13px}}
+@media(max-width:385px){.whoCard>span{font-size:11px}.whoCard strong{font-size:21px}.pLine{grid-template-columns:74px auto 47px;gap:5px;font-size:12px}.pLine .value{font-size:12px}.pAxis{font-size:10px}#pace button{font-size:12px;padding:8px}.clockRow{grid-template-columns:80px auto}.clockRow strong{font-size:12px}#callers{gap:3px}}
+@media print{.voicePanel,#pace .twoCol{break-inside:avoid}.voicePanel .clockTrack b{box-shadow:0 0 0 1px #000}}
+.presets button[aria-pressed=true],.presets button[aria-pressed=true]:hover{color:white;background:var(--sea2);border-color:var(--sea2)}
+.paceRows .pLine>span:first-child{white-space:nowrap;font-size:12px}
+#pace .desc b{white-space:nowrap}
+@media(max-width:420px){.paceRows .pLine>span:first-child{font-size:11.5px}#pace .presets{display:grid;grid-template-columns:1fr 1fr}.poolStat span{margin-left:4px}}
+@media(max-width:350px){.paceRows .pLine>span:first-child{font-size:11px}}
+.incomingPanel{display:grid;grid-template-columns:58fr 42fr;gap:4%;align-items:center}
+.prefixChart,.prefixResult{min-width:0}
+.prefixControls{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap}
+.prefixControls .eyebrow{display:block;margin-bottom:9px}
+.prefixControls select{padding-block:10px;height:42px}
+.cStep{display:flex;align-items:center;gap:6px}
+.cStep button{width:42px;height:42px;padding:0;border-radius:4px;font-family:var(--mono)}
+.prefixPlots{padding:21px 0 18px;display:grid;gap:14px}
+.prefixRow{display:grid;grid-template-columns:18px minmax(0,1fr) 92px;align-items:center;gap:14px}
+.prefixRow span{font-family:var(--serif);font-size:23px}
+.prefixRow strong{text-align:right;font-size:17px;font-weight:600;font-variant-numeric:tabular-nums}
+.prefixMarks{display:grid;grid-template-columns:repeat(6,1fr);gap:7px}
+.prefixMarks i,.prefixKey i{font-style:normal;text-align:center;border-radius:3px;border:1px solid #adbfba;color:#627473;background:#f9fbfa;height:36px;font:14px/34px var(--mono)}
+.prefixMarks .ontime,.prefixKey .ontime{background:var(--sea2);color:white;border-color:var(--sea2)}
+.prefixMarks .maybe,.prefixKey .maybe{background:repeating-linear-gradient(135deg,#fff1d2,#fff1d2 4px,#f9d59b 4px,#f9d59b 7px);color:var(--ink);border-color:#be863b}
+.prefixKey{display:flex;gap:8px 18px;align-items:center;flex-wrap:wrap;font-size:13px;color:var(--soft)}
+.prefixKey span{display:inline-flex;align-items:center;gap:6px}
+.prefixKey i{width:14px;height:14px}
+.prefixResult{background:var(--salt);border-left:3px solid var(--sea2);padding:24px}
+.prefixResult h3{margin-top:12px;font:normal 29px/1.12 var(--serif);letter-spacing:-.02em;color:var(--sea2)}
+.prefixResult p{font-size:16px}
+.prefixChart .hint,.prefixResult .hint{font-size:14px;margin-bottom:0}
+.prefixResult .hint{padding-top:12px;border-top:1px solid #c7dcd3}
+@media(min-width:950px){.nav .wrap{gap:9px 23px}}
+@media(max-width:910px){.incomingPanel{grid-template-columns:1fr;gap:21px}.prefixResult{padding:18px}}
+@media(max-width:500px){
+.threeTabs{display:grid;grid-template-columns:repeat(3,1fr);gap:5px}
+.threeTabs button{padding-inline:1px}
+.prefixRow{grid-template-columns:15px minmax(0,1fr) 65px;gap:8px}
+.prefixRow strong{font-size:13.5px}
+.prefixMarks{gap:3px}
+.prefixMarks i{font-size:12px}
+.prefixResult h3{font-size:25px}
+.prefixKey{gap:7px 11px;font-size:12px}
+.prefixControls select{padding-inline:9px}
+.cStep button{width:36px}
+.cStep{gap:4px}
+}
+@media(max-width:396px){.cStep button{width:33px}.prefixControls{gap:10px}.prefixControls .eyebrow{font-size:10.5px;letter-spacing:.04em}.prefixControls select{font-size:13px}.prefixRow{gap:6px}}
+@media(max-width:361px){.prefixControls{display:grid;grid-template-columns:100%}.cStep button{width:42px}.prefixControls label{display:flex;align-items:center;gap:14px}.prefixControls label .eyebrow{margin-bottom:0}}
+@media print{.incomingPanel{break-inside:avoid}.prefixMarks i{print-color-adjust:exact}}
+#lostBox{margin:18px 0 0;background:#f8f3e7;padding:12px 15px;border-left:3px solid #bb8a35}
+#lostBox label{display:flex;align-items:center;gap:8px;font-size:15px;cursor:pointer;font-weight:600}
+#lost{width:18px;height:18px;flex-shrink:0;accent-color:var(--sea)}
+#lostBox p{margin:6px 0 0;line-height:1.45}
+#creditBox .poolStat{max-width:620px}
+#creditBox .poolStat p{color:var(--ink);margin:7px 0 1px}
+#creditBox .hint{font-size:14px}
+#creditBox .eyebrow{margin-top:22px}
+@media(max-width:480px){#creditBox .presets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}#creditBox .poolStat span{display:block;margin:4px 0 5px}}
+#marginBox .mgLayout{display:grid;grid-template-columns:1fr 1fr;gap:7%;margin:12px 0;align-items:center}
+#marginBox .sliderline{display:flex;align-items:center;justify-content:space-between;font-size:14px;gap:12px;font-weight:600}
+#marginBox output{font-size:18px;white-space:nowrap;color:var(--sea2)}
+#marginBox p{margin:8px 0 15px}
+#marginBox .poolStat{margin:17px 0 8px}#marginBox .poolStat p{margin:4px 0}
+#mgTable{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;margin:10px 0 12px}
+#mgTable th,#mgTable td{border-bottom:1px solid var(--rule);padding:11px 6px}
+#mgTable th{text-align:left;color:var(--soft);font-size:14px;line-height:1.35}
+#mgTable td,#mgTable th:not(:first-child){text-align:right}
+#mgTable td{font-size:16px;color:var(--sea2)}
+#mgTable .uncertain{background:#ffdfcd;color:#8f2f03;font-weight:600}
+#marginBox .hint{max-width:95ch}
+@media(max-width:850px){#marginBox .mgLayout{grid-template-columns:1fr;gap:14px}#marginBox .mgLayout>div{max-width:550px}}
+@media(max-width:400px){#mgTable td,#mgTable th{font-size:13px;padding:8px 3px}}
+
+#mixBox .mixLayout{display:grid;grid-template-columns:1fr 1fr;gap:6%;margin:16px 0 9px;align-items:center}
+#mixBox .mixLayout>div{min-width:0}
+#mixBox .sliderline{align-items:center;font-size:15px}
+#mixBox .sliderline output{font-size:17px}
+#mixBox .poolStat{margin:0 0 13px}
+#mixBox .poolStat p{margin:3px 0 0}
+#mixBox .presets{margin:8px 0 13px;gap:6px}
+#mixBox .mixCheck{display:flex;gap:9px;align-items:baseline;font-size:15px;color:var(--ink);font-weight:600;cursor:pointer}
+#mixBox .mixCheck input{accent-color:var(--sea);width:16px;height:16px;margin:0;transform:translateY(2px);flex-shrink:0}
+#mixBox #mixCase{margin:7px 0 9px;min-height:44px}
+#mixBox .hint{max-width:95ch}
+#mixBox svg{width:100%;max-width:470px;display:block;margin:auto;overflow:visible}
+#mixBox text{font:13px var(--mono);fill:var(--soft)}
+#mixBox .mixType{font:13px Arial,sans-serif}
+#mixBox .mixBase{stroke:var(--copper);stroke-width:1.6;stroke-dasharray:3 3}
+#mixBox .mixCut{stroke:var(--rule);stroke-width:1}
+#mixBox #mixPath{stroke:var(--sea2);stroke-width:3;fill:none;stroke-linejoin:round}
+#mixBox #mixCursor{fill:var(--sea2);stroke:white;stroke-width:1.5}
+@media(max-width:850px){#mixBox .mixLayout{grid-template-columns:1fr;gap:12px}#mixBox .mixLayout>div{max-width:550px}}
+@media(max-width:400px){#mixBox .sliderline{font-size:14px}#mixBox .presets button{padding:7px 9px}}
+
+.nav .wrap{column-gap:23px}
+#starter .flowWrap{display:grid;grid-template-columns:1.04fr 1fr;border:1px solid var(--rule);background:#fffefa;border-radius:4px;overflow:hidden}
+#starter .flowControls{padding:24px 28px}
+#starter .flowControls button{margin:0;padding:9px 14px}
+#starter .flowControls select{margin-top:5px;width:100%;padding:10px 6px;font-size:14px}
+#starter .pathChoice{display:grid;grid-template-columns:1fr 1fr;gap:14px;font-size:14px;font-weight:600;align-items:end;margin:15px 0}
+#starter .pathChoice label{min-width:0}
+#starter .pathToggle{font-weight:550;display:flex;align-items:baseline;line-height:1.4;gap:9px;font-size:15px;cursor:pointer;margin:8px 0 12px}
+#starter .pathToggle input{margin:0;transform:translateY(2px);flex-shrink:0;width:17px;height:17px;accent-color:var(--sea)}
+#starter .tooSoon{background:var(--deep);color:#fff;padding:22px 30px}
+#starter .tooSoon .eyebrow{color:var(--surf)}
+#starter .tooSoon .big{font-size:clamp(36px,3.8vw,52px);font-variant-numeric:tabular-nums;margin:5px 0 9px}
+#starter .tooSoon p{font-size:15.5px;line-height:1.46;color:#d9ebe7;margin:12px 0 0}
+#starter .tooSoon p b{color:var(--surf)}
+#starter .startSeries{display:grid;grid-template-columns:repeat(15,1fr);row-gap:11px;column-gap:6px;max-width:380px;margin:21px 0 12px}
+#starter .startSeries i,#starter .pathKeys i{display:block;width:100%;max-width:15px;aspect-ratio:1;border:1.3px solid #9dbbb5;border-radius:50%;background:transparent}
+#starter i.early{border-radius:1px;background:var(--surf);border-color:var(--surf)}
+#starter .pathKeys{display:flex;gap:8px 19px;flex-wrap:wrap;font-size:13px;color:#d9ebe7}
+#starter .pathKeys span{display:flex;align-items:center;gap:6px}
+#starter .pathKeys i{width:11px}
+#starter .tooSoon .pathFoot{margin-top:17px;padding-top:13px;border-top:1px solid #41626b;font-size:14px}
+#starter .hint{max-width:96ch}
+@media(max-width:850px){#starter .flowWrap{grid-template-columns:1fr}#starter .flowControls,#starter .tooSoon{padding:20px}#starter .flowControls .hint{max-width:70ch}}
+@media(max-width:430px){#starter .flowControls,#starter .tooSoon{padding:16px}#starter .flowControls button{padding:9px 10px;font-size:13px}#starter .pathChoice{gap:9px;font-size:13px}#starter .pathChoice select{font-size:13px}}
+</style>
+</head>
+
+<body>
+<header>
+<div class="wrap">
+<div class="top">
+<div class="label"><svg aria-hidden="true" width="32" height="22" viewBox="0 0 32 22" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M2 9v4 M9 5v12 M16 2v18 M23 6v10 M30 9v4"/></svg>Whales2human &nbsp;/&nbsp; T02</div>
+<span>25 DEC 2026 &nbsp;·&nbsp; EXPLORATORY</span>
+</div>
+<div class="hero">
+<div>
+<h1>What does the third whale say?</h1>
+<p class="lead">If two sperm whales start their codas together, does a third change its next rhythm?</p>
+<p class="lead"><b>The question is open.</b> In three exchanges the apparent listener began after both openings arrived and before either rhythm could finish, given the timing assumptions. C could have reacted to the openings or continued a sequence it had already planned.</p>
+</div>
+<figure class="heroVisual">
+<svg viewBox="0 0 364 172" role="img" aria-labelledby="sketch-title">
+<title id="sketch-title">Marked clicks on 2 March 2015. C starts when four clicks from A and two from B have arrived at the recorder.</title>
+<g fill="none" stroke="#385d65"><path d="M38 43H353M38 89H353M38 135H353"/><path d="M49.00 22V151M72.16 22V151" stroke-dasharray="3 5"/><path d="M163.31 22V151" stroke="#be995d" stroke-dasharray="3 4"/></g><g font-family="Georgia, serif" font-size="18"><text x="7" y="49" fill="#8de3c7">A</text></g>
+<path data-clicks="A" stroke="#8de3c7" stroke-linecap="round" stroke-width="4" d="M49.00 32v22M86.26 32v22M127.65 32v22M155.07 32v22M177.86 32v22"/>
+<g font-family="Georgia, serif" font-size="18"><text x="7" y="95" fill="#8de3c7">B</text></g>
+<path data-clicks="B" stroke="#8de3c7" stroke-linecap="round" stroke-width="4" d="M72.16 78v22M142.57 78v22M208.02 78v22M239.47 78v22M268.37 78v22"/>
+<g font-family="Georgia, serif" font-size="18"><text x="7" y="141" fill="#f3be75">C</text></g>
+<path data-clicks="C" stroke="#f3be75" stroke-linecap="round" stroke-width="4" d="M163.31 124v22M228.78 124v22M287.40 124v22M315.76 124v22M340.21 124v22"/>
+<g class="textChart"><text x="42" y="14">A and B start</text><text x="169.31" y="14" fill="#f3be75">C starts</text><text x="41" y="165">0 s</text><text x="197" y="165">1 s</text><text x="310" y="165">1.9 s</text></g><path d="M49 148v5M204 148v5M343.5 148v5" stroke="#8abdb8" stroke-width="1"/></svg>
+<figcaption>A coda is a short series of clicks. These are the marked times on 2 March 2015, lines 962–964. C enters after four clicks from A and two from B. Each letter is a recorded role. The identities remain uncertain.</figcaption>
+</figure>
+</div>
+</div>
+</header>
+<nav class="nav" aria-label="Contents"><div class="wrap">
+<a href="#compare">Returns</a><a href="#rhythms">One exchange</a><a href="#pace">Change of pace</a><a href="#voices">Two or three?</a><a href="#starter">The starters</a><a href="#three">Early calls</a><a href="#depth">Depths</a><a href="#bottom">Hidden clicks</a><a href="#arrival">Travel time</a><a href="#selection">Who would call?</a><a href="#next">Next test</a>
+</div></nav>
+<main>
+<section class="wrap" id="compare">
+<span class="sectionNo">01 &nbsp; / &nbsp; Dominica · 14 recording dates</span>
+<h2>One call separates the two groups.</h2>
+<p class="desc">We chose the tag wearer as C before looking for a return. First we asked whether its next coda had five clicks. Switch the comparison to see how much the answer depends on the date and the clock.</p>
+<div class="tabs" aria-label="Choose a comparison" role="group">
+<button type="button" aria-pressed="true" data-view="pooled">All dates</button>
+<button type="button" aria-pressed="false" data-view="date">Same date</button>
+<button type="button" aria-pressed="false" data-view="overlap">Both overlap</button>
+<button type="button" aria-pressed="false" data-view="clock">Include quick turns</button>
+</div>
+<div class="panel" aria-live="polite" aria-atomic="true">
+<div class="matrix">
+<div class="arms">
+<div class="arm">
+<div class="armTitle">Close starts<span class="sub" id="n1">19 opportunities</span></div>
+<div class="cells" id="dots1" aria-hidden="true"></div>
+<div class="armStat"><span id="s1">4 of 5</span><small class="sub">five clicks</small></div>
+</div>
+<div class="arm">
+<div class="armTitle"><span id="bname">Staggered</span><span class="sub" id="n2">20 opportunities</span></div>
+<div class="cells" id="dots2" aria-hidden="true"></div>
+<div class="armStat"><span id="s2">3 of 5</span><small class="sub">five clicks</small></div>
+</div>
+<div class="key"><span><i></i>Five clicks</span><span><i class="other"></i>Other count</span><span><i class="none"></i>No listed C</span><span id="before" hidden>× Before B</span></div>
+</div>
+<div class="delta"><span class="num" id="effect">+20</span><span class="sub">percentage points</span><p id="reason">Pooled across dates. Every staggered return is from one day.</p></div>
+</div>
+<div class="why"><p id="condition"></p><p id="timing"></p></div>
+</div>
+<p class="hint">Each symbol represents one opportunity, grouped by outcome. The difference is the share of five-click codas among the scored returns after close starts minus the corresponding share under the comparison. Missing entries cannot establish silence. The comparisons reuse recordings.</p>
+<noscript><p>On the only date with outcomes under both conditions, the fractions were 1/2 and 3/5. Against later overlaps they were 4/5 and 4/4. Allowing early turns on a common clock, the first returns after B gave 6/7 on each side.</p></noscript>
+<details id="creditBox"><summary>Can one disputed click reverse the same-day result?</summary>
+<p>Yes. On 2 March two five-click returns after staggered starts begin almost exactly on another caller’s click. If one sound was counted twice, C might have given only four clicks. Try giving either disputed click to the other caller alone.</p>
+<div class="eyebrow">2 March · wait one second after the pair</div>
+<div class="presets" role="group" aria-label="Assign disputed clicks to the other caller alone">
+<button type="button" aria-pressed="true" data-credit="0">As listed</button>
+<button type="button" aria-pressed="false" data-credit="1">Change 580</button>
+<button type="button" aria-pressed="false" data-credit="2">Change 826</button>
+<button type="button" aria-pressed="false" data-credit="3">Change both</button>
+</div>
+<div class="poolStat" aria-live="polite" aria-atomic="true">
+<strong id="creditDay">−10 points</strong><span id="creditCounts">1/2 close vs 3/5 staggered</span>
+<p id="creditWhy">Both returns count as five clicks. Changing one reverses the direction.</p></div>
+<p class="hint">The numbers are lines in the public table. The openings of 580 and 826 lie within 0.06 milliseconds of marks on 579 and 825, respectively. All four scenarios keep the same seven returns. The differences are in percentage points. No scenario identifies the true caller.</p></details>
+<details><summary>How much could ten responses tell us?</summary><p>In a deliberately favorable model with five independent, perfectly measured responses per condition, the best two-sided test of 40% versus 60% against a known 50% baseline detects the difference only 9.1% of the time at 5% size. The real answers share recording dates and may be misassigned. These observations cannot rule out a large effect.</p>
+<p>When we trained on entire date groups and held the critical date out, there were no staggered answers left to train on. Only three of the original ten could receive forecasts. They were all five-click returns after close starts.</p></details>
+</section>
+<section class="wrap" id="rhythms">
+<div class="twoCol">
+<div>
+<span class="sectionNo">02 &nbsp; / &nbsp; 31 March 2015 · tag 090a</span>
+<h2>One count, two rhythms.</h2>
+<p>Two voices start just <b>92.4 milliseconds</b> apart. Both use a type called <b>5R2</b>. So does the next intervening call. C then repeats the <b>1+1+3</b> pattern it used before.</p>
+<p>Counting clicks alone would mark all six calls alike. This case goes against an automatic copying rule in the annotations. The timing could still affect the probability of a different reply.</p>
+<p class="hint">Across the original comparison, C matched an initiator’s exact type in <b>3/5 versus 3/5</b>. The last intervening caller matched C just as often. None of those ten was the next turn after the pair.</p>
+</div>
+<div class="panel">
+<div class="eyebrow">Selected calls · CSV lines 2180–2185</div>
+<ol class="sequence">
+<li class="c"><span class="who">C</span><span>Earlier coda</span><span><b>1+1+3</b><span class="sub">5 clicks</span></span></li>
+<li><span class="who">B</span><span>Before A</span><span><b>5R2</b><span class="sub">5 clicks</span></span></li>
+<li><span class="who">A</span><span>First start</span><span><b>5R2</b><span class="sub">5 clicks</span></span></li>
+<li><span class="who">B</span><span>+92.4 ms</span><span><b>5R2</b><span class="sub">5 clicks</span></span></li>
+<li><span class="who">B</span><span>Intervening</span><span><b>5R2</b><span class="sub">5 clicks</span></span></li>
+<li class="c"><span class="who">C</span><span>Next C</span><span><b>1+1+3</b><span class="sub">5 clicks</span></span></li>
+</ol>
+<span class="sub">The supplied type codes describe form. We cannot translate them. Another tag assigns the three candidate calls to only two local voice numbers.</span>
+</div>
+</div>
+<details><summary>What about the quick replies that look like copying?</summary><p>After selecting pairs with C hidden, we found three immediate next turns after close starts. All matched a sender’s type. One includes a potential shared click. In the other two C repeated its own earlier pattern and the starts fall just 4.7 and 0.6 ms inside the 150 ms cutoff. All three are from the same disputed recording block.</p></details>
+</section>
+<section class="wrap" id="pace">
+<span class="sectionNo">03 &nbsp; / &nbsp; Exploratory lead · three dates</span>
+<h2>Did the same rhythm slow down?</h2>
+<p class="desc">The later coda on 31 March took <b>244.4 ms longer</b>. A match on another recorder gives <b>243.9 ms</b>. Almost all the extra time came before click three. So we looked for repeat calls with the same five-click rhythm across all 14 dates.</p>
+<div class="twoCol">
+<div class="panel">
+<div class="eyebrow">Five qualifying repeats out of 580</div>
+<p class="sub">Compare C’s durations in milliseconds. C calls twice, two other labels start close together, then C repeats. Each row gives the date and source line of the call just before the pair.</p>
+<div class="tabs" role="group" aria-label="Change in duration to display">
+<button data-step="last" aria-pressed="true">After pair</button>
+<button data-step="prior" aria-pressed="false">Before pair</button>
+<button data-step="net" aria-pressed="false">First to last</button>
+</div>
+<div class="paceRows" id="paceRows" aria-live="polite"></div>
+<div class="pLine"><span>Change</span><div class="pAxis"><b>0</b><span>+250 ms</span></div><i></i></div>
+<p class="hint" id="stepNote">All five repeats took longer. One increased by only 1.7 ms. Switch to “Before pair” to see what C had already done.</p>
+</div>
+<div>
+<h3>What else was happening?</h3>
+<p>All five later calls were longer, but C’s previous call was already shorter. C could simply be returning to its usual pace. A prior shortening was followed by an increase in 120 of 223 other sequences.</p>
+<p>Imagine picking one spot in each conversation where C gives this same rhythm three times. How often do we get a decrease followed by an increase in all five?</p>
+<div class="presets" role="group" aria-label="Eligible moments for a comparison">
+<button data-pool="all" aria-pressed="false">Any spot</button>
+<button data-pool="room" aria-pressed="false">Two other voices</button>
+<button data-pool="room_previous" aria-pressed="true">Also prior shortening</button>
+<button data-pool="tight_room" aria-pressed="false">Also similar pace</button>
+</div>
+<div class="poolStat" aria-live="polite">
+<strong id="ways">3 of 4</strong><span>possible combinations</span>
+<p id="movable">Only one of the five conversations offers another spot with both eligible voices and a prior shortening.</p>
+</div>
+<p class="hint">These are possible placements, not extra observations or a significance test. We noticed this pattern after looking at several outcomes.</p>
+</div>
+</div>
+<details><summary>What happens if we pick cases before seeing whether C repeats?</summary>
+<p>We kept cases where C’s last two calls had the same rhythm and the second was shorter. From the first starter we then counted the first C start within ten seconds. Four of five close-start windows had a longer repeat after B began. In the fifth, the next call fell outside ten seconds.</p>
+<p>In three staggered windows C started before B twice. The single remaining call also lengthened. Of five later overlaps, one C began early and two of four later calls lengthened. Only one date had answers under both timings. Among other local participants just two of seven repeats got longer after close starts.</p></details>
+</section>
+<section class="wrap" id="voices">
+<span class="sectionNo">04 &nbsp; / &nbsp; Timing and identity · a counterexample</span>
+<h2>How many whales made those six codas?</h2>
+<p class="desc">Four different histories fit all thirty paired click times under the same measurement assumptions. Switch histories to change who calls or how far the sound travels. The arrival times at both tags stay fixed.</p>
+<div class="tabs" role="group" aria-label="Possible calling histories">
+<button data-voice="three" aria-pressed="true">Three callers</button>
+<button data-voice="two_b" aria-pressed="false">Two callers</button>
+<button data-voice="distant_A" aria-pressed="false">A farther away</button>
+<button data-voice="distant_B" aria-pressed="false">B farther away</button>
+</div>
+<div class="panel voicePanel">
+<div class="voicePlot" aria-live="polite">
+<div class="eyebrow">Possible caller of each coda</div>
+<div id="callers"></div>
+<span class="sub">C carries the first tag. U and V are other possible callers. Each column shows one coda, with its five clicks scaled to the same width.</span>
+<div class="clockPlot">
+<p class="eyebrow">When did B start relative to A?</p>
+<div class="clockRow"><div>At source<strong id="made">+93.6 ms</strong></div><div class="clockTrack" aria-hidden="true"><i></i><b id="emitDot"></b></div></div>
+<div class="clockRow"><div>At tag<strong id="heard">+93.6 ms</strong></div><div class="clockTrack" aria-hidden="true"><i></i><b id="arriveDot"></b></div></div>
+<div class="clockRow" aria-hidden="true"><span></span><div class="cAxis"><small>Earlier</small><span>A</span><small>Later</small></div></div>
+</div>
+</div>
+<div class="voiceText" aria-live="polite">
+<div class="eyebrow">What this history would mean</div>
+<h3 id="voiceTitle">A third voice could have answered.</h3>
+<p id="voiceStory">U and V are both 30 m from the first recorder. C’s return comes after they start together.</p>
+<p class="hint">A match to the timestamps alone cannot tell these stories apart. The second tag’s local labels group an initiator with C. The first tag’s labels separate them.</p>
+</div>
+</div>
+<p class="hint">These are constructed histories, not recovered positions. They use the measured tag depths, a 50 m horizontal baseline, a 5 m local sound path and a constant sound speed. The observed gaps of 92.4 and 94.8 ms become 93.6 ms in every history using the same corrections, at most 3.053 ms per mark.</p>
+<details><summary>Can we keep every first click exactly where it was?</summary><p>Yes, under one of the tested alternatives. With the local path set to 10 m, two and three callers both fit every recorded start without adjustment. Later marks need at most 3.003 ms of change. At 5 m both of those histories narrowly fail a 5 m/s speed limit. Allowing all marks to move by up to 1.511 ms instead lets both histories fit at 5 m.</p><p>The model checks position, movement and the order of every click. One caller fails because its codas would overlap. The model cannot check the waveform, audibility, direction, missing clicks or whether each mark represents a different pulse. The second tag is carried by a separate animal that does not call in these examples.</p></details>
+</section>
+
+<section class="wrap" id="starter">
+<span class="sectionNo">05 &nbsp; / &nbsp; 29 close starts · eight dates</span>
+<h2>Could one starter copy the other’s first gap?</h2>
+<p class="desc">Hearing an interval takes two clicks. Was there time for either starter to hear the other’s second click and then begin? In most close pairs, the timing rules it out. A first click alone, an earlier cue or a shared plan could still account for the start.</p>
+<div class="flowWrap">
+<div class="flowControls">
+<div class="eyebrow">Sound path at the recorder</div>
+<div class="presets" role="group" aria-label="Possible sound paths">
+<button data-bounce="0" aria-pressed="true" type="button">Direct only</button>
+<button data-bounce="1" aria-pressed="false" type="button">Allow a surface echo</button>
+</div>
+<label class="pathToggle"><input type="checkbox" id="trimPair">Let disputed clicks be missing</label>
+<div class="pathChoice">
+<label>Ear to sound source<select id="pathHead"><option value="0">0 m</option><option value="20" selected>20 m</option><option value="30">30 m</option></select></label>
+<label>Time to react<select id="pathLag"><option value="0" selected>Instant</option><option value="100">100 ms</option></select></label>
+<label id="pressureChoice" hidden>Depth time allowance<select id="pressureChoiceSec"><option value="1">±1 second</option><option value="10">±10 seconds</option><option value="30">±30 seconds</option><option value="60">±60 seconds</option></select></label>
+</div>
+<p class="hint" id="pathHint">Treat the marked clicks as direct sound. The distance setting applies within the responding animal, wherever it was.</p>
+</div>
+<div class="tooSoon" aria-live="polite" aria-atomic="true">
+<div class="eyebrow">Too early in both directions</div>
+<div id="pathTotal" class="big">27 of 29</div>
+<div class="startSeries" aria-hidden="true" id="step29"></div>
+<div class="pathKeys" aria-hidden="true"><span><i class="early"></i>Excluded</span><span><i></i>Unresolved</span></div>
+<p id="pathWithC"></p>
+<p id="pathOther" class="pathFoot"></p>
+</div>
+</div>
+<p class="hint">Each symbol represents one pair in recording order, including nearby windows. Short start gaps favor this exclusion by design. We still cannot say that the starters coordinated intentionally or that C changed its next call.</p>
+<details><summary>Why can we rule out a reaction without locating the whales?</summary>
+<p>A sound that goes via a responder has extra distance to travel. We allow for the shortcut from hearing on one part of the animal and producing sound on another. We allow motion of up to 15 m/s, sound at 1,450 m/s or faster, 15 ms relative timing error and 100 parts per million clock uncertainty. An indirect path could make a click appear later at the recorder. The tag’s depth limits how much a single surface reflection can delay it.</p>
+<p>Even if C was elsewhere, B’s last click would be too late to trigger C’s opening in the three early cases below, under all tested surface and shared-click settings. Whether both <em>openings</em> could reach C in time does depend on its location. <a href="experiments/third-coda/sound-paths.md">See the argument and assumptions</a>.</p></details>
+</section>
+<section class="wrap" id="three">
+<span class="sectionNo">06 &nbsp; / &nbsp; 2 March 2015 · three early entries</span>
+<h2>Did C wait for both rhythms to finish?</h2>
+<p class="desc">In three of 29 close starts, before excluding nearby windows, the next call assigned to C began while A and B were both still going. Assuming direct arrivals and C near its tag, <b>both openings reached C at least 191 ms before it began. Neither complete rhythm could have arrived yet.</b> Explore each click, then try changing the disputed opening on line 421.</p>
+<div class="tabs threeTabs" role="group" aria-label="Select exchange by row of first call">
+<button type="button" data-trio="421" aria-pressed="false">Line 421</button>
+<button type="button" data-trio="558" aria-pressed="false">Line 558</button>
+<button type="button" data-trio="962" aria-pressed="true">Line 962</button>
+</div>
+<div class="panel incomingPanel">
+<div class="prefixChart">
+<div class="prefixControls">
+<div>
+<div class="eyebrow">At C’s click</div>
+<div role="group" class="cStep" aria-label="Select a click in C’s coda">
+<button type="button" data-when="1" aria-pressed="true">1</button>
+<button type="button" data-when="2" aria-pressed="false">2</button>
+<button type="button" data-when="3" aria-pressed="false">3</button>
+<button type="button" data-when="4" aria-pressed="false">4</button>
+<button type="button" data-when="5" aria-pressed="false">5</button>
+</div>
+</div>
+<label><span class="eyebrow">Time needed</span>
+<select id="responseLag"><option value="0">0 ms</option><option value="50">50 ms</option><option value="100">100 ms</option><option value="250">250 ms</option></select></label>
+</div>
+<div hidden id="lostBox"><label><input id="lost" type="checkbox"> Give the shared click to A alone</label>
+<p class="hint">This moves C’s opening 254.3 ms later. With no reaction delay, compare C’s first and second clicks.</p></div>
+<div class="prefixPlots">
+<div class="prefixRow"><span>A</span><div class="prefixMarks" id="heardA" aria-hidden="true"></div><strong id="heardAn">4 of 5</strong></div>
+<div class="prefixRow"><span>B</span><div class="prefixMarks" id="heardB" aria-hidden="true"></div><strong id="heardBn">2 of 5</strong></div>
+</div>
+<div class="prefixKey" aria-hidden="true"><span><i class="ontime"></i>In time</span><span><i class="maybe"></i>Uncertain</span><span><i></i>Too late</span></div>
+<p class="hint">Each block is one incoming click, in order. Change C’s click or allow time for a reaction to see which arrivals could matter. Spacing is schematic.</p>
+</div>
+<div class="prefixResult" aria-live="polite" aria-atomic="true">
+<div class="eyebrow" id="hearLabel">At C’s first click</div>
+<h3 id="hearVerdict">Both rhythms are incomplete.</h3>
+<p id="hearLead">Four clicks from A and two from B could have reached C.</p>
+<p class="hint" id="hearTrouble">The starts are just 0.6 ms inside the cutoff. C repeats its last type.</p>
+</div>
+</div>
+<p class="hint">The label for C is the tag wearer. Assume direct sound, at most 20 m from tag to hearing point and 10 m locally to the tag, at least 1,450 m/s and 15 ms total marking and interval allowance. These limits concern arrival. Whether C detected, recognized or responded to the starts remains unknown.</p>
+
+<details><summary>What changes if an incoming click is an echo?</summary>
+<p>Assume any mark might be a single flat-surface reflection, including C’s, and allow every disputed mark within 10 ms of another train to disappear. Use the same hearing and source distances as above. With a one-second margin around the depth records, both starts would still reach C at least 38 ms before its first click. B’s ending is still too late in all three cases. A’s ending is uncertain on 421 and 962. The controls above use direct arrivals.</p>
+<p>On 962 the second recorder, sw15_061c, was hundreds of metres deeper. If one starter wore it and C wore 061b, matching direct signals should put their start gap at least 476 ms longer on the deep recorder using 30-second depth limits. Check tag seconds 13,567–13,636. The raw audio remains unavailable here. <a href="listening-guide.md">Recording locations and tests</a>.</p></details>
+<details id="mixBox"><summary>Can two opening intervals predict C’s next click?</summary>
+<p>Assuming direct arrivals on line 558, B’s second click would have reached C at least 124 ms <em>after</em> C began and at least 194 ms <em>before</em> C’s second click. That leaves time to adjust a coda in progress. Did C combine the gaps between the first two clicks of A and B?</p>
+<div class="mixLayout">
+<div>
+<div class="sliderline"><label for="fractionA">Weight on A</label><output id="mixWeight" for="fractionA">50%</output></div>
+<input type="range" min="0" max="100" step="0.01" value="50" id="fractionA">
+<div class="presets" role="group" aria-label="Select a fixed weight">
+<button type="button" data-weight="0">B only</button>
+<button type="button" data-weight="6.48">Best fit</button>
+<button type="button" data-weight="50">Equal mix</button>
+<button type="button" data-weight="100">A only</button>
+</div>
+<div class="poolStat" aria-live="polite" aria-atomic="true"><strong id="mixMAE">103.09 ms</strong><span>mean absolute error</span><p id="mixResult"></p></div>
+<label class="mixCheck"><input id="remove560" type="checkbox">Give C’s disputed second click to A alone</label>
+<p class="hint" id="mixCase" aria-live="polite"></p>
+</div>
+<div>
+<svg viewBox="0 0 370 176" role="img" aria-labelledby="mixTitle mixDesc">
+<title id="mixTitle">How prediction error changes with the weight on A</title>
+<desc id="mixDesc">A small dip near six and a half percent is followed by a rise. The dashed line marks the error using B alone. Lower is better.</desc>
+<text x="43" y="12" class="mixType">Mean error in ms</text><text x="347" y="12" class="mixType" text-anchor="end">Lower is better</text>
+<g id="mixGrid"></g><line x1="43" x2="347" y1="0" y2="0" class="mixBase" id="mixBaseline"/>
+<path id="mixPath"></path><circle id="mixCursor" r="5.6" cx="195" cy="90"></circle>
+<text x="43" y="166" class="mixType">B only</text><text x="195" y="166" class="mixType" text-anchor="middle">Equal mix</text><text x="347" y="166" class="mixType" text-anchor="end">A only</text>
+</svg>
+<p class="hint">The dashed line uses B alone. The best common weight saves only 1.51 ms, even using all six answers to choose it. Changing the disputed click here shifts the entire curve by the same amount.</p>
+</div></div>
+<p class="hint"><b>Exploratory test.</b> Use the six close starts selected against staggered starts with both first gaps available and C’s second click still pending on the recorder at 200 ms. Give the remaining weight to B and raise any prediction below 200 to 200 ms. This separate test uses no processing delay. Across the wider set of disputed marks within 10 ms, the biggest saving over B was 3.35 ms. The result only limits this rule on these calls. <a href="experiments/third-coda/first-interval.md">See the full test</a>.</p>
+</details>
+<details id="marginBox"><summary>How certain is the order of the openings and endings?</summary>
+<div class="mgLayout">
+<div>
+<p>Keep the proposed callers and direct paths. Allow every mark within 10 ms of another train to be present or missing, even both marks in a disputed pair. Use the tightest bounds across these alternatives.</p>
+<label for="earRadius" class="control"><span class="sliderline">Max. distance from tag to ear <output id="earTxt">20 m</output></span></label>
+<input id="earRadius" type="range" min="0" max="40" step="1" value="20">
+<div class="ends"><span>0 m</span><span>40 m</span></div>
+<label for="markTotal" class="control"><span class="sliderline">Total timing allowance <output id="markTxt">15 ms</output></span></label>
+<input id="markTotal" type="range" min="0" max="45" step="1" value="15">
+<div class="ends"><span>0 ms</span><span>45 ms</span></div>
+<div class="presets"><button type="button" id="setLimits">Restore study limits</button></div>
+</div>
+<div>
+<div class="eyebrow">Lower bounds · milliseconds</div>
+<table id="mgTable">
+<thead><tr><th scope="col">Line</th><th scope="col">Since both<br>openings</th><th scope="col">Until A<br>ends</th><th scope="col">Until B<br>ends</th></tr></thead>
+<tbody><tr><th scope="row">421</th><td>365.21</td><td>5.85</td><td>46.24</td></tr>
+<tr><th scope="row">558</th><td>191.61</td><td>237.51</td><td>781.37</td></tr>
+<tr><th scope="row">962</th><td>552.41</td><td>65.03</td><td>648.98</td></tr></tbody>
+</table>
+<div class="poolStat" aria-live="polite">
+<strong id="mgYes">3 of 3</strong><span>keep the order</span>
+<p id="mgSummary">The smallest margin is 5.85 ms on line 421.</p>
+</div>
+</div>
+</div>
+<p class="hint">All times refer to C’s first emission. Each row gives the minimum time since both opening arrivals, then the minimum time still to go until each final arrival. All three must be positive for the ordering to hold throughout these bounds. A negative value means uncertainty. Changing these limits affects this table alone. It leaves the click display above at the study limits.</p>
+</details>
+<details><summary>Can we trust three voices here?</summary><p>Three overlapping, correctly grouped, noninterleaved codas on direct paths require three emitters. But two cases share marks. In the third, on line 962, dropping the last mark of A is enough to allow two callers. None of the three start gaps is guaranteed under 150 ms at C’s ear across the full uncertainty range.</p>
+<p>A proposed way to identify C is by the time between pulses inside a click. In all five measurable close pairs labeled as two other whales, one caller still resembled C by this measure. In stereo clips earlier that day, all five measurable close pairs with similar pulse spacing had different sound directions by the chosen test. The two sets of five are different.</p></details>
+<details><summary>How many comparisons survive the travel check?</summary><p>Include quick turns on the ten-second clock from A. Among 23 close and 28 staggered opportunities there are eight and twelve listed C calls. In seven on each side, there was time for both starts to reach C. One close and five staggered returns came too soon.</p><p>Require the timing class to hold at C’s ear and four versus five remain. Requiring agreement with the second annotation and passing the other quality checks then leaves three versus zero. This cannot tell us whether initiation changed C’s choice.</p></details>
+</section>
+<section class="wrap" id="depth">
+<div class="twoCol">
+<div>
+<span class="sectionNo">07 &nbsp; / &nbsp; Dominica · a test of identity</span>
+<h2>Could the two other tagged whales have started together?</h2>
+<p>Suppose the returning whale wore 090a, and the initiators wore 090b and 090c. One was near the surface. The other was hundreds of metres down. A sound from the deep whale would take much longer to reach the shallow recorder.</p>
+<p>Two starts were recorded almost together at 090b. For these two whales to be the callers, <b>the deeper one had to start earlier</b> under the travel assumptions. Vary the uncertainty to see how much earlier.</p>
+<p class="hint">A gap of at least 150 ms rules out our definition of a joint start by this pair. Neither initiator was labeled as the wearer at 090b. This checks a possible missed assignment. The sound could still come from other whales.</p>
+</div>
+<div class="panel">
+<div class="eyebrow">Minimum gap between emissions</div>
+<div id="depthChart" aria-live="polite" aria-atomic="true">
+<div class="drow"><span>First pair</span><strong id="d0">258.3 ms</strong></div>
+<div class="dk" aria-hidden="true"><div id="bar0"></div></div>
+<div class="drow"><span>Second pair</span><strong id="d1">170.3 ms</strong></div>
+<div class="dk" aria-hidden="true"><div id="bar1"></div></div>
+<div class="ends" aria-hidden="true"><span>0</span><span>150 ms cutoff</span><span>300</span></div>
+<p id="verdict">Both pairs exceed the cutoff under these assumptions.</p>
+</div>
+<span class="controlName" id="guardName">Time window for checking depth</span>
+<div class="tabs" role="group" aria-labelledby="guardName">
+<button type="button" data-guard="10" aria-pressed="false">±10 s</button>
+<button type="button" data-guard="30" aria-pressed="true">±30 s</button>
+<button type="button" data-guard="60" aria-pressed="false">±60 s</button>
+</div>
+<span class="controlName" id="markName">Allowed error per marked onset</span>
+<div class="tabs" role="group" aria-labelledby="markName">
+<button type="button" data-mark="5" aria-pressed="true">5 ms</button>
+<button type="button" data-mark="15" aria-pressed="false">15 ms</button>
+<button type="button" data-mark="25" aria-pressed="false">25 ms</button>
+</div>
+<p class="hint" id="guardNote">The 30-second window covers the clock offsets supported by at least three photographed dives per whale.</p>
+</div>
+</div>
+<details><summary>What makes the second case less certain?</summary>
+<p>On the shallow tag, the two arrivals were 37.8 and 94.8 ms apart in the two cases. The vertical distance also shrank. The second case has only about 20 ms of margin under our working assumptions. With a ±30 s window, the first case clears the threshold at all 144 combinations of assumptions tested, the second at 46. These are sensitivity checks, not probabilities.</p>
+<p>We allowed local sound paths up to 10 m, sound speeds of 1450–1550 m/s, 5 m depth error per tag and another 5 ms for the measured interval. Both starts must be correctly matched direct sounds. Matching only two photographed dives lets the deep clock be hours off. The argument then fails.</p>
+</details>
+<details><summary>What if the callers were untagged?</summary>
+<p>For the 92.4 ms gap at 090a, simultaneous calls at 30 m and 168.6 m fit the two recordings’ start times at 1500 m/s. So do calls 250 ms apart at 266.4 m and 30 m. Both examples work with the same offset between the recorders. These are possible locations, not measurements.</p>
+<p>Two sounds can arrive together even when their senders start far apart. A tag near C’s head may tell us more about the sounds arriving at C than about how the senders coordinated them.</p>
+</details>
+</section>
+<section class="wrap" id="bottom">
+<span class="sectionNo">08 &nbsp; / &nbsp; Blake Escarpment · 30 October 2019</span>
+<h2>Did the third direction ever go quiet?</h2>
+<p class="desc">The search through 49.6 million click detections found 21 apparent returns after close starts that resembled known coda rhythms. Only one had three distinct tracking labels. Here it is. The starts are <b>67 milliseconds apart</b>. The apparent five-click answer begins <b>11.37 seconds later</b>.</p>
+<div class="panel">
+<div class="eyebrow">Four hydrophones &nbsp; · &nbsp; BLE2019-705</div>
+<div class="tabs" role="group" aria-label="Clicks to display">
+<button data-show="marked" aria-pressed="false">Selected runs</button>
+<button data-show="all" aria-pressed="true">Add surrounding clicks</button>
+<button data-show="detail" aria-pressed="false">Zoom in on the starts</button></div>
+<div class="traceGrid" aria-hidden="true">
+<div class="traceKey"><span>A</span><span>B</span><span>C</span></div>
+<div><div id="traces"></div><div id="tickLabels"></div></div></div>
+<div class="traceBottom"><span>Seconds from A’s start</span><span><i class="mainSpike"></i>Selected</span><span><i class="sideSpike"></i>Surrounding</span></div>
+<div class="traceNote" aria-live="polite"><strong id="traceHeadline">19 intervening clicks</strong><p id="traceText">Both extractions found these clicks on C’s track between A and the apparent return.</p></div>
+</div>
+<p class="hint">A, B and C are directions. The original search and a second measurement of all four channels agree on the displayed events. A direction can contain multiple sounds. Clicks in a track do not identify a whale, a social call or what anyone heard.</p>
+<details><summary>How often did this happen?</summary>
+<p>There were intervening clicks in 19 of 21 returning directions. The same check found them in only one of 92 comparison directions rotated away from the three targets. These controls are from the same recordings. Regular hunting clicks can imitate coda exchanges when we keep only short runs.</p>
+<p>The second measurement recovered 425 of the 436 selected marks, and it found additional arrivals in the preceding or following second at 82 of 84 runs. The search for known coda shapes also missed clear examples. The positive marks and the gaps both need checking.</p>
+</details></section>
+<section class="wrap" id="arrival">
+<div class="twoCol">
+<div>
+<span class="sectionNo">09 &nbsp; / &nbsp; Hawaii · a timing check</span>
+<h2>Could the sounds get there in time?</h2>
+<p>A ship recorded two starts <b>104 milliseconds apart</b>. A third direction called 5.614 seconds after the first. Even with zero reaction time, the apparent responder could be at most <b>19.68 km</b> from the ship under the direct-path assumptions.</p>
+<p>The group model puts it much farther away. Across 12,798 correlated position draws, the later sound would reach the presumed responder a median 37 seconds after its apparent reply.</p>
+<p class="hint">A group’s modeled position can be wrong. This check challenges one interpretation of one example. The angular bound is deliberately more generous than the fitted paths.</p>
+</div>
+<div class="panel">
+<div class="eyebrow">Geometry experiment · Case 17</div>
+<label class="control" for="km"><span class="sliderline">Responder distance <output id="kmValue">49.4 km</output></span></label>
+<input id="km" type="range" min="0" max="8000" step="1" value="4937" aria-describedby="kmText">
+<div class="ends"><span>0 km</span><span>80 km</span></div>
+<div id="track" aria-hidden="true"><div id="fit"></div><div id="marker"></div></div>
+<div class="key"><span><i style="background:#a2d4bf;border-color:#789f90;border-radius:0"></i>Possible by this check</span><span><i style="background:#efdfce;border-color:#d4ad81;border-radius:0"></i>Too far</span></div>
+<div class="presets"><button type="button" data-km="1000">10 km</button><button type="button" data-km="2460">24.6 km</button><button type="button" data-km="4937">Model median</button></div>
+<div class="calc" aria-live="polite"><strong id="kmResult">At least 8.5 s too late</strong><p id="kmText">Using the angular separation alone and the first sound. Real travel and response times can only add to this minimum under this model.</p></div>
+</div>
+</div>
+<details><summary>Where does the upper distance come from?</summary><p>Use a fixed array, a straight direct path and sound speed 1.538 km/s. The two directions are separated by at least 55.85°. Even for a very distant sender, the travel time via C exceeds the direct travel time by at least C’s range times (1 − cos 55.85°) divided by 1.538. That delay must fit in 5.614 seconds. The limit rises to 22.01 km in a sensitivity check that varies sound speed and allows timing and direction measurement error.</p></details>
+</section>
+<section class="wrap" id="selection">
+<div class="twoCol">
+<div>
+<span class="sectionNo">10 &nbsp; / &nbsp; Hypothetical experiment</span>
+<h2>What if only the set of callers changed?</h2>
+<p>Imagine that five out of ten opportunities produce calls either way. Two of those calls have five clicks after staggered starts and three do after joint starts.</p>
+<p>One responder might have switched form. Or one animal that would give a different coda could stay quiet while a five-click caller joins. <b>Both stories give the same numbers.</b></p>
+<p class="hint">Try a population where the chance of a five-click coda among callers shifts from 40% to 60%. How often would C have to call before some changes become unavoidable?</p>
+</div>
+<div class="panel">
+<div class="eyebrow">Illustration · Independent timing assignment</div>
+<label for="rate" class="control"><span class="sliderline">Chance C calls in each arm <output id="rateVal">90%</output></span></label>
+<input id="rate" type="range" min="0" max="100" step="1" value="90" aria-describedby="rateText">
+<div class="ends"><span>0%</span><span>100%</span></div>
+<div class="presets"><button type="button" data-rate="50">Half answer</button><button type="button" data-rate="90">Nine in ten</button><button type="button" data-rate="100">Everyone</button></div>
+<div class="calc" aria-live="polite"><span class="sub">Minimum share of all opportunities with a genuine change of coda</span><strong id="required">8%</strong><div class="bar" aria-hidden="true"><div id="minShare"></div></div><p id="rateText">A change of who calls alone cannot explain this example.</p></div>
+<p class="hint">Idealized true rates, complete observation, no measurement errors. These assumptions do not hold for the tag results.</p>
+</div>
+</div>
+<details><summary>Show the reasoning</summary><p>At 90% calling, 54% of all opportunities would produce a five-click response after close starts and 54% would produce a different response after staggered starts. Those groups must overlap by at least 8%. In general the minimum is the larger of zero and 1.2 times the response fraction minus one. The bound first becomes positive above 83⅓%.</p><p>Under either timing, all actual recordings are missing some information. A change in the distribution of responses would still leave masking, anticipation, a common trigger or shared group activity as alternatives to perceiving the sounds as one signal.</p></details>
+</section>
+<div class="final" id="next">
+<section class="wrap">
+<div class="twoCol">
+<div>
+<span class="sectionNo">11 &nbsp; / &nbsp; The next test</span>
+<h2>Start with 92 seconds on three tags.</h2>
+<p>Two apparent returns occur in one short block on 31 March 2015. The published annotations disagree about the voices. If continuous audio becomes available, use these known examples to check direct arrivals, separate callers and synchronize the recorders. Begin with 090a and 090b. If the same four onsets can be securely matched on 090c, their spacing may challenge one or both initiators being C. This test works even with an unknown clock offset.</p>
+<p>On new encounters, pick C after two calls of the same rhythm where the second is shorter. Does C then lengthen the next one more often after close starts? Match sender identities and rhythms, C’s prior activity, dive state and received levels. Keep early calls and verified nonresponses.</p>
+</div>
+<div class="dataCard">
+<h3>Block 090-02</h3>
+<table><thead><tr><th>Tag</th><th>Seconds from tag start</th></tr></thead><tbody>
+<tr><td>sw15_090a</td><td>29,052–29,144</td></tr>
+<tr><td>sw15_090b</td><td>27,603–27,695</td></tr>
+<tr><td>sw15_090c</td><td>24,263–24,355</td></tr>
+</tbody></table>
+<p class="hint">Nominal locations for retrieval. Clock corrections still need verification. We could not verify public access to continuous three-tag sound.</p>
+</div>
+</div>
+</section>
+</div>
+</main>
+<footer class="wrap"><div class="refs">
+<a href="output/pdf/third-coda-brief.pdf">Five-page brief</a>
+<a href="experiments/third-coda/credit-results.md">Disputed clicks</a>
+<a href="experiments/third-coda/first-interval.md">First intervals</a>\n<a href="experiments/third-coda/sound-paths.md">Timing and echoes</a>
+<a href="listening-guide.md">Recording locations</a>
+<a href="theories/current/third-coda.md">Research summary</a>
+<a href="experiments/third-coda/returns.md">All return checks</a>
+<a href="experiments/third-coda/pace-results.md">Pace</a>
+<a href="experiments/third-coda/caller-results.md">Two or three callers</a>
+<a href="experiments/third-coda/three-way-results.md">Early arrivals</a>
+<a href="experiments/third-coda/clock-results.md">Depth and clocks</a>
+<a href="experiments/third-coda/floor-results.md">Bottom recorders</a>
+<a href="experiments/third-coda/receivers.md">Other recordings</a>
+<a href="experiments/third-coda/choice-results.md">Proofs and simulations</a>
+<a href="experiments/third-coda/README.md">Reproduce</a>
+<a href="experiments/third-coda/sources.md">Sources and rights</a></div>
+<p>Dominica Sperm Whale Project. Coda annotations by Assayag, Gero, Paradise and Diamant, checked against Sharma and colleagues. Spectral labels in the study by Beguš and colleagues. Pressure data from Jacobs and colleagues, photo identification by Konrad and colleagues, building on @vectorvp’s <a href="https://github.com/DenisSergeevitch/whales2human/pull/2858">clock fits</a>. ADEON and AEON recordings by UNH and JASCO via NOAA, using <a href="https://github.com/DenisSergeevitch/whales2human/pull/2986">the directional tables</a> by @lemonleks based on @abarsegov’s methods. NOAA Pacific Islands Fisheries Science Center, HICEAS 2017, DCLDE workshop. Travel checks use the project’s group reconstruction and SAMOS data. Links above open the accompanying study files. Works offline after extraction.</p>
+<p><a href="https://doi.org/10.1080/09524622.2026.2684665">Dominica annotations</a> &nbsp; · &nbsp; <a href="https://doi.org/10.25921/e12p-gj65">Hawaiian array</a> &nbsp; · &nbsp; <a href="https://github.com/DenisSergeevitch/whales2human">whales2human</a></p></footer>
+
+<script>
+"use strict";
+const views={"pooled": {"arms": [[19, 5, 4, 0], [20, 5, 3, 0]], "condition": "Close means under 150 ms between starts with at least 100 ms of overlap. For staggered starts, B begins 150–500 ms after A ends.", "timing": "After both finish, wait one second. Look for the first C start over the next ten seconds. Exclude C in progress or starting during the wait or the pair.", "reason": "Every staggered return comes from one date. One changed answer would erase the pooled difference."}, "date": {"arms": [[5, 2, 1, 0], [16, 5, 3, 0]], "condition": "Close means under 150 ms between starts with at least 100 ms of overlap. For staggered starts, B begins 150–500 ms after A ends.", "timing": "Same rule, restricted to 2 March 2015. The three other recorded close-start returns are all fives, on dates without a scored staggered return.", "reason": "The direction reverses on the only date that supports both sides of the comparison."}, "overlap": {"arms": [[17, 5, 4, 0], [22, 4, 4, 0]], "condition": "Both pairs overlap by at least 100 ms. Now compare close starts under 150 ms with starts 150–500 ms apart. This helps separate joint starts from overlap.", "timing": "Use the same waiting rule, and reselect non-overlapping windows for this comparison. The four recorded returns after the later overlaps were all five clicks.", "reason": "Against other overlapping calls, the apparent difference reverses again."}, "clock": {"arms": [[23, 7, 6, 1], [28, 7, 6, 5]], "condition": "Hide the wearer when choosing A and B. Restore C and look over ten seconds from A, including early turns. One near and five staggered first C calls came before B.", "timing": "Score forms when the first C call follows B. We never replace an early answer. Three versus four are immediate next turns. Only one date has answers after B in both arms.", "reason": "Both conditions give the same fraction on this clock. Seven per arm is too few to rule out an effect."}};
+const g=id=>document.getElementById(id);
+function render(which){
+  const d=views[which];
+  for (const btn of document.querySelectorAll("button[data-view]")){
+    btn.setAttribute("aria-pressed",String(btn.dataset.view===which));
+  }
+  g("bname").textContent=which==="overlap"?"Later overlap":"Staggered";
+  for (let i=1;i<=2;i++){
+    const [n,k,f,early]=d.arms[i-1];
+    g("n"+i).textContent=n+" opportunities";
+    g("s"+i).textContent=f+" of "+k;
+    const dots=g("dots"+i);
+    dots.replaceChildren();
+    for(let j=0;j<n;j++){
+      const dot=document.createElement("i");
+      dot.className=j<f?"five":j<k?"other":j<k+early?"before":"none";
+      dots.appendChild(dot);
+    }
+  }
+  const [a,b]=d.arms;
+  const delta=100*(a[2]/a[1]-b[2]/b[1]);
+  g("effect").textContent=(delta>0?"+":delta<0?"−":"")+Math.abs(Math.round(delta));
+  g("before").hidden=which!=="clock";
+  for (const id of ["condition","timing","reason"])g(id).textContent=d[id];
+}
+for(const btn of document.querySelectorAll("button[data-view]"))btn.addEventListener("click",()=>render(btn.dataset.view));
+const minTheta=55.853569*Math.PI/180, c=1.538,T=5.614000;
+const bound=c*T/(1-Math.cos(minTheta));
+g("fit").style.width=(bound/80*100)+"%";
+function travel(){
+  const R=Number(g("km").value)/100;
+  const delta=(R/bound-1)*T;
+  const km=R.toFixed(2)+" km";
+  g("kmValue").textContent=km;
+  g("km").setAttribute("aria-valuetext",km);
+  g("marker").style.left=100*R/80+"%";
+  const late=delta>0;
+  g("kmResult").textContent=late?(delta<.05?"Just too far":"At least "+delta.toFixed(1)+" s too late"):"Within the bound";
+  g("kmText").textContent=late?"Even the minimum path via C takes too long for the first sound. Actual travel and response times can only add to this minimum under this model.":"The most favorable path for the first sound leaves up to "+(Math.abs(delta)<.05?Math.abs(delta).toFixed(3):Math.abs(delta).toFixed(1))+" s. We would still have to check the second sound and the true positions.";
+}
+function choice(){
+  const q=Number(g("rate").value),min=Math.max(0,1.2*q-100);
+  g("rateVal").textContent=q+"%";
+  g("rate").setAttribute("aria-valuetext",q+" percent");
+  g("required").textContent=Number(min.toFixed(1))+"%";
+  g("minShare").style.width=min+"%";
+  g("rateText").textContent=q===0?"With no calls, the conditional shares are undefined.":min>0?"Under the stated assumptions, changing who calls alone cannot explain this example.":"A real change is possible. It is also possible that nobody who would call either way changes form.";
+}
+g("km").addEventListener("input",travel);
+g("rate").addEventListener("input",choice);
+for(const [id,fn] of [["km",travel],["rate",choice]]){
+  for(const btn of document.querySelectorAll("button[data-"+id+"]")){
+    btn.addEventListener("click",()=>{g(id).value=btn.dataset[id];fn()});
+  }
+}
+render("pooled");
+travel();
+choice();
+
+const observed=[[0, -4.203933, 0], [0, -3.650121, 0], [0, -3.127558, 0], [0, -2.073746, 0], [0, -1.563746, 0], [0, -0.000246, 1], [0, 0.522817, 1], [0, 1.043379, 1], [0, 1.556442, 1], [0, 2.068879, 1], [0, 3.106817, 0], [0, 3.620442, 0], [0, 4.135129, 0], [0, 4.663067, 0], [0, 5.145192, 0], [0, 5.698067, 0], [0, 8.928629, 0], [0, 9.570317, 0], [0, 10.160817, 0], [0, 11.181442, 0], [0, 11.660317, 0], [0, 12.118942, 0], [0, 12.568067, 0], [0, 13.977379, 0], [0, 14.431942, 0], [0, 14.937442, 0], [1, -4.807683, 0], [1, -4.391871, 0], [1, -3.961996, 0], [1, -3.526121, 0], [1, -3.054933, 0], [1, -2.583433, 0], [1, -2.122371, 0], [1, -1.681121, 0], [1, -1.249308, 0], [1, -0.808058, 0], [1, -0.378058, 0], [1, 0.067504, 1], [1, 0.501004, 1], [1, 0.930067, 1], [1, 1.365567, 1], [1, 1.822692, 1], [1, 2.318004, 1], [1, 2.841754, 1], [1, 3.391567, 1], [1, 4.061254, 0], [1, 4.895504, 0], [1, 5.437192, 0], [1, 5.972692, 0], [1, 6.522004, 0], [1, 7.072129, 0], [1, 7.866317, 0], [1, 8.443879, 0], [1, 8.973317, 0], [1, 9.528504, 0], [1, 10.089817, 0], [1, 10.600192, 0], [1, 11.086879, 0], [1, 11.963629, 0], [1, 12.630067, 0], [1, 13.271504, 0], [1, 13.723692, 0], [1, 14.218692, 0], [2, -4.432558, 0], [2, -3.607871, 0], [2, -3.040621, 1], [2, -2.547121, 1], [2, -2.064496, 1], [2, -1.611683, 1], [2, -1.041058, 0], [2, -0.578558, 0], [2, -0.136433, 0], [2, 0.324129, 0], [2, 1.606317, 0], [2, 2.086817, 0], [2, 2.563192, 0], [2, 3.010817, 0], [2, 3.599879, 0], [2, 4.075692, 0], [2, 4.546504, 0], [2, 5.044567, 0], [2, 5.567817, 0], [2, 6.083254, 0], [2, 6.818442, 0], [2, 7.374692, 0], [2, 7.918942, 0], [2, 8.459817, 0], [2, 9.117817, 0], [2, 9.678629, 0], [2, 10.240192, 0], [2, 10.798317, 0], [2, 11.368879, 1], [2, 11.899004, 1], [2, 12.378942, 1], [2, 12.815692, 1], [2, 13.249567, 1], [2, 14.164817, 0]];
+function showRecording(which){
+  const detail=which==="detail",marked=which==="marked";
+  for(const node of document.querySelectorAll("button[data-show]")){
+    node.setAttribute("aria-pressed",String(node.dataset.show===which));
+  }
+  const span=detail?2:20,origin=detail?-.5:-5;
+  const ticks=detail?[-.5,0,.5,1,1.5]:[-4,0,4,8,12];
+  const pct=t=>(t-origin)/span*100+"%";
+  const grid=g("traces"),numbers=g("tickLabels");
+  grid.replaceChildren();
+  numbers.replaceChildren();
+  for(const t of ticks){
+    const tick=document.createElement("i");
+    tick.className=t===0?"tick origin":"tick";
+    tick.style.left=pct(t);
+    grid.appendChild(tick);
+    const label=document.createElement("span");
+    label.style.left=pct(t);
+    label.textContent=String(t).replace("-","−");
+    numbers.appendChild(label);
+  }
+  for(const [row,time,primary] of observed){
+    if((!primary&&marked)||time<origin||time>origin+span)continue;
+    const pulse=document.createElement("i");
+    pulse.className=primary?"mainSpike":"sideSpike";
+    pulse.style.left=pct(time);
+    pulse.style.top=(26+52*row)+"px";
+    grid.appendChild(pulse);
+  }
+  const msgs={
+    marked:["Four apparent calls","C gives four clicks, then A and B give five and eight. The next selected run from C contains five clicks. This view hides activity around those runs."],
+    all:["19 intervening clicks","After A starts, seven clicks on C’s track occur by one second past the end of the pair. Another twelve follow before the apparent answer. The track is already active."],
+    detail:["324 milliseconds","The first recorded click on C’s track after A comes sooner than the apparent reply suggests. There was another click from that direction 136 milliseconds before A."]
+  };
+  [g("traceHeadline").textContent,g("traceText").textContent]=msgs[which];
+}
+for(const btn of document.querySelectorAll("button[data-show]"))btn.addEventListener("click",()=>showRecording(btn.dataset.show));
+showRecording("all");
+
+const depths={"10": {"5": [276.607877, 194.877764], "15": [256.607877, 174.877764], "25": [236.607877, 154.877764]}, "30": {"5": [258.320798, 170.32434], "15": [238.320798, 150.32434], "25": [218.320798, 130.32434]}, "60": {"5": [222.80994, 136.554069], "15": [202.80994, 116.554069], "25": [182.80994, 96.554069]}};
+let guard="30",mark="5";
+function depthCase(){
+  for(const node of document.querySelectorAll("button[data-guard]")){
+    node.setAttribute("aria-pressed",String(node.dataset.guard===guard));
+  }
+  for(const node of document.querySelectorAll("button[data-mark]")){
+    node.setAttribute("aria-pressed",String(node.dataset.mark===mark));
+  }
+  const pair=depths[guard][mark];
+  for(let i=0;i<2;i++){
+    const d=pair[i];
+    g("d"+i).textContent=d.toFixed(1)+" ms";
+    g("bar"+i).style.width=(d/3)+"%";
+    g("bar"+i).classList.toggle("weak",d<150);
+  }
+  const both=pair.every(d=>d>=150);
+  g("verdict").textContent=both?(pair[1]<151?"Both clear the cutoff. The second clears it by just "+(pair[1]-150).toFixed(1)+" ms.":"Both pairs exceed the cutoff under these assumptions."):"Only the first pair clears the cutoff. A joint start remains possible in the second by this check.";
+  g("guardNote").textContent=({
+    "10":"The original narrow window misses some offsets when we allow a ten-second error for each photo.",
+    "30":"This window covers the clock offsets supported by at least three photographed dives per whale, with up to ten seconds of error for each.",
+    "60":"This wider window allows more clock uncertainty and more movement between the surface and depth."
+  })[guard];
+}
+for(const btn of document.querySelectorAll("button[data-guard]"))btn.addEventListener("click",()=>{guard=btn.dataset.guard;depthCase()});
+for(const btn of document.querySelectorAll("button[data-mark]"))btn.addEventListener("click",()=>{mark=btn.dataset.mark;depthCase()});
+depthCase();
+
+const additions={"pace": [{"date": "2 Mar", "x": "419", "prior": -8.85, "last": 1.6917, "net": -7.1583}, {"date": "2 Mar", "x": "750", "prior": -9.1417, "last": 87.1917, "net": 78.05}, {"date": "2 Mar", "x": "961", "prior": -41.2186, "last": 35.9416, "net": -5.277000000000001}, {"date": "26 Mar", "x": "1782", "prior": -21.6084, "last": 124.5, "net": 102.8916}, {"date": "31 Mar", "x": "2180", "prior": -76.25, "last": 244.3917, "net": 168.1417}], "pool": {"all": [168, 39312, 5], "previous": [168, 1980, 4], "room": [3, 12, 2], "room_previous": [3, 4, 1], "class": [2, 4, 1], "overlap": [2, 3, 1], "tight": [2, 4, 1], "tight_room": [2, 3, 1], "slot": [168, 39312, 5]}, "models": {"three": {"roles": "CVUVVC", "source": 93.6, "arrival": 93.6}, "two_b": {"roles": "CVCVCC", "source": 76.933333, "arrival": 93.6}, "distant_A": {"roles": "CVUVVC", "source": 273.6, "arrival": 93.6}, "distant_B": {"roles": "CVUVVC", "source": -186.4, "arrival": 93.6}}, "shapes": [[0.0, 0.33492, 0.629434, 0.816412, 1.0], [0.0, 0.227375, 0.489353, 0.740993, 1.0], [0.0, 0.248665, 0.486669, 0.718569, 1.0], [0.0, 0.248109, 0.519369, 0.748455, 1.0], [0.0, 0.25344, 0.516525, 0.732139, 1.0], [0.0, 0.352582, 0.693269, 0.830913, 1.0]]};
+function groupAction(which, fun, active){
+ const buttons=document.querySelectorAll("button[data-"+which+"]");
+ function change(id){
+  for(const btn of buttons)btn.setAttribute("aria-pressed",String(btn.dataset[which]===id));
+  fun(id);
+ }
+ for(const btn of buttons)btn.addEventListener("click",()=>change(btn.dataset[which]));
+ change(active);
+}
+function signed(n,unit=""){return(n>0?"+":n<0?"−":"")+Math.abs(n).toFixed(1)+unit}
+groupAction("step",id=>{
+ const a=g("paceRows");
+ a.replaceChildren();
+ for(const r of additions.pace){
+  const n=r[id];
+  const row=document.createElement("div");
+  row.className="pLine";
+  row.innerHTML='<span>'+r.date+' · '+r.x+'</span><div aria-hidden="true" class="pTrack"><b></b></div><span class="value">'+signed(n)+'</span>';
+  const bar=row.querySelector("b");
+  if(n<0)bar.classList.add("negative");
+  bar.style.left=(100+Math.min(n,0))/3.5+"%";
+  bar.style.width=Math.max(.55,Math.abs(n)/3.5)+"%";
+  a.append(row);
+ }
+ g("stepNote").textContent={
+ last:"All five repeats took longer than the call just before the pair. One increased by only 1.7 ms. Switch to “Before pair” to see what C had already done.",
+ prior:"Before the pair, C had shortened its previous coda each time. The later increase could be a return to C’s usual pace.",
+ net:"In two cases the final call was still shorter than C’s first one. Just three of the five went beyond that earlier duration."
+ }[id];
+},"last");
+groupAction("pool",id=>{
+ const [m,n,v]=additions.pool[id];
+ g("ways").textContent=m+" of "+n.toLocaleString("en-US");
+ g("movable").textContent={
+ all:"The pattern looks rare if any triple of repeated calls is eligible, even where no pair ever started. All five conversations offer other positions.",
+ room:"Require two other eligible voices to start between the last two calls. Only two conversations have another qualifying spot.",
+ room_previous:"Keep the two other voices and the earlier shortening. Only one conversation offers another spot. The other four contribute the observed position alone.",
+ tight_room:"Also match the previous duration within 10% and the time to the next start within a factor of two. There are just three possible placements left in a single conversation."
+ }[id];
+},"room_previous");
+groupAction("voice",id=>{
+ const r=additions.models[id];
+ const cards=g("callers");
+ cards.replaceChildren();
+ for(let i=0;i<6;i++){
+  const role=r.roles[i],who=["Earlier","Other","A","B","Other","Later"][i];
+  const card=document.createElement("div");
+  card.className="whoCard";
+  card.dataset.whale=role;
+  const ticks=additions.shapes[i].map(u=>'<path d="M'+(3+u*94).toFixed(2)+' 4v24" stroke="currentColor" stroke-width="3.1" stroke-linecap="round"/>').join("");
+  card.innerHTML='<span>'+who+'</span><div><strong>'+role+'</strong><svg aria-hidden="true" viewBox="0 0 100 32">'+ticks+"</svg></div>";
+  cards.append(card);
+ }
+ const [headline,body]={
+ three:["A third caller is possible.","U and V are each 30 m from the first recorder. They start together by our definition. The next coda assigned to C could be a response."],
+ two_b:["C is one of the starters.","The animal making the first and last calls also produces A and the intervening call after B. The apparent third voice disappears. This fits the second tag’s local labels."],
+ distant_A:["The starts are farther apart.","U is 300 m from the first tag, V only 30 m away. A begins earlier, but the sound travels farther. The two arrivals still land close together."],
+ distant_B:["B actually starts first.","V is 450 m away and U is 30 m away. B starts well before A. Its longer trip means the A coda reaches the tags first. Audibility at that range is unknown."]
+ }[id];
+ g("voiceTitle").textContent=headline;g("voiceStory").textContent=body;
+ for(const [key,dot,offset] of [["made","emitDot",r.source],["heard","arriveDot",r.arrival]]){
+   g(key).textContent=signed(offset," ms");
+   g(dot).style.left=(250+offset)/6+"%";
+ }
+},"three");
+
+const prefixSet={"421": {"gap": 109.2, "later": 400.9, "timing": {"0": [[2, 3, 5, 2, 2, 4], [4, 4, 5, 3, 3, 4], [5, 5, 5, 4, 4, 4], [5, 5, 5, 4, 4, 4], [5, 5, 5, 4, 4, 4]], "50": [[2, 2, 5, 2, 2, 4], [4, 4, 5, 3, 3, 4], [5, 5, 5, 4, 4, 4], [5, 5, 5, 4, 4, 4], [5, 5, 5, 4, 4, 4]], "100": [[2, 2, 5, 2, 2, 4], [3, 4, 5, 3, 3, 4], [5, 5, 5, 4, 4, 4], [5, 5, 5, 4, 4, 4], [5, 5, 5, 4, 4, 4]], "250": [[1, 2, 5, 1, 1, 4], [2, 3, 5, 2, 2, 4], [4, 5, 5, 3, 3, 4], [5, 5, 5, 4, 4, 4], [5, 5, 5, 4, 4, 4]]}}, "558": {"gap": 121.1, "later": 227.3, "timing": {"0": [[2, 2, 6, 1, 1, 5], [4, 6, 6, 2, 2, 5], [6, 6, 6, 4, 4, 5], [6, 6, 6, 5, 5, 5], [6, 6, 6, 5, 5, 5]], "50": [[2, 2, 6, 1, 1, 5], [4, 4, 6, 2, 2, 5], [6, 6, 6, 4, 4, 5], [6, 6, 6, 5, 5, 5], [6, 6, 6, 5, 5, 5]], "100": [[1, 2, 6, 1, 1, 5], [3, 4, 6, 2, 2, 5], [6, 6, 6, 3, 4, 5], [6, 6, 6, 5, 5, 5], [6, 6, 6, 5, 5, 5]], "250": [[1, 1, 6, 0, 1, 5], [2, 3, 6, 1, 2, 5], [6, 6, 6, 2, 3, 5], [6, 6, 6, 4, 4, 5], [6, 6, 6, 5, 5, 5]]}}, "962": {"gap": 149.4, "later": 588.1, "timing": {"0": [[4, 4, 5, 2, 2, 5], [5, 5, 5, 3, 3, 5], [5, 5, 5, 5, 5, 5], [5, 5, 5, 5, 5, 5], [5, 5, 5, 5, 5, 5]], "50": [[3, 4, 5, 2, 2, 5], [5, 5, 5, 3, 3, 5], [5, 5, 5, 5, 5, 5], [5, 5, 5, 5, 5, 5], [5, 5, 5, 5, 5, 5]], "100": [[3, 3, 5, 1, 2, 5], [5, 5, 5, 2, 3, 5], [5, 5, 5, 4, 5, 5], [5, 5, 5, 5, 5, 5], [5, 5, 5, 5, 5, 5]], "250": [[2, 3, 5, 1, 1, 5], [5, 5, 5, 2, 2, 5], [5, 5, 5, 4, 4, 5], [5, 5, 5, 5, 5, 5], [5, 5, 5, 5, 5, 5]]}}};
+let caseLine="962",cIndex="1";
+function prefixView(){
+ const info=prefixSet[caseLine],ms=g("responseLag").value;
+ const alt=caseLine==="421"&&g("lost").checked;
+ g("lostBox").hidden=caseLine!=="421";
+ document.querySelector('[data-when="5"]').hidden=alt;
+ if(alt&&cIndex==="5"){
+  cIndex="4";
+  for(const btn of document.querySelectorAll("button[data-when]"))btn.setAttribute("aria-pressed",String(btn.dataset.when===cIndex));
+ }
+ const [la,ha,na,lb,hb,nb]=info.timing[ms][Number(cIndex)-1+Number(alt)];
+ const say=(l,h,n)=> (l===h?l:l+"–"+h)+" of "+n;
+ for(const [role,l,h,n] of [["A",la,ha,na],["B",lb,hb,nb]]){
+   const line=g("heard"+role);
+   line.replaceChildren();
+   for(let j=1;j<=n;j++){
+     let x=document.createElement("i");
+     x.textContent=String(j);
+     x.className=j<=l?"ontime":j<=h?"maybe":"late";
+     line.append(x);
+   }
+   g("heard"+role+"n").textContent=say(l,h,n);
+ }
+ g("hearLabel").textContent="Click "+cIndex+" of C · "+ms+" ms needed";
+ g("hearVerdict").textContent=ha<na&&hb<nb?"Both rhythms are incomplete.":ha<na?"A’s ending is too late.":hb<nb?"B’s ending is too late.":la===na&&lb===nb?"Both rhythms arrive in time.":"The last click is uncertain.";
+ g("hearLead").textContent="C could receive "+say(la,ha,na)+" clicks from A and "+say(lb,hb,nb)+" from B in time.";
+ const trouble={
+ "421":"The first mark of C is only 23 microseconds from A’s third. The same click could have been marked twice.",
+ "558":"Two of A’s last marks nearly coincide with one of C’s. The two annotation tables disagree on A.",
+ "962":"All 15 marked clicks are separate, but the pair is just 0.6 ms inside the cutoff. C repeats its last type."
+ };
+ g("hearTrouble").textContent=alt?"A keeps its third click. C now begins 655.2 ms after B and has four clicks. Its second is the third in the original sequence.":"The starts are "+info.gap+" ms apart on the tag. C starts "+info.later+" ms after B. "+trouble[caseLine];
+}
+groupAction("trio",s=>{caseLine=s;prefixView()},"962");
+groupAction("when",s=>{cIndex=s;prefixView()},"1");
+g("responseLag").addEventListener("change",prefixView);
+
+g("lost").addEventListener("change",prefixView);
+const creditOptions=[{"day": -10, "five": 3, "pool": 20}, {"day": 10, "five": 2, "pool": 40}, {"day": 10, "five": 2, "pool": 40}, {"day": 30, "five": 1, "pool": 60}];
+groupAction("credit",id=>{
+ const v=creditOptions[id];
+ g("creditDay").textContent=(v.day<0?"−":"+")+Math.abs(v.day)+" points";
+ g("creditCounts").textContent="1/2 close vs "+v.five+"/5 staggered";
+ const changes=["Both returns count as five clicks.","580 now has four clicks.","826 now has four clicks.","580 and 826 now have four clicks each."];
+ g("creditWhy").textContent=changes[id]+" Across all dates the difference is +"+v.pool+" points.";
+},"0");
+
+const earMargins=[[365.210345, 5.852497, 46.244897], [191.610345, 237.512997, 781.379797], [552.410345, 65.031397, 648.989497]];
+function showLimits(){
+ const r=Number(g("earRadius").value),m=Number(g("markTotal").value);
+ g("earTxt").textContent=r+" m";g("markTxt").textContent=m+" ms";
+ g("earRadius").setAttribute("aria-valuetext",r+" metres");
+ g("markTotal").setAttribute("aria-valuetext",m+" milliseconds");
+ let pass=0;
+ const nums=g("mgTable").tBodies[0].rows;
+ for(let i=0;i<3;i++){
+   const low=earMargins[i].map(t=>t+(20-r)/1.45+15-m);
+   pass+=Number(Math.min(...low)>0);
+   for(let j=0;j<low.length;j++){
+    const td=nums[i].cells[j+1];
+    td.textContent=(Math.floor(100*low[j])/100).toFixed(2).replace("-","−");
+    td.className=low[j]<=0?"uncertain":"";
+   }
+ }
+ g("mgYes").textContent=pass+" of 3";
+ g("mgSummary").textContent=pass===3?"The smallest margin is "+nums[0].cells[2].textContent+" ms on line 421.":"An ending could now reach C in time in at least one case. The timing of both openings still holds.";
+}
+for(const id of ["earRadius","markTotal"])g(id).addEventListener("input",showLimits);
+g("setLimits").addEventListener("click",()=>{g("earRadius").value=20;g("markTotal").value=15;showLimits();});
+showLimits();
+
+const gapSet=[[232.1494, 380.2367, 382.9557], [311.9635, 433.8816, 425.9833], [240.3909, 454.2516, 422.3916], [333.6531, 285.5848, 219.3667], [346.0139, 38.475, 322.35], [128.0917, 135.3832, 401.05]];
+const newCgap=764.4333;
+function showGapFit(){
+ const p=Number(g("fractionA").value),w=p/100,lost=g('remove560').checked;
+ const target=i=>(i===0&&lost)?newCgap:gapSet[i][2];
+ const err=f=>gapSet.reduce((s,[a,b],i)=>s+Math.abs(Math.max(200,b+(a-b)*f)-target(i)),0)/gapSet.length;
+ for(const btn of document.querySelectorAll('[data-weight]'))btn.setAttribute('aria-pressed',String(Number(btn.dataset.weight)===p));
+ const now=err(w),base=err(0),dif=now-base;
+ g("mixWeight").textContent=p+"%";
+ g("fractionA").setAttribute("aria-valuetext",p+" percent on A");
+ g("mixMAE").textContent=now.toFixed(2)+" ms";
+ g("mixResult").textContent=(Math.abs(dif)<0.005?"Equal to B alone":Math.abs(dif).toFixed(2)+" ms "+(dif<0?"better":"worse")+" than B alone")+" across six close starts.";
+ g("mixCase").textContent="On line 560, C’s gap is "+target(0).toFixed(3)+" ms. It differs from B’s by "+Math.abs(target(0)-gapSet[0][1]).toFixed(3)+" ms.";
+ const x=f=>43+304*f, y=v=>140-(v-60)*0.795;
+ const path=[0,1];
+ for(const [i,[a,b]] of gapSet.entries()) for(const u of [target(i),200]){let t=(u-b)/(a-b); if(t>0&&t<1)path.push(t);}
+ path.sort((a,b)=>a-b);
+ g('mixPath').setAttribute('d',path.map((t,i)=>(i?'L':'M')+x(t)+' '+y(err(t))).join(' '));
+ g('mixCursor').setAttribute('cx',x(w));
+ g('mixCursor').setAttribute('cy',y(now));
+ for(const attr of ['y1','y2'])g('mixBaseline').setAttribute(attr,y(base));
+}
+for(const v of [60,100,140,180,200]){
+ const y=140-(v-60)*0.795;
+ const txt=document.createElementNS("http://www.w3.org/2000/svg","text");
+ txt.setAttribute("x","34");txt.setAttribute("y",y+4);txt.setAttribute("text-anchor","end");txt.textContent=String(v);
+ const l=document.createElementNS("http://www.w3.org/2000/svg","line");
+ l.setAttribute("x1",43);l.setAttribute("x2",347);l.setAttribute("y1",y);l.setAttribute("y2",y);l.setAttribute('class','mixCut');
+ g('mixGrid').append(l,txt);
+}
+g('fractionA').addEventListener('input',showGapFit);
+g('remove560').addEventListener('change',showGapFit);
+for(const button of document.querySelectorAll('[data-weight]'))button.addEventListener('click',()=>{g('fractionA').value=button.dataset.weight;showGapFit();});
+showGapFit();
+
+const [orderLabels,orderProof]=[[["061b","388",1],["061b","418",0],["061b","421",1],["061b","424",0],["061b","558",1],["061b","656",0],["061b","752",1],["061b","962",1],["061b","1104",0],["061b","1122",0],["061b","1124",0],["061b","1152",1],["078a","1279",0],["085a","1596",0],["085a","1608",0],["085a","1612",0],["085a","1785",0],["090a","2086",0],["090a","2098",0],["090a","2171",1],["090a","2182",1],["090a","2215",0],["100b","3021",0],["100b","3062",0],["100b","3064",0],["100b","3066",0],["103a","3161",0],["115b","3480",0],["134a","3926",0]],{"0/0":[[-267.912533,-129.680556,-105.880636,-202.301794,-82.102514,-26.495375,-137.711053,-62.046019,-215.091715,-372.04492,-386.622762,-223.992025,4.698406,-205.723052,-278.373387,-258.133011,-320.557568,-357.956428,-304.927431,-46.831641,-6.752349,-320.818042,-389.280796,-318.908333,-273.805344,-337.084516,-57.94393,50.581975,-74.525871],[137.558483,201.500642,123.448663,95.786799,140.014722,113.654541,-62.479776,246.819309,116.862957,-90.413383,-56.860738,-60.897234,245.780331,8.277348,-94.569267,-71.247699,66.650906,86.184525,163.200181,174.2335,131.701777,74.146534,-208.890435,93.535068,89.062542,-110.617962,-232.906433,-53.098814,-106.097614,144.084052,137.866011,239.562801,133.757271,-72.347089,-24.992225,-207.824442,-92.108213,55.745927,-217.667857,-128.151809,-130.300394,-187.756648,-127.34009,-224.770147,-51.076516,-279.146709,-202.780046,-182.652159,145.557469],[1154.562625,971.947784,1021.706202,1336.916904,983.635978,710.686227,1130.921286,942.356011,1104.736616,996.771042,1166.993091,949.920863,1059.931006,1026.297266,841.392713,1041.533769,618.941815,889.941338,840.024971,1035.883,943.598679,1003.500914,997.307581,746.378421,1183.425398,995.628227,1145.389378,1087.296574,1313.613315,878.338603,451.19132,1408.438516,1676.094442,1294.740798,761.269925,503.434054,759.077515,602.75261,649.996693]],"0/1":[[-253.210898,-117.133512,-92.166023,-187.475553,71.924706,202.027751,-66.809744,13.020798,-50.310845,-277.267507,-296.121814,-208.699527,24.674082,-174.857091,-250.426795,-231.341501,-292.170297,-124.424425,-133.204428,-31.948196,9.320929,-279.927853,-351.425744,-293.793818,-249.365338,-312.89215,372.968648,314.102439,119.859121],[380.104749,221.349091,138.236778,111.70421,157.231964,131.66444,-51.206466,423.585984,302.027307,151.889668,181.573866,174.612387,475.436921,245.167456,135.832519,151.104912,77.55761,100.863663,185.47427,247.803083,216.562938,166.935801,-50.124906,272.089158,264.464927,52.372342,-206.337749,-39.682886,-93.697377,288.0563,343.578578,260.156938,150.486603,-53.595366,4.087788,-179.210381,-65.54646,82.296408,-191.913133,-102.758889,-105.338448,-158.858811,-98.082472,-196.585481,146.961647,-100.172287,-168.484846,-148.356959,418.965534],[1485.108606,986.481146,1038.867607,1353.802828,998.349739,729.98892,1149.555961,960.877846,1277.102752,1175.772112,1394.990333,1181.822196,1289.59997,1257.956233,924.780851,1120.371113,648.805385,918.48662,854.22118,1049.901626,957.354905,1086.866017,1082.8366,837.023513,1334.865277,1156.321328,1306.637243,1289.895323,1380.129659,892.70675,663.749155,1421.639039,1688.469519,1308.73615,779.526668,576.175792,869.376165,728.705407,927.010828]],"0/10":[[-251.372396,-114.089099,-89.356383,-184.918261,74.039014,203.556032,-60.488126,19.730583,-42.415108,-269.303675,-288.33684,-207.608175,25.485709,-174.390654,-248.886634,-229.51895,-291.262321,-106.143574,-117.010587,-31.490688,12.172162,-279.918478,-350.933229,-292.436247,-247.815056,-311.840313,391.081504,323.101189,134.05185],[391.66286,226.060711,140.334587,114.437598,160.061676,134.756515,-49.896515,429.417924,310.47826,155.961844,187.266833,180.79301,477.058938,250.456786,142.163552,159.641645,77.813945,104.885042,185.497232,254.624321,223.076804,173.558988,-48.491921,278.835798,271.629071,60.322143,-199.714603,-38.725051,-91.961842,300.491504,355.702812,261.196927,152.234832,-53.014591,5.277639,-177.821948,-64.161622,83.014028,-191.170526,-101.91266,-104.366115,-158.306528,-97.762897,-194.836513,165.395465,-83.832594,-168.396316,-148.122529,429.235399],[1509.387252,988.302299,1039.748673,1354.31862,1000.521902,733.262129,1150.822679,961.80212,1282.01698,1182.760083,1400.409262,1186.994969,1290.762734,1260.165131,934.132739,1128.614824,649.009687,919.588155,855.491645,1051.231953,961.182312,1093.376545,1089.307982,843.510958,1337.405095,1157.712896,1308.165045,1289.895323,1388.483662,893.051314,675.125983,1423.643417,1691.01223,1311.003626,780.578928,591.956355,887.412442,748.328258,939.167689]],"0/30":[[-250.239531,-107.90137,-83.499633,-179.638123,85.764366,215.295976,-39.472449,34.179923,-28.410504,-247.228426,-267.562027,-198.082092,27.753844,-173.414555,-247.27729,-227.26705,-290.980376,-62.847832,-79.285749,-29.655944,18.812004,-279.399379,-349.100551,-288.353781,-243.749568,-308.174384,429.239894,347.998585,162.67867],[420.564126,226.060711,141.473697,118.977683,163.241151,137.197087,-49.595127,448.351899,328.623651,157.967808,192.221901,188.085908,489.03506,258.618868,152.599799,172.704969,78.049463,108.481575,190.602878,269.121737,237.785057,187.836645,-44.142089,290.406303,284.269118,75.614299,-180.187281,-37.176461,-90.896902,323.805146,379.821272,263.191082,153.498253,-53.01036,6.437235,-176.535315,-61.406749,86.487139,-187.906316,-99.019123,-101.686333,-158.179456,-97.762897,-192.679708,204.641545,-45.614706,-168.250416,-148.122529,459.2157],[1561.992951,996.507853,1046.26627,1356.765353,1001.612505,734.180512,1154.208934,965.586495,1298.351919,1201.908773,1410.793394,1198.477637,1296.435894,1270.878405,953.228304,1149.466098,649.144191,920.143715,860.725618,1057.022681,965.8408,1108.134446,1104.10239,858.022889,1342.509069,1161.699451,1312.3826,1289.895323,1406.006268,894.889691,699.854285,1424.918122,1692.574048,1314.067657,781.010907,638.413907,926.278431,782.047474,969.851574]],"0/60":[[-243.855401,-105.32623,-81.52631,-177.947468,105.399665,223.222081,-16.727713,55.900658,-17.057858,-211.517419,-231.095563,-171.272872,30.980466,-171.673398,-245.633,-225.824514,-290.980376,3.700985,-16.719091,-18.394216,30.843004,-279.399379,-346.473563,-284.378703,-239.275714,-302.648225,489.716628,392.748905,201.206153],[473.917306,226.060711,148.008732,120.650274,164.878198,138.518017,-44.170084,471.050873,348.580091,157.967808,192.221901,188.101018,496.343068,263.549184,158.117511,181.688649,85.758692,108.884412,207.544926,290.777411,260.489359,209.689738,-36.876611,296.133817,291.661291,88.496846,-151.726579,-24.367929,-80.187682,360.607912,425.844508,266.795261,153.498253,-53.01036,8.09026,-174.976837,-59.940112,88.208454,-186.164223,-96.663554,-98.967996,-158.179456,-97.762897,-192.148868,270.992024,18.13796,-166.231666,-146.4539,500.074405],[1632.650469,996.507853,1046.26627,1361.476973,1008.196046,734.600548,1154.453233,965.887958,1323.638802,1223.615076,1417.555828,1200.4836,1310.390852,1279.847134,975.963895,1171.832287,649.144191,920.143715,862.322021,1058.180051,965.89573,1130.529478,1126.866515,880.547008,1347.313981,1168.814521,1319.605723,1289.895323,1436.351055,910.74032,746.676007,1427.929377,1694.914542,1314.48178,781.010907,691.057806,974.428171,832.194261,1009.660336]],"1/0":[[-267.912533,-129.680556,-105.880636,-202.301794,-82.102514,310.913904,-137.711053,-62.046019,-215.091715,-372.04492,-386.622762,-223.992025,4.698406,-205.723052,-278.373387,-258.133011,-320.557568,-357.956428,-304.927431,-46.831641,-6.752349,-320.818042,-389.280796,-318.908333,-273.805344,-337.084516,-57.94393,50.581975,-74.525871],[137.558483,201.500642,123.448663,95.786799,140.014722,113.654541,-62.479776,246.819309,116.862957,-90.413383,-56.860738,-60.897234,245.780331,8.277348,-94.569267,-71.247699,66.650906,86.184525,163.200181,174.2335,131.701777,74.146534,-208.890435,93.535068,89.062542,-110.617962,-232.906433,-53.098814,-106.097614,144.084052,137.866011,239.562801,133.757271,-72.347089,-24.992225,-207.824442,-92.108213,55.745927,-217.667857,-128.151809,-130.300394,-187.756648,-127.34009,-224.770147,-51.076516,-279.146709,-202.780046,-182.652159,145.557469],[1154.562625,971.947784,1021.706202,1336.916904,983.635978,710.686227,1130.921286,942.356011,1104.736616,996.771042,1166.993091,949.920863,1059.931006,1026.297266,841.392713,1338.071562,618.941815,889.941338,840.024971,1035.883,943.598679,1003.500914,997.307581,746.378421,1183.425398,995.628227,1145.389378,1087.296574,1313.613315,878.338603,451.19132,1408.438516,1676.094442,1427.977955,761.269925,503.434054,759.077515,602.75261,649.996693]],"1/1":[[-253.210898,-117.133512,-92.166023,-187.475553,71.924706,540.282312,-66.809744,13.020798,-50.310845,-277.267507,-296.121814,-208.699527,24.674082,-174.857091,-250.426795,-231.341501,-292.170297,-124.424425,-133.204428,-31.948196,9.320929,-279.927853,-351.425744,-293.793818,-249.365338,-312.89215,372.968648,314.102439,119.859121],[380.104749,221.349091,138.236778,111.70421,157.231964,131.66444,-51.206466,423.585984,302.027307,151.889668,181.573866,174.612387,475.436921,245.167456,135.832519,151.104912,77.55761,100.863663,185.47427,247.803083,216.562938,166.935801,-50.124906,272.089158,264.464927,52.372342,-206.337749,-39.682886,-93.697377,288.0563,343.578578,260.156938,150.486603,-53.595366,4.087788,-179.210381,-65.54646,82.296408,-191.913133,-102.758889,-105.338448,-158.858811,-98.082472,-196.585481,146.961647,-100.172287,-168.484846,-148.356959,418.965534],[1485.108606,986.481146,1038.867607,1353.802828,998.349739,729.98892,1149.555961,960.877846,1277.102752,1175.772112,1394.990333,1181.822196,1289.59997,1257.956233,924.780851,1416.908905,648.805385,918.48662,854.22118,1049.901626,957.354905,1086.866017,1082.8366,837.023513,1334.865277,1156.321328,1306.637243,1289.895323,1380.129659,892.70675,663.749155,1421.639039,1688.469519,1441.973306,779.526668,576.175792,869.376165,728.705407,927.010828]],"1/10":[[-251.372396,-114.089099,-89.356383,-184.918261,74.039014,541.810592,-60.488126,19.730583,-42.415108,-269.303675,-288.33684,-207.608175,25.485709,-174.390654,-248.886634,-229.51895,-291.262321,-106.143574,-117.010587,-31.490688,12.172162,-279.918478,-350.933229,-292.436247,-247.815056,-311.840313,391.081504,323.101189,134.05185],[391.66286,226.060711,140.334587,114.437598,160.061676,134.756515,-49.896515,429.417924,310.47826,155.961844,187.266833,180.79301,477.058938,250.456786,142.163552,159.641645,77.813945,104.885042,185.497232,254.624321,223.076804,173.558988,-48.491921,278.835798,271.629071,60.322143,-199.714603,-38.725051,-91.961842,300.491504,355.702812,261.196927,152.234832,-53.014591,5.277639,-177.821948,-64.161622,83.014028,-191.170526,-101.91266,-104.366115,-158.306528,-97.762897,-194.836513,165.395465,-83.832594,-168.396316,-148.122529,429.235399],[1509.387252,988.302299,1039.748673,1354.31862,1000.521902,733.262129,1150.822679,961.80212,1282.01698,1182.760083,1400.409262,1186.994969,1290.762734,1260.165131,934.132739,1425.152616,649.009687,919.588155,855.491645,1051.231953,961.182312,1093.376545,1089.307982,843.510958,1337.405095,1157.712896,1308.165045,1289.895323,1388.483662,893.051314,675.125983,1423.643417,1691.01223,1444.240783,780.578928,591.956355,887.412442,748.328258,939.167689]],"1/30":[[-250.239531,-107.90137,-83.499633,-179.638123,85.764366,553.550537,-39.472449,34.179923,-28.410504,-247.228426,-267.562027,-198.082092,27.753844,-173.414555,-247.27729,-227.26705,-290.980376,-62.847832,-79.285749,-29.655944,18.812004,-279.399379,-349.100551,-288.353781,-243.749568,-308.174384,429.239894,347.998585,162.67867],[420.564126,226.060711,141.473697,118.977683,163.241151,137.197087,-49.595127,448.351899,328.623651,157.967808,192.221901,188.085908,489.03506,258.618868,152.599799,172.704969,78.049463,108.481575,190.602878,269.121737,237.785057,187.836645,-44.142089,290.406303,284.269118,75.614299,-180.187281,-37.176461,-90.896902,323.805146,379.821272,263.191082,153.498253,-53.01036,6.437235,-176.535315,-61.406749,86.487139,-187.906316,-99.019123,-101.686333,-158.179456,-97.762897,-192.679708,204.641545,-45.614706,-168.250416,-148.122529,459.2157],[1561.992951,996.507853,1046.26627,1356.765353,1001.612505,734.180512,1154.208934,965.586495,1298.351919,1201.908773,1410.793394,1198.477637,1296.435894,1270.878405,953.228304,1446.003891,649.144191,920.143715,860.725618,1057.022681,965.8408,1108.134446,1104.10239,858.022889,1342.509069,1161.699451,1312.3826,1289.895323,1406.006268,894.889691,699.854285,1424.918122,1692.574048,1447.304814,781.010907,638.413907,926.278431,782.047474,969.851574]],"1/60":[[-243.855401,-105.32623,-81.52631,-177.947468,105.399665,561.476642,-16.727713,55.900658,-17.057858,-211.517419,-231.095563,-171.272872,30.980466,-171.673398,-245.633,-225.824514,-290.980376,3.700985,-16.719091,-18.394216,30.843004,-279.399379,-346.473563,-284.378703,-239.275714,-302.648225,489.716628,392.748905,201.206153],[473.917306,226.060711,148.008732,120.650274,164.878198,138.518017,-44.170084,471.050873,348.580091,157.967808,192.221901,188.101018,496.343068,263.549184,158.117511,181.688649,85.758692,108.884412,207.544926,290.777411,260.489359,209.689738,-36.876611,296.133817,291.661291,88.496846,-151.726579,-24.367929,-80.187682,360.607912,425.844508,266.795261,153.498253,-53.01036,8.09026,-174.976837,-59.940112,88.208454,-186.164223,-96.663554,-98.967996,-158.179456,-97.762897,-192.148868,270.992024,18.13796,-166.231666,-146.4539,500.074405],[1632.650469,996.507853,1046.26627,1361.476973,1008.196046,734.600548,1154.453233,965.887958,1323.638802,1223.615076,1417.555828,1200.4836,1310.390852,1279.847134,975.963895,1468.37008,649.144191,920.143715,862.322021,1058.180051,965.89573,1130.529478,1126.866515,880.547008,1347.313981,1168.814521,1319.605723,1289.895323,1436.351055,910.74032,746.676007,1427.929377,1694.914542,1447.718937,781.010907,691.057806,974.428171,832.194261,1009.660336]]}];
+let bounceAllowed=false;
+function showOrder(){
+ const bounce=bounceAllowed?Number(g('pressureChoiceSec').value):0;
+ const trimmed=Number(g('trimPair').checked),d=Number(g('pathHead').value),process=Number(g('pathLag').value);
+ const study=orderProof[trimmed+"/"+bounce];
+ g("pressureChoice").hidden=!bounceAllowed;
+ for(const btn of document.querySelectorAll('[data-bounce]'))btn.setAttribute('aria-pressed',String(Number(btn.dataset.bounce)===Number(bounceAllowed)));
+ const tooLate=cap=>cap+(d-20)/1.435<process;
+ const veto=study[0].map(tooLate);
+ const totals=study.map(row=>row.filter(tooLate).length);
+ const post=orderLabels.filter((t,i)=>t[2]&&veto[i]).length;
+ const series=g('step29');series.replaceChildren();
+ for(const [i,[tag,line,yes]] of orderLabels.entries()){
+    const mark=document.createElement('i');
+    mark.className=veto[i]?"early":"";
+    mark.title="Tag "+tag+" · line "+line+" · "+(veto[i]?"too early in both directions":"timing unresolved")+(yes?" · C after B":"");
+    series.appendChild(mark);
+ }
+ g('pathTotal').textContent=totals[0]+" of 29";
+ g("pathWithC").textContent="Of the eight close starts followed by a listed C, "+post+" rule out waiting for the first gap in both directions.";
+ g("pathOther").textContent="The same test excludes waiting in "+totals[1]+" of 49 later overlaps and "+totals[2]+" of 39 staggered pairs.";
+ g("pathHint").textContent=(bounceAllowed?"The depth record limits how much a surface echo can delay a mark.":"Treat the marked clicks as direct sound.")+" "+(trimmed?"Allow marks within 10 ms of another train to vanish, keeping the same pairs.":"The distance setting applies within the responding animal, wherever it was.");
+}
+for(const btn of document.querySelectorAll('[data-bounce]'))btn.addEventListener("click",()=>{bounceAllowed=btn.dataset.bounce==="1";showOrder();});
+for(const k of ["pressureChoiceSec","pathLag","trimPair","pathHead"])g(k).addEventListener('change',showOrder);
+showOrder();
+
+</script></body></html>

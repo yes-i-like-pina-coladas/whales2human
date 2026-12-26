@@ -1,0 +1,25 @@
+pairs, distinct rows 42 84
+three waveform sites marks removed, pairs lost, left, top, mean gain 1 1 41 4 0.02376
+timing flags marks removed, pairs lost, left, top, mean gain 9 2 40 4 0.038191
+successes, flips needed, failures to drop 4 18 35
+successes, flips needed, failures to drop 13 9 17
+drop one non-initial or any, up to two, one removal plus error, midpoint, 1ms min20, min80, switch
+maxima allow no edits. Average shares include every eligible-count edit with invalid edits scored zero.
+noninitial 14 hits, possible edits 32 312 mean share all and among failures 0.102844 0.046053
+drop 16 hits, possible edits 37 390 mean share all and among failures 0.097186 0.044737
+two 27 hits, possible edits 175 1656 mean share all and among failures 0.106758 0.063769
+drop±2ms 26
+mid 15 hits, possible edits 33 322 mean share all and among failures 0.10086 0.055921
+all 34 hits, possible edits 2444 35266 mean share all and among failures 0.098604 0.043863
+wide 21 hits, possible edits 435 10094 mean share all and among failures 0.062566 0.05006
+switch 18 hits, possible edits 41 390 mean share all and among failures 0.111039 0.055024
+061b 9 0 2 3 6 5 3 8 6 4
+085a 2 0 2 2 2 2 0 2 0 1
+090a 6 0 4 4 5 6 4 6 0 2
+091a 2 0 0 0 0 0 0 0 0 0
+097a 2 2 2 2 2 2 2 2 2 2
+100b 5 1 1 1 4 3 3 5 4 4
+103a 7 0 0 0 1 1 0 3 2 0
+115b 1 1 1 1 1 1 1 1 1 1
+133a 7 0 2 3 6 5 2 6 5 4
+134a 1 0 0 0 0 1 0 1 1 0

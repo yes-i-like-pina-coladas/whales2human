@@ -1,0 +1,983 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One more click · A test of sperm whale timing</title>
+<meta name="description" content="Explore 102 matched entries, seven three-role exchanges, and one six-receiver recording. An observational study of timing in sperm whale codas.">
+<style>
+:root{--ink:#102f3c;--muted:#526974;--paper:#f5f4ee;--white:#fffefa;--sea:#006b68;--sea2:#106460;--cool:#e1f1ec;--edge:#d4dedb;--warm:#aa451f;--amber:#f8bc6f;--pink:#ffeee2;--blue:#365b9d;--rule:#b6c8c8;--number:ui-monospace,"SFMono-Regular","Liberation Mono",monospace}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.53 "Open Sans","Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums}
+header{background:#0b3040;color:white;overflow:hidden}
+main,.wrap{width:min(1100px,91vw);margin-inline:auto}
+a{color:var(--sea);text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+button,input,select{font:inherit;max-width:100%;accent-color:var(--sea)}
+select,button{background:#fff;color:var(--ink);border:1px solid #90acaf;border-radius:6px;padding:.52rem .78rem;line-height:1.32;cursor:pointer;font-size:.92rem;font-weight:600;min-height:42px}
+button:hover,select:hover{border-color:var(--sea);background:#effaf7}
+button:disabled{opacity:.45;cursor:default}
+a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:3px solid #ce6517;outline-offset:3px}
+input[type="range"]{width:100%;height:28px;display:block;margin:8px 0 0;cursor:ew-resize}
+input[type="checkbox"]{width:18px;height:18px}
+p{margin:0 0 .85rem}
+p:last-child{margin-bottom:0}
+b,strong,h1,h2,h3{font-weight:700}
+h1,h2,h3,.serif{font-family:Georgia,"Liberation Serif",serif;letter-spacing:-.032em;line-height:1.09;margin:0 0 .78rem;font-weight:normal}
+h1{font-size:clamp(3.2rem,7.4vw,6.1rem);letter-spacing:-.05em;line-height:.98}
+h2{font-size:clamp(2rem,4vw,3rem);max-width:850px;text-wrap:balance}
+h3{font-size:clamp(1.48rem,2.4vw,1.9rem);text-wrap:balance}
+sup{font-size:.68em}
+li{margin-bottom:.53rem}
+small,.small,.note{color:var(--muted);font-size:.87rem;line-height:1.54}
+.note{margin-top:14px;max-width:86ch}
+.num,.eyebrow,.mono,.stat,.schema,.rangeval,.role,.case-id,.measure,.date{font-family:var(--number);letter-spacing:-.02em}
+.eyebrow{font-size:.78rem;color:var(--sea);font-weight:bold;text-transform:uppercase;letter-spacing:.115em;display:inline-flex;gap:.8em;align-items:center;margin-bottom:14px}
+.eyebrow:before{content:"";height:2px;background:currentColor;width:23px}
+.top{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:24px 0 18px;font:700 .77rem var(--number);letter-spacing:.07em;color:#d4eeea;text-transform:uppercase;border-bottom:1px solid #44707c}
+.brand{display:inline-flex;align-items:center;gap:11px}
+.stackicon{display:flex;gap:4px;align-items:center;height:28px}
+.stackicon i{height:var(--h);width:3px;border-radius:2px;background:#7ce6cf}
+.headline{display:grid;grid-template-columns:1.65fr 1fr;gap:4vw;padding:48px 0;align-items:center}
+.headline>div{min-width:0}
+.headline p{color:#def0f0;font-size:clamp(1.1rem,1.76vw,1.33rem);max-width:43ch;line-height:1.47;letter-spacing:-.01em;margin-top:22px}
+.headline .eyebrow{color:#80ddca;margin-bottom:20px}
+.hero-finding{border-left:1px solid #4f7480;padding-left:clamp(20px,4vw,50px)}
+.hero-finding .stat{font-size:clamp(3.1rem,5.1vw,4.4rem);line-height:1.1;letter-spacing:-.075em;color:#8ce5d2}
+.unit{font-size:.52em;letter-spacing:-.02em}
+.hero-finding .label{font-size:1.05rem;line-height:1.36;max-width:26ch;margin:12px 0 21px;color:white}
+.hero-finding .small{color:#bedcde}
+.hero-finding hr{border:0;border-top:1px solid #49717e;margin:16px 0}
+nav{position:sticky;top:0;z-index:5;background:var(--white);border-block:1px solid var(--edge)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:11px 0}
+nav a{text-decoration:none;color:var(--ink);font-size:.9rem;font-weight:600;white-space:nowrap;padding:6px 5px}
+nav a span{color:var(--sea);font:normal .8rem var(--number);margin-right:5px}
+nav a:hover,nav a.active{color:var(--sea);text-decoration:underline;text-underline-offset:7px}
+section{padding:53px 0 54px;border-bottom:1px solid var(--rule)}
+.lede{max-width:75ch;font-size:1.08rem;line-height:1.6;margin:0 0 26px}
+.panel{padding:clamp(16px,2.5vw,29px);border:1px solid var(--edge);background:var(--white);border-radius:11px;box-shadow:0 2px 3px #264d5606;min-width:0}
+.panel + .panel,.block-gap{margin-top:18px}
+.columns{display:grid;grid-template-columns:minmax(0,1.58fr) minmax(0,1fr);gap:20px}
+.columns>.panel+.panel,.split>.panel+.panel{margin-top:0}
+.split{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.columns>*,.split>*,.flex>*{min-width:0}
+.flex{display:flex;gap:16px;justify-content:space-between;align-items:center;flex-wrap:wrap}
+.flexstart{justify-content:flex-start;gap:8px}
+.box{padding:17px 18px;background:var(--cool);border-radius:7px;color:var(--ink);font-size:.94rem}
+.box.warn{background:var(--pink)}
+.segments{display:flex;flex-wrap:wrap;gap:4px;padding:4px;border-radius:8px;background:#eaf0ee;width:fit-content;max-width:100%}
+.segments button{font-size:.87rem;line-height:1.32;border:0;background:transparent;min-height:35px;padding:8px 13px;color:#294654}
+.segments button[aria-pressed=true]{color:#fff;background:var(--sea)}
+.segments button:hover:not([aria-pressed=true]){background:white}
+.field{display:flex;flex-direction:column;gap:5px;flex:1}
+.field label,.field-label,.pin{font-size:.87rem;font-weight:700}
+.short{font:700 .78rem/1.4 var(--number);text-transform:uppercase;letter-spacing:.07em;color:var(--muted)}
+.rangeval{font-size:1.35rem;color:var(--sea);font-weight:bold}
+.range-label{display:flex;align-items:baseline;gap:12px;justify-content:space-between}
+.range-label label{font-weight:700;font-size:.92rem}
+.ruler{display:flex;justify-content:space-between;font:normal .76rem var(--number);color:var(--muted)}
+.ctrl{margin:17px 0}
+.big{font:500 clamp(1.9rem,3.8vw,2.9rem)/1.1 var(--number);color:var(--sea);letter-spacing:-.065em;margin:10px 0}
+.good{color:var(--sea)}
+.warntext{color:var(--warm)}
+.legend{display:flex;align-items:center;gap:18px;flex-wrap:wrap;color:var(--muted);font-size:.83rem;margin:10px 0}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--sea);flex-shrink:0}
+.dot.warm{background:var(--warm);border-radius:2px}
+.dot.navy{background:var(--ink)}
+.dot.faint{background:#cbd6d6}
+summary{cursor:pointer;font-weight:600;color:var(--sea)}
+details{padding:13px 0 0;border-top:1px solid var(--edge);margin-top:19px}
+details[open] summary{margin-bottom:13px}
+table{width:100%;border-collapse:collapse;font-size:.91rem}
+th,td{text-align:right;border-bottom:1px solid var(--edge);padding:.53rem .38rem}
+th:first-child,td:first-child{text-align:left;padding-left:0}
+td:last-child,th:last-child{padding-right:0}
+th{font-size:.81rem;font-weight:700;color:var(--muted)}
+td.num{font-size:.9rem;white-space:nowrap}
+tr:last-child td{border-bottom:0}
+.note-heading{font-size:.97rem;font-weight:bold}
+.diagram{width:100%;display:block;overflow:visible}
+.diagram text{font-family:var(--number);font-size:12px;fill:var(--muted)}
+.diagram .axis{stroke:#cbd7d7;stroke-width:1}
+.diagram .heavy{font-weight:bold;fill:var(--ink)}
+.diagram .ticks{font-size:11px}
+.diagram .on{fill:var(--sea)}
+.diagram .hot{fill:var(--warm)}
+.diagram .smalltext{font-family:"Open Sans",Arial,sans-serif}
+.hint{background:var(--ink);color:#e4f2ee;display:flex;align-items:flex-start;gap:15px;padding:22px 24px;border-radius:9px}
+.hint b{color:#9fe2d1}
+.itemn{font:700 1.65rem var(--number);color:#9fe2d1}
+.step{margin:0 0 26px;min-width:0}
+.link{border:0;background:transparent;min-height:25px;padding:0 3px;text-decoration:underline;text-underline-offset:4px;color:var(--sea)}
+.casebar{padding:16px 0;border-top:1px solid var(--edge);margin-top:16px}
+#chooseCase{width:min(295px,100%);flex:1}
+#caseTitle{font-size:1.4rem;margin:0}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.grid3>div{display:flex;flex-direction:column;gap:4px;min-width:0}
+.measure{font-size:1.23rem;font-weight:600;line-height:1.3}
+#decisionDots{display:grid;grid-template-columns:repeat(17,minmax(0,1fr));gap:4px;margin:17px 0}
+#decisionDots button{padding:0;width:100%;min-height:0;aspect-ratio:1/1;border-radius:4px;background:#e1e9e9;border:1px solid #c5d3d4;font:normal .65rem var(--number);color:#214554}
+#decisionDots button.hit{background:var(--sea);color:white;border-color:var(--sea)}
+#decisionDots button.omitted{background:none;border-style:dashed;color:#5a7078}
+#decisionDots button:hover,#decisionDots button.selected{outline:2px solid #c25920;outline-offset:0}
+#decisionDots .missing{background:#fff0d9;color:#803d22;border-color:#deac84}
+#trioQuestion{font-weight:600;font-size:1.04rem;line-height:1.47;margin:2px 0 7px}
+#trioResult{min-height:124px}
+#trioRange{font-size:clamp(1.5rem,2.7vw,2.3rem)}
+#worldBox{padding-top:16px}
+#gridExplain{min-height:56px}
+#sensorBars{display:flex;flex-direction:column;gap:5px;margin:5px 0}
+#sensorBars button{background:transparent;display:grid;grid-template-columns:26px minmax(0,1fr) 85px;align-items:center;gap:10px;padding:8px 9px;border-color:transparent;width:100%;font-size:.86rem}
+#sensorBars button[aria-pressed=true]{background:#eef4f1;border-color:#91b6b0}
+#sensorBars button:hover{border-color:var(--sea)}
+#sensorBars button>span:nth-child(2){height:23px;background:#f0f3f1;position:relative}
+#sensorBars button>span:nth-child(2):after{content:"";position:absolute;top:-3px;bottom:-3px;left:50%;border-left:1px solid #6a7d85}
+#sensorBars i{position:absolute;height:100%;top:0}
+#sensorBars button span:last-child{text-align:right;font-size:.88rem}
+.sensors-axis{padding:18px 103px 0 44px}
+#arrayLegend{font-size:.81rem}
+#weightGain{min-width:92px;text-align:right}
+.charcoal{background:var(--ink);color:white;border:0}
+.charcoal .small{color:#cee1e2}
+.charcoal a{color:#9debd9}
+.charcoal hr{border:0;border-top:1px solid #50727d;margin:19px 0}
+.controlcheck{font-size:.9rem;display:flex;align-items:center;gap:8px;margin:10px 0}
+#casePlot{margin:16px 0 4px}
+#caseNote{font-size:.91rem}
+hr{margin:20px 0;border:none;border-top:1px solid var(--edge)}
+.pairMeasure{border-top:1px solid var(--edge);border-bottom:1px solid var(--edge);margin:14px 0;padding:16px 0}
+section:last-child{border-bottom:0}
+footer{padding:34px 0;background:#e5ebe8}
+footer a{color:#095a58}
+footer .small{max-width:98ch}
+.source{display:grid;grid-template-columns:1fr 1fr;gap:9px 28px}
+.source a{overflow-wrap:anywhere}
+.schema{font-size:.89rem;line-height:1.5;overflow-wrap:anywhere}
+.sr{position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden}
+@media(max-width:850px){
+ .columns,.split{grid-template-columns:1fr}
+ .hero-finding{padding-left:25px}
+ nav a{font-size:.85rem;padding:5px 1px}
+ nav a span{display:none}
+ .headline{grid-template-columns:1.3fr 1fr}
+ #decisionDots{gap:7px}
+ #decisionDots button{font-size:.78rem}
+ .source{grid-template-columns:1fr}
+ section{padding:42px 0}
+}
+@media(max-width:610px){
+ html{scroll-padding-top:62px}
+ body{font-size:15px}
+ .top{font-size:.67rem;padding:15px 0 12px}
+ .headline{display:block;padding:28px 0 30px}
+ .headline p{font-size:1.03rem;margin:16px 0}
+ .hero-finding{margin-top:24px;padding:18px 0 0;border-left:0;border-top:1px solid #49717e}
+ .hero-finding .stat{font-size:2.4rem;line-height:1}
+ .hero-finding .label{max-width:none;font-size:.97rem;margin:10px 0}
+ .hero-finding .small{font-size:.81rem}
+ .hero-finding hr{display:none}
+ .eyebrow{font-size:.71rem}
+ .eyebrow:before{width:16px}
+ nav .wrap{gap:5px;padding:8px 0}
+ nav a{font-size:.76rem}
+ .lede{font-size:.99rem}
+ .columns,.split{gap:14px}
+ .flex{gap:11px}
+ .grid3{gap:8px}
+ .short{font-size:.7rem;letter-spacing:.035em}
+ .small,.note{font-size:.82rem}
+ .panel{border-radius:8px;padding:16px}
+ .measure{font-size:1.04rem}
+ .segments{width:100%;display:flex;gap:3px}
+ .segments button{font-size:.8rem;padding:6px 9px;flex:1}
+ .flexstart{gap:7px}
+ td,.num,td.num{font-size:.81rem}
+ th{font-size:.73rem}
+ .step{margin-bottom:19px}
+ select,button{font-size:.84rem;padding:9px 10px}
+ #chooseCase{min-width:0;font-size:.8rem}
+ .casebar .flex{flex-wrap:nowrap}
+ #decisionDots{grid-template-columns:repeat(10,minmax(0,1fr));gap:4px}
+ #decisionDots button{font-size:.57rem;letter-spacing:-.08em}
+ #sensorBars button{grid-template-columns:17px minmax(0,1fr) 73px;gap:5px;padding:7px 5px}
+ #sensorBars button span:last-child{font-size:.8rem}
+ .sensors-axis{padding:18px 82px 0 27px}
+ .box{padding:14px}
+ .hint{padding:17px}
+ .field{flex-basis:100%}
+ .range-label{gap:8px}
+ .rangeval{font-size:1.08rem}
+ #trioResult{min-height:0}
+ section{padding:34px 0}
+ .date{font-size:.75rem}
+}
+@media(max-width:375px){
+ nav a{font-size:.69rem}
+ main,.wrap{width:93%}
+ .panel{padding:13px}
+ .stat{font-size:2.4rem}
+ .step p{font-size:.91rem}
+ .measure{font-size:.9rem}
+ .segments button{font-size:.75rem;padding-inline:5px}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+}
+@media print{
+ nav{display:none}
+ section{break-before:page}
+ .panel{break-inside:avoid}
+ header,.charcoal{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+ .wrap,main{width:100%}
+}
+
+.diagram .ticks.heavy{paint-order:stroke;stroke:#fffefa;stroke-width:3px;stroke-linejoin:round}
+#decisionDots{grid-template-columns:repeat(auto-fit,minmax(31px,1fr));gap:5px}
+#decisionDots button{font-size:.72rem;letter-spacing:-.05em}
+#vetoText{margin-top:8px}
+.sr:focus-visible{clip-path:none;height:auto;width:auto;padding:14px;left:8px;top:8px;z-index:11;background:var(--white)}
+@media(max-width:680px){
+  .casebar>.flex{display:grid;grid-template-columns:1fr;gap:14px}
+  .casebar>.flex>.flex{width:100%;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:9px}
+  #chooseCase{width:100%}
+  #decisionDots{grid-template-columns:repeat(auto-fit,minmax(31px,1fr));gap:4px}
+  .hero-finding .stat{font-size:2.5rem}
+}
+@media(max-width:365px){
+  nav .wrap{gap:3px}
+  nav a{font-size:.67rem;padding-inline:0}
+  .top{font-size:.6rem;letter-spacing:.03em}
+}
+#ending{margin-top:32px}
+#ending input{margin-bottom:13px}
+#ending .range-label{gap:7px;flex-wrap:wrap}
+#ending td{font-size:.875rem}
+#ending .panel h3{margin-top:10px}
+#pairResult{min-height:84px;font-variant-numeric:tabular-nums}
+@media(max-width:480px){#ending td, #ending th{font-size:.79rem}#pairResult{min-height:0}}
+#design{margin:28px 0}
+#design h3{margin-top:8px}
+#designSelect{display:block;width:100%;margin-top:7px}
+#designCaption{min-height:44px}
+#screenInputs{display:grid;grid-template-columns:1fr minmax(0,1.3fr) minmax(0,1.3fr);gap:8px;font-size:.88rem;align-items:center}
+#screenInputs b{font:700 .88rem var(--number);text-align:center}
+#screenInputs input{min-width:0;width:100%;border-radius:5px;border:1px solid #90acaf;min-height:42px;font-family:var(--number);line-height:1.35;padding:9px 5px;text-align:right}
+#screenInputs input:invalid{border-color:var(--warm);background:var(--pink)}
+#screenInputs input:focus{outline:2px solid var(--sea);outline-offset:1px}
+#designVerdict{min-height:81px}
+@media(max-width:500px){
+#screenInputs{grid-template-columns:auto minmax(0,1fr) minmax(0,1fr);gap:5px;font-size:.8rem}
+#screenInputs input{padding:9px 2px;font-size:.8rem;appearance:textfield}
+#screenInputs input::-webkit-inner-spin-button{appearance:none}
+#screenInputs button{padding:6px;font-size:.8rem}
+#designSelect{font-size:.77rem;padding-inline:.35rem}
+#designCaption{min-height:0}
+#designRows td{font-size:.8rem}
+}
+</style>
+</head>
+<body>
+<a href="#trio" class="sr">Skip to the first experiment</a>
+<header id="start">
+<div class="wrap">
+<div class="top"><div class="brand"><span class="stackicon" aria-hidden="true"><i style="--h:35%"></i><i style="--h:74%"></i><i style="--h:97%"></i><i style="--h:58%"></i><i style="--h:30%"></i></span>Whales2human</div><span>Research notes &nbsp; / &nbsp; 26 Dec 2026</span></div>
+<div class="headline">
+<div><div class="eyebrow">Sperm whale communication</div><h1>One more click</h1>
+<p>When a partner starts clicking, does a whale change the coda it is already making?</p></div>
+<div class="hero-finding"><div class="stat">−0.52 <span class="unit">ms</span></div>
+<div class="label">Difference in waiting score across 102 matched entries</div>
+<hr><div class="small">The predicted 20 ms increase failed. The specific effect of two partners starting together is still unresolved.</div></div>
+</div></div></header>
+<nav aria-label="Study sections"><div class="wrap">
+<a href="#trio"><span>01</span>Three roles</a>
+<a href="#entry"><span>02</span>Waiting</a>
+<a href="#rule"><span>03</span>Limits</a>
+<a href="#update"><span>04</span>Rhythm</a>
+<a href="#array"><span>05</span>Receivers</a>
+<a href="#next"><span>06</span>Next test</a>
+</div></nav>
+<noscript><div class="wrap"><p>This page uses local JavaScript to draw the measured intervals. The printable briefing includes the main figures.</p></div></noscript>
+<main>
+<section id="trio">
+<div class="eyebrow">01 &nbsp; / &nbsp; Two starts near a third voice</div>
+<h2>What could C have heard in time?</h2>
+<p class="lede">A coda is a short train of clicks. Call the presumed tag wearer <b>C</b> and two other recorded roles <b>A</b> and <b>B</b>. In one exchange A and B started just 15.2 ms apart. C started next. To use the partners’ rhythm, C might need to hear a second click from each.</p>
+<div class="columns">
+<div class="panel">
+<div class="flex"><span class="short">Dominica &nbsp;·&nbsp; 2 March 2015</span><span class="small mono">S19A &nbsp;1173–1175</span></div>
+<div class="ctrl"><div id="trioModes" class="segments" role="group" aria-label="What does C need to hear?">
+<button data-key="onset" aria-pressed="false">Both starts</button><button data-key="interval" aria-pressed="true">Both first intervals</button>
+</div></div>
+<div id="trioPlot"></div>
+<div class="legend"><span><i class="dot warm"></i>Last required partner click</span><span><i class="dot"></i>C’s second click</span></div>
+<div class="box" id="trioExplain"></div>
+<p class="note">Times at the recorder relative to C’s first mark. Connecting lines show elapsed time. The later disputed mark shared across all three rows is outside this view.</p>
+</div>
+<div class="panel">
+<div class="short">Time available to C</div>
+<div class="big" id="trioRange"></div>
+<div id="trioQuestion"></div>
+<div class="ctrl">
+<div class="range-label"><label for="trioR">Assumed reaction time</label><output class="rangeval" for="trioR" id="trioV">100 ms</output></div>
+<input type="range" min="0" max="200" value="100" step="1" id="trioR">
+<div class="ruler"><span>0</span><span>100</span><span>200 ms</span></div>
+</div>
+<label class="controlcheck"><input type="checkbox" id="trioEcho"> Allow a missed direct arrival</label>
+<div id="trioResult" aria-live="polite"></div>
+<p class="note">The reaction threshold is a hypothetical minimum. We do not know the whale’s processing time.</p>
+</div></div>
+<details><summary>How rare was this timing opportunity?</summary>
+<div class="split">
+<div><p><b>The strict test found zero cases.</b> Among 1,183 presumed wearer starts, C was never already two to four clicks in and 35–350 ms into a wait when two other roles began consecutively within 150 ms. One case after 17 clicks left only 19 ms at the recorder.</p>
+<p>Relaxing the order and allowing all three starts within two seconds gives seven triples on one date. Five contain marks shared across rows under a 10 ms screen. These are annotated roles. Three independent animals have yet to be verified.</p></div>
+<div><p><b>Only the example above</b> securely puts both newly completed first intervals into one C gap under the direct model. The spoken sequence may already have been chosen when the new sound arrived.</p>
+<p>At C1 + 200 ms, A’s second click was available and B’s was still pending. Using the combined information at that point worsened the forecast error from 24.65 to 30.64 ms in this single example.</p></div>
+</div></details>
+<div class="block-gap" id="ending">
+<div class="split">
+<div class="panel">
+<div class="short">One click later &nbsp;·&nbsp; Same exchange</div>
+<h3>Do two sounds form a new cue?</h3>
+<p>At C’s second click, both partners’ first intervals are on record. A’s second click was 26.08 ms earlier than expected. B’s was 16.88 ms later. The gap between them grew from 72.86 to 115.82 ms.</p>
+<p>Try a rule in which each of these clicks starts a short window. When the two windows overlap less than expected, move C’s forecast earlier by part of that loss.</p>
+<div id="overlapPlot"></div>
+<p class="small"><span class="dot warm"></span> The shaded part counts toward both windows. Times above show the length of overlap.</p>
+<p><b>What to predict?</b> One later click was credited to all three roles. So use the last mark of C within a second. It stays at <b>519.37 ms</b> after C’s second click either way.</p>
+<details><summary>Why skip the disputed click?</summary>
+<p>The closest earlier isolated coda from C, chosen by its first interval, predicts a click after 254.38 ms. Counting the shared mark gives 244.76 ms. Removing it gives 397.81 ms.</p>
+<p>That earlier prediction is between them. No single move can reduce the absolute error for both assignments. Either way C continues. Even without that mark, a later mark of C comes at least 424.94 ms after completion on the direct model.</p></details>
+</div>
+<div class="panel">
+<div class="flex"><span class="short">Compare predictions</span><span class="small mono">C1175</span></div>
+<div class="ctrl">
+<div class="range-label"><label for="pairWidth">Width of each window</label><output class="rangeval" for="pairWidth" id="pairWidthV">150 ms</output></div>
+<input type="range" min="0" max="200" value="150" step="any" id="pairWidth">
+<div class="range-label"><label for="pairWeight">Share of change applied</label><output class="rangeval" for="pairWeight" id="pairWeightV">50%</output></div>
+<input type="range" min="0" max="1" value=".5" step="any" id="pairWeight">
+<div class="range-label"><label for="pairMark">Move the last mark</label><output class="rangeval" for="pairMark" id="pairMarkV">0 ms</output></div>
+<input type="range" min="-5" max="5" value="0" step=".1" id="pairMark">
+<div class="flex flexstart"><button type="button" id="plannedPair">Planned rule</button><button type="button" id="tunedPair">Fit this case</button></div>
+</div>
+<table aria-label="Timing forecast and absolute error after C’s second mark">
+<thead><tr><th>Rule</th><th>Time, ms</th><th>Error, ms</th></tr></thead><tbody id="pairRows"></tbody></table>
+<div id="pairResult" class="box block-gap" aria-live="polite"></div>
+</div>
+</div>
+<p class="note"><b>Every width checked.</b> At the recorded endpoint and half weight, overlap never beats adding the two separate changes. Fitting both sliders to this case buys at most 6.485 ms over the best rival. Move the last mark by up to 5 ms in either direction and no setting wins throughout. These windows represent a timing rule. The pressure wave at C’s ear is unknown.</p>
+<details><summary>Why does the joint rule tie the sum?</summary>
+<p>At 150 ms, A’s early arrival reduces overlap by 26.08 ms. B’s late arrival reduces it by another 16.88 ms. Even after both changes the windows still overlap. The total loss is exactly the sum. A shorter window can break this equality, but at half weight it can only reduce how far the joint forecast moves. The additive forecast already falls 5.05 ms short of the change required.</p>
+<p>The first row uses the ending time of the only qualifying earlier, isolated C (line 1159). A and B use medians of their last three first gaps. The two single changes each hold the other partner at its expected time. The table uses absolute errors. The last-mark slider illustrates sensitivity with everything else fixed. The 5 ms allowance is a modeling choice.</p></details>
+</div>
+</section>
+<section id="entry">
+<div class="eyebrow">02 &nbsp; / &nbsp; One partner starts</div>
+<h2>Did the next click take longer?</h2>
+<p class="lede">Long gaps give a second caller more time to enter. To control for this, freeze the clock when B begins. Compare C with calls from the same role and scene, with similar earlier gaps, <b>still waiting at that same point</b>. No later C click is needed to qualify.</p>
+<div class="columns">
+<div class="panel">
+<h3>Time spent waiting from +100 to +400 ms</h3>
+<p class="small">A click at +170 ms scores 70 ms. A click by +100 scores zero. No same-row click by +400 scores 300. A positive difference means more time waiting.</p>
+<div id="mainPlot"></div>
+<p class="note">Bars cover descriptive 95% Student intervals across date groups. The dashed marker at +20 ms was the prediction. The interval narrows or widens with the assumed grouping.</p>
+</div>
+<div class="panel">
+<h3>One day stands out</h3>
+<p>On 20 May 2018, twelve matched cases on a different set of recordings gave a longer wait on average. Try changing the matching rule.</p>
+<div class="field"><label for="mayMatch">May control selection</label>
+<select id="mayMatch">
+<option value="base">Up to five matches</option>
+<option value="one">Closest match only</option>
+<option value="earlier_one">Closest earlier first gap in set</option>
+<option value="earlier">Redo search among earlier rows</option>
+<option value="omit_both">Omit the two largest differences</option>
+</select></div>
+<div class="big" id="mayMean" aria-live="polite"></div>
+<p id="mayExplain" class="small"></p>
+<hr><p class="small">Two calls had long second gaps. Both also had close comparisons with a long gap. B’s first click could have arrived before a hypothetical third click halfway through the opening rhythm. B’s second click came too late. One day gives no estimate of variation across dates.</p>
+</div></div>
+<div class="panel block-gap" id="inspect">
+<div class="flex"><h3>Inspect the actual comparisons</h3>
+<div id="sample" class="segments" role="group" aria-label="Sample">
+<button data-key="main" aria-pressed="true">2014–16 · 102</button><button data-key="may" aria-pressed="false">May 2018 · 12</button></div></div>
+<div class="flex flexstart">
+<button type="button" class="link" data-case="1529">Clear continuation</button>
+<button type="button" class="link" data-case="3100">No next mark</button>
+<button type="button" class="link" data-case="411">Sixth click</button>
+<button type="button" class="link" data-case="70018">May outlier</button>
+</div>
+<div class="casebar">
+<div class="flex">
+<h3 id="caseTitle"></h3>
+<div class="flex flexstart">
+<button id="prev" type="button" aria-label="Previous comparison">←</button>
+<label class="sr" for="chooseCase">Choose comparison</label>
+<select id="chooseCase"></select>
+<button id="nextCase" type="button" aria-label="Next comparison">→</button>
+</div></div>
+</div>
+<div class="columns">
+<div>
+<div id="caseSub" class="small"></div>
+<div id="casePlot"></div>
+<div class="legend">
+<span><i class="dot warm"></i>Entry case</span><span><i class="dot"></i>Matched control</span><span>Shaded area counts toward the score</span>
+</div>
+<p class="note">Times are offsets from B’s first click or the same point in a control. The last C click is left of zero. The plotted wait is capped at +400 ms. “None” means there is no later mark in the annotated row.</p>
+</div>
+<div>
+<div class="grid3 pairMeasure" aria-live="polite">
+<div><span class="short">With B</span><span id="caseValue" class="measure"></span></div>
+<div><span class="short">Controls</span><span id="caseCtrl" class="measure"></span></div>
+<div><span class="short">Change</span><span id="caseDelta" class="measure"></span></div>
+</div>
+<div id="caseNote" class="box"></div>
+<p id="caseTiming" class="note"></p>
+<p class="note">Case scores are in ms. The case viewer keeps the original matches for both samples, independent of the May selector above.</p>
+</div>
+</div>
+<details><summary>See the last gap, remaining wait and score for every match</summary>
+<table id="caseTable">
+<thead><tr><th>Row</th><th>Prior gap</th><th>Wait</th><th>Score</th></tr></thead>
+<tbody></tbody></table>
+<p class="note">All times in ms. The prior gap is the last full interval before entry. Each earlier gap must match within a factor of 1.20. Controls can be earlier or later in the session and can be reused.</p></details>
+</div>
+<details><summary>Date breakdown and uncertainty</summary>
+<div class="split">
+<div><table id="dayTable"><thead><tr><th>Date</th><th>Group</th><th>Sets</th><th>Change, ms</th></tr></thead><tbody></tbody></table></div>
+<div><p>Of 3,933 S19A rows, 3,071 are on the selected instruments. Of 1,183 wearer starts, 107 qualify. Five lack a comparable wait. The other 102 span ten recording dates and nine groups that chain dates up to three days apart.</p>
+<p>Average the differences within each group, then average the groups equally. The score is 44.34 ms with entry and 44.86 ms in the comparison. The two-sided sign-flip tail is 0.789 under symmetric independent group differences. Omitting any group gives −1.63 to +1.02 ms. Giving each case equal weight yields +0.29 ms.</p>
+<p>Some whales recur. A second recorder or annotation of one encounter does not supply independent evidence. These are observational differences and the group interval is conditional on its assumptions.</p></div>
+</div>
+</details>
+</section>
+<section id="rule">
+<div class="eyebrow">03 &nbsp; / &nbsp; Falsification</div>
+<h2>Try a rule that must always hold.</h2>
+<p class="lede">Suppose a planned click too close to the cue cannot move. After a minimum reaction time, every pending click must either be stopped or incur a delay. A single confidently timed continuation can contradict an absolute rule if the source assignments are correct.</p>
+<div class="columns">
+<div class="panel">
+<div class="flex"><div><div class="short">Contradictions</div><div id="vetoNumber" class="big"></div></div>
+<div id="testKind" class="segments" role="group" aria-label="Rule">
+<button data-key="stop" aria-pressed="true">Always stop</button><button data-key="delay" aria-pressed="false">Always delay</button>
+</div></div>
+<div id="vetoText" aria-live="polite"></div>
+<div id="decisionDots" aria-label="Entry cases in recording order"></div>
+<div class="legend"><span><i class="dot"></i>Contradicts</span><span><i class="dot faint"></i>Unresolved</span><span>Dashed = screened out</span></div>
+<div id="gridExplain" class="box"></div>
+<p class="note">Each square is a matched case, identified by C’s file row. Select one or use the arrow keys to inspect its timing range. Amber means no later mark. Cases are correlated and a failed contradiction does not verify the rule.</p>
+</div>
+<div class="panel">
+<h3>Change the assumptions</h3>
+<div class="ctrl">
+<div class="range-label"><label for="reaction">Minimum time, r</label><output id="reactionV" for="reaction" class="rangeval">100 ms</output></div>
+<input type="range" min="0" max="200" value="100" step="1" id="reaction">
+<div class="ruler"><span>0</span><span>100</span><span>200 ms</span></div>
+</div>
+<div class="ctrl" id="deltaControl" hidden>
+<div class="range-label"><label for="delta">Required delay, D</label><output id="deltaV" for="delta" class="rangeval">100 ms</output></div>
+<input type="range" min="0" max="300" step="1" value="100" id="delta">
+<div class="ruler"><span>0</span><span>150</span><span>300 ms</span></div>
+</div>
+<label class="controlcheck"><input type="checkbox" id="echo"> Allow a missed direct arrival</label>
+<label class="controlcheck"><input type="checkbox" id="clean"> Screen mark conflicts and repeats</label>
+<label class="controlcheck"><input type="checkbox" id="apart"> Require distinct pulse spacing</label>
+<p class="note" id="lawDescription"></p>
+<button type="button" id="resetRule" class="block-gap">Reset timing assumptions</button>
+</div></div>
+<div class="hint block-gap"><span class="itemn" aria-hidden="true">!</span>
+<div><b>A stopped call can disappear from the data.</b> Of 41 direct-path examples with at least 100 ms to react, 38 had made only two clicks before the entry. A real stop could leave a fragment too short for the list. With one possible ending in the 102 cases, the model permits at most 1 stop in 42 actionable waits retained here. Just four missing stops could raise that ceiling above 10%.</div></div>
+<details><summary>Assumptions, sensitivity and the denominator</summary>
+<div class="split">
+<div><p>The arrival at the tag may differ from arrival at the ear. We assume a direct path at least 1,450 m/s, motion at most 15 m/s, up to 20 m from the tag to the hearing point and 10 m to the emission point, plus a 15 ms interval allowance and ±100 ppm for the clock. The optional surface path expands each interval using depth near the marks.</p>
+<p>Both the order after C’s last mark and the remaining time until C’s next must be secure. The first screen removes cases with close competing marks, similar trains or duplicate flags. The pulse-spacing screen requires a difference of at least 0.2 ms between the trains’ median inter-pulse spacings.</p></div>
+<div><p>A delay rule forbids a realized wait in [r, r + D). The entire permitted range of time must fall in that region to contradict it. With one common r anywhere in 0–200 ms, a mandatory delay greater than 81.74 ms conflicts with the direct model somewhere in these data. A 100 ms delay conflicts in at least three groups for every such r. A different r on every occasion weakens this result.</p>
+<p>For the stop ceiling, we assume no newly created clicks or restarts and correct assignment. A minimum reaction time of 100 ms on a recorder clock alone leaves 53 listed continuations out of 102. The direct calculation leaves 41. The two counts answer different questions.</p></div>
+</div></details>
+</section>
+<section id="update">
+<div class="eyebrow">04 &nbsp; / &nbsp; Two ongoing rhythms</div>
+<h2>Did the latest sound add information?</h2>
+<p class="lede">A partner clicks while C is waiting. Both forecasts know that happened. Only one knows exactly <em>when</em>. Let the forecast move toward the partner’s unexpected timing and check whether it predicts C’s next interval better.</p>
+<div class="columns">
+<div class="panel">
+<div class="flex"><h3>Error over 201 decisions</h3><span class="short">Lower is better</span></div>
+<p class="small">158 calls across ten date groups. Each forecast uses comparable histories from other groups. Timing is measured in ms.</p>
+<div class="ctrl">
+<div class="range-label"><label for="weight">How much of the surprise to copy</label><output id="weightV" for="weight" class="rangeval">50%</output></div>
+<input type="range" min="0" max="100" step="1" value="50" id="weight">
+<div class="ruler"><span>None</span><span>Half</span><span>All</span></div>
+</div>
+<div class="grid3 pairMeasure" aria-live="polite">
+<div><span class="short">Baseline</span><span id="errBase" class="measure"></span></div>
+<div><span class="short">Updated</span><span id="errNow" class="measure"></span></div>
+<div><span class="short">Saved</span><span id="errGain" class="measure"></span></div>
+</div>
+<div id="weightsPlot"></div>
+<p class="note">A 50% update adds half the difference between the observed and predicted partner timing. Even choosing the best common fraction with hindsight gave zero weight to that difference on these data.</p>
+</div>
+<div class="panel">
+<h3>A tempting false lead</h3>
+<p>When both prior rhythms were used to predict each other, adding the latest timing appeared to save 2.13 ms. Replacing the actual click with its expected time already saved 2.50 ms.</p>
+<table><thead><tr><th>Joint-history forecast</th><th>Error, ms</th></tr></thead><tbody>
+<tr><td>Starting estimate</td><td class="num">103.84</td></tr>
+<tr><td>With measured click</td><td class="num">101.70</td></tr>
+<tr><td>With predicted click</td><td class="num good">101.34</td></tr>
+</tbody></table>
+<p class="note">This is a different baseline from the slider. It already predicts less accurately than C’s own history. Shared rhythm can account for its apparent improvement.</p>
+<hr>
+<p class="small"><b>At the first interval</b> a separate 65-case test saved 3.50 ms on average, with a group interval of −2.32 to +9.31. Requiring enough advance notice for a 100 ms reaction reduced the gain to 0.44 ms.</p>
+</div></div>
+<div class="panel block-gap">
+<div class="flex"><h3>One exchange where there was time</h3><span class="short">2 March 2015 &nbsp; / &nbsp; B22 and C23</span></div>
+<p>Two repeating patterns of arrival across a stereo tag support these early assignments. B’s second and third clicks fall between C’s clicks. Both leave at least 173 ms under the depth and surface allowance.</p>
+<div id="stereoPlot"></div>
+<div class="split">
+<div><b>First gap</b><p class="small">C clicked after 350.8 ms. Its own prior timing predicted 344.5 ms. Updating from B moved the forecast to 325.3 ms, increasing error by 19.19 ms.</p></div>
+<div><b>Second gap</b><p class="small">C clicked after 325.7 ms. The baseline was 327.2 ms. The half update moved it to 331.5 ms, increasing error by 4.22 ms.</p></div>
+</div>
+<details><summary>Can two microphones still agree on the wrong role?</summary>
+<p>When templates are built only from earlier calls in this exchange, both channels favor the listed role on nine of ten marks. Again, B’s last mark is the exception. But even a strong winner is only as good as the alternatives offered.</p>
+<p>As a stress test we removed a previously available labeled role from the options. On 10 of 11 eligible openings, the two microphones still gave a strong, matching answer among the remaining alternatives. That would be the wrong assignment if the original label were correct. This stress test does not estimate a natural error rate.</p></details>
+<details><summary>What about the apparent missing beat?</summary>
+<p>Later in these same trains, repeating each final gap would put two clicks just 3.86 ms apart. Very little click-band energy appears there. The last mark credited to B resembles C in both frequency bands and lands only 0.66 ms before two repeats of C’s preceding gap.</p>
+<p>An ordinary ending fits these data. Only 8 of 59 similar C prefixes and 1 of 71 similar B prefixes continued within another 550 ms. We have no evidence the two avoided a collision intentionally. The released source labels are unchanged.</p>
+</details>
+</div>
+<details><summary>How the forecast works and what else we tested</summary>
+<p>At 150 ms after C’s second, third or fourth click, C must still be waiting and another click from B must have arrived after 35 ms. Use up to 21 comparable histories from outside the target date group for each role. These are retrospective forecasts. Other groups can be earlier or later dates. Forecast C’s next interval with its median, and the timing of B’s click from B’s own earlier gaps, restricted to the known window. The outcome and forecast are capped at 550 ms with a floor at 150. A missing next mark scores as 550. Average absolute errors within each group and give groups equal weight.</p>
+<p>The mean saving at half weight is −1.29 ms with a descriptive group interval of −3.98 to +1.41. It is negative on each single-group omission. This tests copying some fraction of the surprise in a fixed direction. It could miss context-specific or opposite changes.</p>
+<p>We also looked at later clicks, extra sixth clicks and received spectrum. None gave a stable response signal. The two largest apparent timing-path anomalies each contain an extra mark less than one sample interval from another. Merging tiny runs changes the main waiting difference from −0.52 to −0.53 ms.</p>
+</details>
+</section>
+<section id="array">
+<div class="eyebrow">05 &nbsp; / &nbsp; Six receivers</div>
+<h2>The order depends on where you listen.</h2>
+<p class="lede">In a Hawaiian survey recording, two candidate trains reached six hydrophones in different orders. Each bar compares the same two marked sounds at one receiver. Choose a receiver or switch the pair.</p>
+<div class="columns">
+<div class="panel">
+<div class="flex"><span class="short">NOAA &nbsp; 19 July 2017</span><span class="small">S08 · rows 417 and 418</span></div>
+<div id="arrayMode" class="segments block-gap" role="group" aria-label="Select marked pair">
+<button data-key="0" aria-pressed="true">417.2 and 418.1</button>
+<button data-key="1" aria-pressed="false">417.4 and 418.3</button>
+</div>
+<div class="ruler sensors-axis"><span>−25</span><span>0</span><span>+25 ms</span></div>
+<div id="sensorBars" role="group" aria-label="Choose a hydrophone"></div>
+<div class="legend" id="arrayLegend"><span><i class="dot"></i>417 arrives first</span><span><i class="dot warm"></i>418 arrives first</span></div>
+<div id="sensorInfo" class="box" aria-live="polite"></div>
+<p class="note">Signed time is the arrival of 417’s mark minus 418’s. “417.2” is the second marked click on row 417. These are simultaneous measurements of one event, with estimated peak assignments.</p>
+</div>
+<div class="panel charcoal">
+<div class="short" style="color:#a7ddd6">Why it matters</div>
+<h3 style="margin-top:16px">One recorder gives one perspective.</h3>
+<p>Even if the animals made the same sounds, a third animal elsewhere could receive a different order or overlap.</p>
+<hr>
+<p class="small" id="sensorCaveat"></p>
+<p class="small">These rows are automatic detections. The survey also reported rough-toothed dolphins. The example demonstrates a receiver-timing problem. It cannot establish the species of these sounds, who heard them, or any response.</p>
+</div></div>
+<details><summary>Could either of these two clicks have caused the other?</summary>
+<p>For the first pair, if 418.1 triggered 417.2, the shortest signed recorder gap leaves at most 1.64 ms under a direct-path model. The sensors disagree on the best earlier caller when offered 14 options. The six measured delays also limit the source geometry. Under one straight-array model, even an instantaneous reaction would require at least 32.91 m from hearing point to source in one direction, 51.79 m in the other, above the 20 m allowance. Loosening the geometry reopens both directions. An earlier click might still matter. The second pair has different timing limits.</p>
+<p>These figures assume direct propagation at 1,450–1,560 m/s, sensor motion up to 12 m/s, recipient motion up to 15 m/s, ±5 ms per recorded arrival, and ±100 ppm for the clock. The tighter geometry uses 5° bending, the stated length tolerances and 0.05 ms relative-lag error per pulse. These limits are sensitivity assumptions.</p>
+</details>
+</section>
+<section id="next">
+<div class="eyebrow">06 &nbsp; / &nbsp; A decisive observation</div>
+<h2>Record the listener as well as both callers.</h2>
+<p class="lede">The data challenge a universal stop. They leave room for subtler responses, or for changes in a small set of contexts. The first need is a new three-animal encounter where we can tell what reached C and when.</p>
+<div class="block-gap" id="design">
+<div class="split">
+<div class="panel">
+<div class="short">Try the next experiment &nbsp; / &nbsp; No outcome needed</div>
+<h3>Can the pair stand apart?</h3>
+<p>At C’s second click, could the overlap rule make a prediction unique to the pair? <b>None of the six usable Dominica exchanges</b> could do so at the planned settings. Each tied at least one rival.</p>
+<label class="note-heading" for="designSelect">Use a recording or a constructed case</label>
+<select id="designSelect"></select>
+<p class="small" id="designCaption"></p>
+<div id="screenInputs">
+<span></span><b>A</b><b>B</b>
+<span>Expected</span><input id="pa0" type="number" step="any" aria-label="Expected second A arrival, ms"><input type="number" id="pb0" step="any" aria-label="Expected second B arrival, ms">
+<span>Measured</span><input id="pa" type="number" max="0" step="any" aria-label="Measured second A arrival, ms"><input type="number" id="pb" max="0" step="any" aria-label="Measured second B arrival, ms">
+<label for="pbase">C alone</label><input id="pbase" type="number" min="0" max="1000" step="any"><button type="button" id="designReset">Restore</button>
+</div>
+<p class="note">All times are in milliseconds from C2. Enter each partner’s expected and recorded second click, then C’s prior forecast of the last click through +1 s. The actual ending is never used.</p>
+</div>
+<div class="panel">
+<div class="short">Nearest rival to the pair</div>
+<div class="big" id="nearestGap"></div>
+<table aria-label="Forecasts from earlier information"><thead><tr><th>Rule</th><th>Time, ms</th></tr></thead><tbody id="designRows"></tbody></table>
+<div id="designVerdict" class="box block-gap" role="status"></div>
+<p class="note">Fixed 150 ms windows and half weight. If C landed exactly at the joint forecast, a gap <b>over 10 ms</b> would leave it closer to that rule after a ±5 ms change to its last mark. We also stress the four partner times by ±5 ms each.</p>
+</div>
+</div>
+<details><summary>Which real exchanges were eligible?</summary>
+<p>Five close and seven offset starts had both second arrivals recorded by C2, all on 2 March 2015. Only two close pairs and four offset pairs had the required prior calls. Even allowing every overlap width and a weight anywhere from zero to one, the closest rival stays within 7.18 ms for C560 and 8.44 ms for C1175, the two close pairs.</p>
+<p>The same rival need not win every case. A different sample could reveal a population pattern. This check is a way to find informative cases, with no inference about what whales hear. The input stress test holds C’s forecast and the scoring limits fixed. It cannot cover every possible sound path or a wrong source assignment.</p></details>
+</div>
+<div class="split">
+<div class="panel"><h3>What to preserve</h3>
+<ol><li>Identify C before A and B begin. Retain the sound before, during and after their starts on synchronized independent channels.</li>
+<li>Resolve direct arrivals and echoes near C, with uncertainty for clock drift, source location and assignment.</li>
+<li>Keep incomplete one- and two-click attempts, ordinary endings and silences with known coverage.</li></ol></div>
+<div class="panel"><h3>What would change the verdict</h3>
+<ol><li>Hold out whole encounters and predict C from its own rhythm, activity, depth and both partners’ histories.</li>
+<li>Test what is gained by adding the new information from A, then B, then the interaction. A combined signal should outperform both separate contributions.</li>
+<li>Require the change to begin after receipt and to disappear for cues arriving too late. Repeat on independent dates.</li></ol></div>
+</div>
+<p class="note">Common causes can still mimic a response. These recordings do not establish intention, comprehension or a translation. All work here used existing observations and digital simulations.</p>
+</section>
+</main>
+<footer><div class="wrap">
+<div class="flex"><h3>Sources and verification</h3><a href="#start">Back to top ↑</a></div>
+<p class="small">Dominica Sperm Whale Project field teams and collaborating annotators, Project CETI and NOAA Pacific Islands Fisheries Science Center. These measurements overlap with earlier studies in <a href="https://github.com/DenisSergeevitch/whales2human">whales2human</a>. Distinct views of the same exchange are kept together. The labels “C”, “B” and “A” indicate local roles. They do not prove identity.</p>
+<div class="source small">
+<a href="https://doi.org/10.1080/09524622.2026.2684665">Assayag et al. · Retagged Dominica calls</a>
+<a href="https://doi.org/10.1038/s41467-024-47221-8">Sharma et al. · Dominica dialogues</a>
+<a href="https://doi.org/10.1242/jeb.246442">Jacobs et al. · Tag pressure and sound propagation</a>
+<a href="https://arxiv.org/abs/2512.02206">Paradise et al. · WhAM stereo recordings</a>
+<a href="https://doi.org/10.1038/s41598-025-97009-z">Gubnitsky et al. · May annotations</a>
+<a href="https://doi.org/10.25921/e12p-gj65">NOAA PIFSC · HICEAS 2017 array</a>
+</div>
+<hr>
+<p class="small">Exploratory analysis by @yes-i-like-pina-coladas with OpenAI Codex. The companion study includes the first plan, timing assumptions, full source credits, 270 derived tables, independent implementations and rerun instructions. This page uses embedded derived measurements only. No audio or external scripts are loaded.</p>
+<div class="flex flexstart block-gap"><button id="export" type="button">Save the 114 case summaries as CSV</button><span class="small" id="exportStatus" role="status"></span></div>
+</div></footer>
+<script>
+"use strict";
+const DATA={"opportunities":[["Reversed order \u00b7 synthetic",[-240,-180,-150,-270,500],"Constructed example. A was expected first, but B arrived first. No whale was observed in this test."],["C1175 \u00b7 Close starts",[-152.8318,-79.9698,-178.9126,-63.0908,545.8917],"2 March 2015. Starts 15.2 ms apart. No shared mark within 10 ms in the first two clicks of the three calls."],["C560 \u00b7 Close starts",[-293.4727,-244.3594,-499.2063,-230.019,667.125],"2 March 2015. Starts 121.1 ms apart. The first two clicks have a possible assignment conflict."],["C1171 \u00b7 Offset starts",[-289.6657,-165.7652,-271.1032,-184.4033,545.8917],"2 March 2015. Starts 163.0 ms apart. The first two clicks have a possible assignment conflict."],["C1168 \u00b7 Offset starts",[-648.6434,-462.477,-620.8191,-445.6222,545.8917],"2 March 2015. Starts 223.1 ms apart. No shared mark within 10 ms in the first two clicks of the three calls."],["C835 \u00b7 Offset starts",[-2303.1879,-1757.901,-2181.2909,-1741.6653,719.9167],"2 March 2015. Starts 240.2 ms apart. The first two clicks have a possible assignment conflict."],["C499 \u00b7 Offset starts",[-1049.7002,-845.9099,-998.4336,-818.1836,547.1917],"2 March 2015. Starts 249.1 ms apart. The first two clicks have a possible assignment conflict."]],"ending":{"a":26.0808,"b":16.879,"d":72.862,"k":0.7683913523347,"w":107.3823,"start":545.8917,"last":519.3666},"sets":[{"id":3246,"b":3247,"k":2,"u":190.8833,"tag":"106a","day":"2014-04-16","g":"106","r":[[3246,252.1167,72.4083,0],[3245,251.75,83.9417,1],[3249,258.2334,62.3083,0],[3244,289.9833,82.2334,1],[3243,296.4333,107.1167,1]],"d":-1.779175,"direct":[-161.92693135,36.49513655,101.35282378],"surface":[44.74742637,-170.17922117,308.0271815],"clean":1,"apart":1},{"id":3407,"b":3408,"k":4,"u":167.3333,"tag":"114b","day":"2014-04-24","g":"114","r":[[3407,219.7584,69.225,0],[3402,221.5334,61.3083,1],[3409,209.15,72.525,0],[3411,204.9167,63.6667,0],[3405,237.4834,46.45,1],[3403,243.35,58.7084,1]],"d":0.0,"direct":[-138.37928611,33.31215485,98.16920542],"surface":[313.21084129,-418.11137767,549.75933283],"clean":1,"apart":1},{"id":3413,"b":3414,"k":3,"u":111.8333,"tag":"114b","day":"2014-04-24","g":"114","r":[[3413,472.45,95.9833,0],[3402,472.4916,109.7001,1],[3409,475.9333,97.3167,1],[3407,471.975,107.9251,1],[3405,459.2333,125.6501,1],[3411,451.6333,93.0834,1]],"d":-8.65506,"direct":[-82.88483556,60.06777928,124.93018152],"surface":[341.47109072,-364.09340328,549.2861078],"clean":1,"apart":1},{"id":3415,"b":3416,"k":2,"u":271.6833,"tag":"114b","day":"2014-04-24","g":"114","r":[[3415,492.5167,189.425,0],[3421,490.925,187.9334,0],[3409,502.9334,204.25,1],[3405,504.9667,187.55,1],[3411,505.2167,179.95,1],[3402,505.8834,200.8083,1]],"d":-2.67334,"direct":[-242.71885216,153.50013605,218.38122662],"surface":[173.47206153,-262.25968603,634.57214032],"clean":1,"apart":1},{"id":3419,"b":3420,"k":2,"u":42.8277,"tag":"114b","day":"2014-04-24","g":"114","r":[[3419,500.7723,392.5306,0],[3409,502.9334,400,1],[3405,504.9667,400,1],[3411,505.2167,400,1],[3402,505.8834,400,1],[3413,507.5167,400,1]],"d":-7.4694,"direct":[-13.88613543,356.58542752,421.50713922],"surface":[386.19544991,-42.60694578,821.58872456],"clean":1,"apart":1},{"id":3421,"b":3422,"k":3,"u":70.4583,"tag":"114b","day":"2014-04-24","g":"114","r":[[3421,459.6167,108.4917,0],[3405,459.2333,167.0251,1],[3411,451.6333,134.4584,1],[3402,472.4916,151.0751,1],[3413,472.45,137.3583,1],[3409,475.9333,138.6917,1]],"d":-37.23002,"direct":[-41.51397264,72.57492857,137.43983248],"surface":[348.56717347,-317.26149656,527.5209786],"clean":1,"apart":1},{"id":3423,"b":3424,"k":2,"u":46.4197,"tag":"114b","day":"2014-04-24","g":"114","r":[[3423,485.7803,378.972,0],[3421,490.925,400,1],[3415,492.5167,400,1],[3409,502.9334,400,1],[3405,504.9667,400,1],[3411,505.2167,400,1]],"d":-21.028,"direct":[-17.47777626,343.02818324,407.94718322],"surface":[364.47098907,-38.24798178,789.89594856],"clean":1,"apart":1},{"id":79,"b":80,"k":2,"u":100.1667,"tag":"061b","day":"2015-03-02","g":"061","r":[[79,97.1333,3.05,0],[59,99.8583,0.6,1],[70,92.3583,5.1083,1],[81,92.0833,1.2917,0],[64,90.35,4.6833,1]],"d":0.0,"direct":[-71.2194021,-32.85622831,31.98758726],"surface":[172.80060717,-276.87623758,276.00759653],"clean":0,"apart":0},{"id":114,"b":115,"k":2,"u":325.7167,"tag":"061b","day":"2015-03-02","g":"061","r":[[114,364.7833,42.2249,0],[100,367.1583,0.575,1],[104,367.4083,18.7583,1],[102,361.45,6.3833,1],[113,383.525,32.9583,1],[108,399.3166,69.1583,1]],"d":0.0,"direct":[-296.74684936,6.31475459,71.16640514],"surface":[-262.57080297,-27.87402392,105.34245153],"clean":1,"apart":0},{"id":174,"b":175,"k":4,"u":163.7953,"tag":"061b","day":"2015-03-02","g":"061","r":[[174,183.2809,0.0501,0],[184,175.5164,45.236,0]],"d":0.0,"direct":[-134.84163988,-35.85582835,28.98738724],"surface":[185.89175506,-356.58922329,349.72078218],"clean":0,"apart":1},{"id":239,"b":240,"k":2,"u":200.3917,"tag":"061b","day":"2015-03-02","g":"061","r":[[239,225.8083,42.475,0],[238,227.8166,34.475,1],[243,232.7583,59.5666,0]],"d":0.0,"direct":[-171.4343806,6.56482958,71.41653015],"surface":[-75.28369089,-89.58586014,167.56721987],"clean":1,"apart":0},{"id":244,"b":245,"k":2,"u":150.3334,"tag":"061b","day":"2015-03-02","g":"061","r":[[244,213.0666,99.125,0],[239,225.8083,92.5333,1],[238,227.8166,84.5333,1],[243,232.7583,109.6249,1]],"d":-3.2083,"direct":[-121.38108593,63.20916515,128.07219572],"surface":[-1.57798143,-56.75652239,247.87530022],"clean":1,"apart":0},{"id":278,"b":279,"k":3,"u":182.125,"tag":"061b","day":"2015-03-02","g":"061","r":[[278,473.5916,23.2084,0],[276,476.625,53.3917,1],[270,482.7917,30.4917,1],[275,457.0417,18.35,1],[280,444.45,23.7,0]],"d":0.0,"direct":[-153.16950709,-12.69984395,52.1480033],"surface":[177.92660405,-343.7959551,383.24411444],"clean":1,"apart":1},{"id":307,"b":308,"k":2,"u":48.825,"tag":"061b","day":"2015-03-02","g":"061","r":[[307,446.975,388.1,0],[309,457.5584,368.7416,0],[317,423.275,355.3083,0],[304,489.7833,393.2992,1]],"d":15.6503,"direct":[-19.88283576,352.15527054,417.07609611],"surface":[138.39001992,194.29646779,575.34895179],"clean":0,"apart":0},{"id":309,"b":310,"k":2,"u":138.5416,"tag":"061b","day":"2015-03-02","g":"061","r":[[309,457.5584,279.025,0],[304,489.7833,303.5826,1],[317,423.275,265.5917,0]],"d":-5.56215,"direct":[-109.590465,243.09117695,307.99018752],"surface":[43.29193039,90.53226012,460.87258291],"clean":0,"apart":0},{"id":320,"b":321,"k":3,"u":74.6416,"tag":"061b","day":"2015-03-02","g":"061","r":[[320,402.8,117.35,0],[322,377.4167,48.05,0]],"d":17.35,"direct":[-45.69685436,81.43234283,146.2990184],"surface":[10.00753888,25.91881864,202.00341164],"clean":1,"apart":0},{"id":342,"b":343,"k":2,"u":37.3667,"tag":"061b","day":"2015-03-02","g":"061","r":[[342,399.1333,355.8583,0],[387,404.9666,326.225,0],[346,391.6333,328.2679,0],[332,384.6583,367.7916,1],[334,382.3166,332.0083,1],[338,420.8583,300.825,1]],"d":24.83474,"direct":[-8.42568147,319.91679438,384.83117162],"surface":[24.44175053,286.97281577,417.69860362],"clean":1,"apart":1},{"id":364,"b":365,"k":2,"u":108.8588,"tag":"061b","day":"2015-03-02","g":"061","r":[[364,361.2412,251.0329,0],[329,354.2084,257.8162,1],[366,373.7583,225.1829,0],[334,382.3166,260.5162,1],[359,340.2416,204.9662,1],[332,384.6583,296.2995,1]],"d":2.0767,"direct":[-79.91063298,215.10187588,279.99528803],"surface":[-42.35201928,177.57708025,317.55390173],"clean":1,"apart":1},{"id":366,"b":367,"k":2,"u":144.5417,"tag":"061b","day":"2015-03-02","g":"061","r":[[366,373.7583,189.5,0],[334,382.3166,224.8333,1],[332,384.6583,260.6166,1],[346,391.6333,221.0929,1],[329,354.2084,222.1333,1],[387,404.9666,219.05,0]],"d":-40.04522,"direct":[-115.58996505,153.57512855,218.45623413],"surface":[-77.67623971,115.74939004,256.36995946],"clean":1,"apart":1},{"id":411,"b":412,"k":2,"u":142.8583,"tag":"061b","day":"2015-03-02","g":"061","r":[[411,283.9417,146.5083,0],[423,254.2667,126.9833,0],[340,333.2667,199.675,1],[357,335.8,173.2417,1],[359,340.2416,170.9667,1]],"d":-21.208375,"direct":[-113.90673337,110.58772729,175.46023453],"surface":[-81.80785496,78.52242427,207.55911293],"clean":0,"apart":0},{"id":415,"b":416,"k":2,"u":93.9833,"tag":"061b","day":"2015-03-02","g":"061","r":[[415,246.3167,182.15,0],[423,254.2667,175.8583,0],[411,283.9417,195.3833,1]],"d":-3.4708,"direct":[-65.03662038,146.22586348,211.10549905],"surface":[-33.34828833,114.58660831,242.7938311],"clean":0,"apart":0},{"id":562,"b":563,"k":3,"u":110.7,"tag":"061b","day":"2015-03-02","g":"061","r":[[562,375.6417,69.5333,0],[560,381.4776,89.5167,1],[575,359.9583,70.6667,0],[545,359.7166,54.2334,1],[547,352.775,62.1416,1],[544,349.025,58.2083,1]],"d":0.0,"direct":[-81.75164888,33.62042402,98.47753626],"surface":[88.54647827,-136.70844907,268.7756634],"clean":0,"apart":1},{"id":570,"b":571,"k":2,"u":308.375,"tag":"061b","day":"2015-03-02","g":"061","r":[[570,359.725,31.225,0],[548,359.525,37.0084,1],[534,363.125,36.025,1],[574,368.225,27.625,0],[540,369.7916,25.6,1],[536,370.225,35.3833,1]],"d":0.0,"direct":[-279.40688335,-4.68404553,60.16540504],"surface":[-103.47192973,-180.61899916,236.10035867],"clean":1,"apart":1},{"id":604,"b":605,"k":2,"u":259.9334,"tag":"061b","day":"2015-03-02","g":"061","r":[[604,336.1666,55.1916,0],[528,336.1,71.7749,1],[530,338.1416,66.5166,1],[532,328.225,79.6583,1],[549,346.9,87.5499,1],[523,324.95,60.1749,1]],"d":0.0,"direct":[-230.97012703,19.28015805,84.13440194],"surface":[-13.76449253,-197.92547646,301.34003644],"clean":0,"apart":1},{"id":610,"b":611,"k":2,"u":57.5584,"tag":"061b","day":"2015-03-02","g":"061","r":[[610,278.0416,243.3416,0],[584,287.1766,222.6506,1],[598,288.3416,220.8083,1],[580,290.322,247.6446,1],[510,247.7417,171.9582,1],[602,314.825,232.7166,1]],"d":24.18594,"direct":[-28.61536251,207.41134493,272.30321882],"surface":[195.66063053,-17.017453,496.57921186],"clean":0,"apart":1},{"id":731,"b":732,"k":2,"u":112.675,"tag":"061b","day":"2015-03-02","g":"061","r":[[731,435.525,255.3333,0],[712,437.325,313.9,1],[716,416.9749,279.9917,1],[724,416.9416,257.4584,1],[715,411.5167,294.5583,1],[720,407.725,267.275,1]],"d":-27.30338,"direct":[-83.7264514,219.40184588,284.29611811],"surface":[58.05108615,77.78354324,426.07365566],"clean":1,"apart":0},{"id":784,"b":785,"k":2,"u":200.7083,"tag":"061b","day":"2015-03-02","g":"061","r":[[784,273.0917,57.0,0],[775,269.4166,67.3251,1],[783,265.875,52.6917,1],[777,256.9916,62.8751,1],[773,246.425,79.4,1]],"d":0.0,"direct":[-171.75094895,21.08837722,85.9429828],"surface":[-136.3684317,-14.29414002,121.32550005],"clean":1,"apart":0},{"id":860,"b":861,"k":2,"u":236.15,"tag":"061b","day":"2015-03-02","g":"061","r":[[860,320.95,38.5333,0],[858,352.8,69.35,1],[864,287.0167,26.7416,0]],"d":0.0,"direct":[-207.18910513,2.62352371,67.47443595],"surface":[-176.7120277,-27.85355372,97.95151337],"clean":0,"apart":1},{"id":878,"b":879,"k":2,"u":263.4333,"tag":"061b","day":"2015-03-02","g":"061","r":[[878,385.7667,125.0917,0],[881,366.5583,108.9251,0]],"d":16.1666,"direct":[-234.46967707,89.17326874,154.04149265],"surface":[-200.34002298,55.02749027,188.17114674],"clean":0,"apart":1},{"id":921,"b":922,"k":2,"u":116.9981,"tag":"061b","day":"2015-03-02","g":"061","r":[[921,300.8019,163.5327,0],[924,300.8333,173.3769,0],[937,294.5333,141.6436,0],[930,293.025,138.1269,0],[939,311.4166,172.3103,0],[936,286.1834,162.1935,0]],"d":6.00246,"direct":[-88.04911913,127.61042502,192.48633714],"surface":[-50.54334611,90.104652,229.99211016],"clean":1,"apart":0},{"id":924,"b":925,"k":3,"u":43.4917,"tag":"061b","day":"2015-03-02","g":"061","r":[[924,290.375,106.4083,0],[939,289.3084,105.4249,0],[936,279.1916,123.325,0],[932,275.475,105.2499,0],[937,258.6417,148.3333,0],[930,255.125,107.9166,0]],"d":-11.64164,"direct":[-14.55006903,70.49173689,135.35622412],"surface":[23.94067488,31.95579125,173.84696804],"clean":0,"apart":0},{"id":957,"b":958,"k":3,"u":168.4378,"tag":"061b","day":"2015-03-02","g":"061","r":[[957,406.4117,0.0251,0],[985,397.75,9.4705,0],[987,382.2166,26.0122,0],[967,380.575,4.3872,0],[964,378.2,14.5206,0],[961,373.825,28.3039,0]],"d":0.0,"direct":[-139.48367567,-35.88082585,28.96238474],"surface":[-53.20594873,-122.1585528,115.24011169],"clean":0,"apart":1},{"id":1011,"b":1012,"k":2,"u":190.85,"tag":"061b","day":"2015-03-02","g":"061","r":[[1011,429.25,196.2166,0],[1007,431.4417,228.2666,1],[1003,437.2877,235.0272,1],[1008,415.85,217.125,1],[1009,415.4084,202.15,1],[1005,449.4,231.275,1]],"d":-26.55216,"direct":[-161.89363468,160.29105696,225.17350585],"surface":[-1.5486185,-0.13523952,385.51852203],"clean":1,"apart":1},{"id":1161,"b":1162,"k":2,"u":96.7916,"tag":"061b","day":"2015-03-02","g":"061","r":[[1161,275.5084,149.7084,0],[1175,277.8167,147.9667,0],[1159,265.3333,157.5918,1],[1171,264.2501,161.6361,0],[1168,253.1619,158.0215,0]],"d":-6.595625,"direct":[-67.84463958,113.78750731,178.66065457],"surface":[-33.99103324,79.95149207,212.5142609],"clean":0,"apart":1},{"id":1188,"b":1189,"k":2,"u":118.975,"tag":"061b","day":"2015-03-02","g":"061","r":[[1188,229.725,116.3354,0],[1191,220.571,120.129,0],[1187,218.6416,125.1075,1],[1186,204.425,111.8666,1]],"d":-2.69896667,"direct":[-90.02582146,80.41784428,145.28431693],"surface":[90.24382522,-99.97909972,325.55396361],"clean":1,"apart":1},{"id":1236,"b":1237,"k":2,"u":192.875,"tag":"061b","day":"2015-03-02","g":"061","r":[[1236,450.425,231.2166,0],[1234,487.6334,245.6,1],[1250,408.1167,195.0083,0],[1232,511.0083,305.6167,1],[1245,388.025,112.2583,0]],"d":16.595775,"direct":[-163.9184322,195.28755731,260.1770062],"surface":[86.74582005,-54.86446827,510.84125845],"clean":1,"apart":1},{"id":1253,"b":1254,"k":2,"u":120.0293,"tag":"061b","day":"2015-03-02","g":"061","r":[[1253,554.6707,346.5898,0],[1251,527.1084,354.4873,1]],"d":-7.8975,"direct":[-91.08001604,310.64922114,375.56174468],"surface":[64.47311209,156.02845053,531.1148728],"clean":0,"apart":0},{"id":1298,"b":1299,"k":2,"u":143.8334,"tag":"078a","day":"2015-03-19","g":"078","r":[[1298,218.3666,57.1166,0],[1297,232.9667,91.0916,1],[1300,236.8084,112.5749,0]],"d":-6.28745,"direct":[-114.88173587,21.20496557,86.05959446],"surface":[-59.9628684,-33.69934717,140.97846193],"clean":0,"apart":1},{"id":1312,"b":1313,"k":3,"u":177.2333,"tag":"078a","day":"2015-03-19","g":"078","r":[[1312,403.2417,0.1,0],[1308,387.4333,9.0084,1],[1323,422.8334,16.4417,0],[1319,430.225,25.5667,0],[1317,434.15,17.5417,0],[1327,372.3167,21.8833,0]],"d":0.0,"direct":[-148.27829621,-35.80593334,29.03729223],"surface":[-99.22272009,-84.86150947,78.09286835],"clean":0,"apart":1},{"id":1341,"b":1342,"k":4,"u":64.925,"tag":"078a","day":"2015-03-19","g":"078","r":[[1341,156.9083,89.4604,0],[1373,160.7667,97.875,0],[1344,172.5083,78.25,0],[1356,157.7,86.8417,0],[1343,168.4083,95.6667,0]],"d":0.0,"direct":[-35.98122592,53.54553151,118.40662916],"surface":[-3.32391578,20.86578845,151.06393931],"clean":0,"apart":1},{"id":1366,"b":1367,"k":3,"u":80.15,"tag":"078a","day":"2015-03-19","g":"078","r":[[1366,248.2583,70.3333,0],[1348,239.7767,68.34,1],[1345,267.6083,81.1583,1],[1343,266.2583,88.2583,1],[1356,271.775,77.55,1],[1344,271.3917,92.3583,1]],"d":0.0,"direct":[-51.20470357,34.42034403,99.27761626],"surface":[-14.44417423,-2.34338326,136.0381456],"clean":0,"apart":1},{"id":1369,"b":1370,"k":4,"u":125.9833,"tag":"078a","day":"2015-03-19","g":"078","r":[[1369,153.6564,43.5167,0],[1348,148.49,21.5333,1],[1343,168.4083,34.6084,1],[1345,161.3083,25.3334,1],[1344,172.5083,17.1917,1]],"d":0.0,"direct":[-97.0334207,7.60642542,72.45833434],"surface":[-59.61396714,-29.81302814,109.87778789],"clean":0,"apart":0},{"id":1403,"b":1404,"k":4,"u":194.6167,"tag":"078a","day":"2015-03-19","g":"078","r":[[1403,207.325,37.0166,0],[1418,217.975,20.3583,0],[1406,211.3334,14.1166,0],[1407,219.9583,21.675,0],[1416,220.1917,4.2333,0],[1433,193.825,16.425,0]],"d":0.0,"direct":[-165.65995805,1.10697537,65.95758426],"surface":[-113.19064259,-51.36882582,118.42689972],"clean":1,"apart":0},{"id":1439,"b":1440,"k":3,"u":101.2667,"tag":"078a","day":"2015-03-19","g":"078","r":[[1439,476.3,69.95,0],[1403,455.375,106.0583,1],[1418,446.3,116.7083,1],[1407,443.925,118.6916,1],[1408,441.1417,122.4833,1],[1433,437.7833,92.5583,1]],"d":-12.7883,"direct":[-72.31929211,34.03708235,98.89427793],"surface":[-32.02029866,-6.2619111,139.19327138],"clean":1,"apart":1},{"id":1529,"b":1530,"k":2,"u":100.892,"tag":"085a","day":"2015-03-26","g":"085","r":[[1529,438.408,336.733,0],[1533,436.1,322.608,0],[1538,442.325,325.2414,0],[1534,431.367,320.883,0],[1526,446.217,339.775,1],[1531,448.517,331.55,0]],"d":8.72152,"direct":[-71.94462958,300.79340672,365.7039589],"surface":[-22.78390227,251.58244127,414.8646862],"clean":1,"apart":1},{"id":1534,"b":1535,"k":3,"u":161.558,"tag":"085a","day":"2015-03-26","g":"085","r":[[1534,421.775,57.3,0],[1533,423.5,45.367,1],[1538,426.1334,55.2003,0],[1531,432.442,49.717,1],[1527,434.058,51.384,1],[1526,440.667,40.392,1]],"d":0.0,"direct":[-132.60456359,21.38834723,86.2430128],"surface":[-81.88337677,-29.33283959,136.96419962],"clean":1,"apart":1},{"id":1552,"b":1553,"k":3,"u":172.0417,"tag":"085a","day":"2015-03-26","g":"085","r":[[1552,456.4833,43.4417,0],[1555,435.2416,39.9333,0],[1554,431.6916,50.025,0]],"d":0.0,"direct":[-143.08721532,7.53143292,72.38332683],"surface":[-88.32270709,-47.23307531,127.14783507],"clean":1,"apart":1},{"id":1557,"b":1558,"k":3,"u":102.0083,"tag":"085a","day":"2015-03-26","g":"085","r":[[1557,445.4083,101.3417,0],[1552,456.4833,113.4751,1],[1555,435.2416,109.9667,1],[1554,431.6916,120.0584,1]],"d":-13.15836667,"direct":[-73.06081796,65.4256435,130.28911741],"surface":[-17.30464274,9.6666371,186.04529263],"clean":1,"apart":1},{"id":1560,"b":1561,"k":2,"u":233.3904,"tag":"085a","day":"2015-03-26","g":"085","r":[[1560,448.9096,213.5358,0],[1559,453.8,203.4929,1],[1562,456.2667,186.1679,0]],"d":18.7054,"direct":[-204.42978106,177.60852521,242.49443795],"surface":[-150.21865095,123.41051515,296.70556806],"clean":1,"apart":1},{"id":1562,"b":1563,"k":3,"u":184.575,"tag":"085a","day":"2015-03-26","g":"085","r":[[1562,419.5583,27.4083,0],[1559,436.8833,47.1833,1]],"d":0.0,"direct":[-155.61926212,-8.5003639,56.34832333],"surface":[-101.80008876,-62.31953726,110.16749669],"clean":1,"apart":1},{"id":1656,"b":1657,"k":2,"u":86.75,"tag":"085a","day":"2015-03-26","g":"085","r":[[1656,243.25,164.7166,0],[1652,240.8083,158.0667,1],[1654,239.7083,176.75,1],[1659,250.1667,145.0333,0],[1666,256.2167,165.4333,0],[1663,225.9,143.875,0]],"d":6.88494,"direct":[-57.80404364,128.79420664,193.67035554],"surface":[-24.39237414,95.37935029,227.08202504],"clean":0,"apart":0},{"id":1659,"b":1660,"k":2,"u":218.4333,"tag":"085a","day":"2015-03-26","g":"085","r":[[1659,250.1667,13.35,0],[1666,256.2167,33.75,0],[1652,240.8083,26.3834,1],[1654,239.7083,45.0667,1],[1663,225.9,12.1917,0],[1658,223.4167,22.6667,1]],"d":0.0,"direct":[-189.47417662,-22.55725821,42.28861736],"surface":[-155.87324675,-56.15818808,75.88954724],"clean":1,"apart":0},{"id":1687,"b":1688,"k":3,"u":67.125,"tag":"085a","day":"2015-03-26","g":"085","r":[[1687,445.575,141.0584,0],[1685,446.9916,148.05,1],[1727,434.4666,148.6,0],[1723,432.8167,143.9916,0],[1730,429.6667,105.675,0],[1724,422.6833,88.4417,0]],"d":11.79508,"direct":[-38.18100594,105.13837223,170.00978948],"surface":[13.91677196,53.03259335,222.10756738],"clean":1,"apart":0},{"id":1689,"b":1690,"k":2,"u":145.8416,"tag":"085a","day":"2015-03-26","g":"085","r":[[1689,439.1584,263.8834,0],[1721,438.2084,273.1584,0],[1687,440.3,299.7334,1],[1701,441.2334,263.3084,0],[1685,441.7667,301.15,1],[1723,435.7333,286.9751,0]],"d":-20.98166,"direct":[-116.88973507,227.95109095,292.84707321],"surface":[-64.57202383,175.60467965,345.16478445],"clean":1,"apart":0},{"id":1691,"b":1692,"k":2,"u":258.675,"tag":"085a","day":"2015-03-26","g":"085","r":[[1691,434.725,153.2334,0],[1730,434.7083,170.9917,0],[1725,435.55,152.1,0],[1723,435.7333,174.1417,0],[1724,433.4525,164.0083,0],[1698,433.2,158.0,0]],"d":-10.61494,"direct":[-229.71185286,117.31215485,182.1860071],"surface":[-177.52127304,65.12157503,234.37658692],"clean":1,"apart":0},{"id":1695,"b":1696,"k":2,"u":186.3,"tag":"085a","day":"2015-03-26","g":"085","r":[[1695,442.9,245.875,0],[1685,441.7667,260.6916,1],[1701,441.2334,222.85,0],[1687,440.3,259.275,1],[1727,445.975,248.1666,0],[1728,446.7917,229.1583,0]],"d":1.8467,"direct":[-157.34408963,209.94449161,274.83687219],"surface":[-105.43416309,158.06250696,326.74679873],"clean":0,"apart":0},{"id":1701,"b":1702,"k":3,"u":37.6166,"tag":"085a","day":"2015-03-26","g":"085","r":[[1701,409.15,180.45,0],[1725,410.775,109.4584,0],[1728,415.4583,172.3584,0],[1698,416.675,170.1834,1],[1683,417.0584,178.775,1],[1721,419.0,170.8167,0]],"d":20.13162,"direct":[-8.67555649,144.52603346,209.40532903],"surface":[42.37801181,93.47575614,260.45889734],"clean":1,"apart":0},{"id":1710,"b":1711,"k":2,"u":78.9166,"tag":"085a","day":"2015-03-26","g":"085","r":[[1710,432.7834,335.6417,0],[1698,433.2,337.7584,1],[1724,433.4525,343.7667,0],[1714,431.4821,320.0417,0],[1730,434.7083,350.7501,0],[1691,434.725,332.9918,1]],"d":-1.42004,"direct":[-49.9714269,299.70221584,364.61254976],"surface":[-0.60387827,250.33621994,413.98009839],"clean":1,"apart":1},{"id":1712,"b":1713,"k":2,"u":77.3908,"tag":"085a","day":"2015-03-26","g":"085","r":[[1712,431.1092,342.2285,0],[1714,431.4821,321.5675,0],[1710,432.7834,337.1675,1],[1726,429.125,318.8342,0],[1698,433.2,339.2842,1],[1724,433.4525,345.2925,0]],"d":9.79932,"direct":[-48.44577946,306.28835723,371.2000085],"surface":[0.81922333,257.02037276,420.4650113],"clean":1,"apart":1},{"id":1764,"b":1765,"k":2,"u":74.95,"tag":"085a","day":"2015-03-26","g":"085","r":[[1764,132.95,64.6,0],[1762,123.2,62.6834,1],[1753,121.6083,46.875,1],[1748,117.0333,59.6,1],[1750,116.7333,51.9917,1],[1752,114.675,47.2666,1]],"d":0.0,"direct":[-46.00522352,28.6876173,93.54374288],"surface":[-3.53798156,-13.8056304,136.01098484],"clean":1,"apart":1},{"id":1778,"b":1779,"k":3,"u":160.025,"tag":"085a","day":"2015-03-26","g":"085","r":[[1778,404.2416,13.9913,0],[1775,398.0917,1.125,1],[1773,411.8417,1.8833,1],[1791,421.6333,42.5667,0],[1800,405.0416,47.2584,0],[1782,382.2333,21.1583,0]],"d":0.0,"direct":[-131.07171687,-21.91602234,42.9299815],"surface":[-84.23051037,-68.75722883,89.771188],"clean":1,"apart":0},{"id":1794,"b":1795,"k":2,"u":130.9,"tag":"085a","day":"2015-03-26","g":"085","r":[[1794,430.2,279.1334,0],[1791,432.2167,290.7333,1],[1796,433.5333,280.7834,0],[1793,433.85,247.188,1],[1798,426.2084,284.55,0],[1810,434.7667,246.3667,0]],"d":9.20912,"direct":[-101.94962908,243.19956611,308.09859836],"surface":[-52.63653682,193.85742896,357.41169062],"clean":1,"apart":0},{"id":1796,"b":1797,"k":2,"u":188.2667,"tag":"085a","day":"2015-03-26","g":"085","r":[[1796,433.5333,223.4167,0],[1793,433.85,189.8213,1],[1810,434.7667,189.0,0],[1791,432.2167,233.3666,1],[1800,439.6584,216.7749,0],[1798,426.2084,227.1833,0]],"d":12.18748,"direct":[-159.31059298,187.48843722,252.37632613],"surface":[-110.01535489,138.20100322,301.67156422],"clean":1,"apart":0},{"id":1798,"b":1799,"k":3,"u":82.9416,"tag":"085a","day":"2015-03-26","g":"085","r":[[1798,415.45,127.0084,0],[1773,411.8417,78.9667,1],[1791,421.6333,119.6501,1],[1778,404.2416,91.0747,1],[1800,405.0416,124.3418,0],[1807,426.7,70.9084,0]],"d":18.21002,"direct":[-53.99602444,91.08977709,155.95838434],"surface":[-4.99052275,42.08864628,204.96388603],"clean":1,"apart":0},{"id":1808,"b":1809,"k":2,"u":77.8,"tag":"085a","day":"2015-03-26","g":"085","r":[[1808,456.7,298.0417,0],[1804,459.2333,322.3,1],[1807,442.6167,348.9,1],[1800,439.6584,327.2416,1],[1810,434.7667,299.4667,0],[1793,433.85,300.288,1]],"d":-21.59756,"direct":[-48.85493855,262.10597547,327.00878938],"surface":[-5.29174222,218.64767112,370.57198571],"clean":0,"apart":0},{"id":1860,"b":1861,"k":3,"u":35.325,"tag":"085a","day":"2015-03-26","g":"085","r":[[1860,124.6834,74.2333,0],[1862,131.7833,75.275,0],[1859,128.1417,83.9166,1],[1857,130.2916,77.6084,1]],"d":0.0,"direct":[-6.38418562,38.31995407,103.1780063],"surface":[197.80004561,-165.92785676,307.36223754],"clean":1,"apart":0},{"id":1897,"b":1898,"k":2,"u":82.4583,"tag":"085a","day":"2015-03-26","g":"085","r":[[1897,434.1417,334.5417,0],[1899,433.3167,329.7083,0],[1914,431.6167,329.0917,0],[1906,429.3166,338.5584,0],[1894,427.3,328.8584,1],[1901,424.0833,336.2001,0]],"d":2.05832,"direct":[-53.51277276,298.60232583,363.51243975],"surface":[-6.08859802,251.13742139,410.93661449],"clean":1,"apart":0},{"id":1899,"b":1900,"k":2,"u":276.4833,"tag":"085a","day":"2015-03-26","g":"085","r":[[1899,433.3167,135.6833,0],[1914,431.6167,135.0667,0],[1906,429.3166,144.5334,0],[1894,427.3,134.8334,1],[1901,424.0833,142.1751,0],[1903,422.3583,155.3501,0]],"d":-6.70844,"direct":[-247.5183722,99.76380968,164.63415192],"surface":[-199.64456799,51.88782071,212.50795613],"clean":0,"apart":0},{"id":1906,"b":1907,"k":3,"u":103.1667,"tag":"085a","day":"2015-03-26","g":"085","r":[[1906,421.0167,104.7083,0],[1901,418.6584,109.0583,1],[1892,427.7834,81.5083,1],[1914,411.55,112.7916,0],[1894,411.3167,104.3583,1],[1903,431.8334,102.9666,1]],"d":-1.12666,"direct":[-74.21910213,68.79190687,133.65605411],"surface":[-23.5822574,18.13736521,184.29289884],"clean":0,"apart":0},{"id":1919,"b":1920,"k":2,"u":230.556,"tag":"085a","day":"2015-03-26","g":"085","r":[[1919,458.544,213.0713,0],[1923,449.7166,202.794,0]],"d":10.2773,"direct":[-201.59566448,177.14407166,242.02989149],"surface":[-149.93126398,125.50407047,293.69429198],"clean":1,"apart":0},{"id":1921,"b":1922,"k":2,"u":115.3444,"tag":"085a","day":"2015-03-26","g":"085","r":[[1921,447.9556,298.9746,0],[1923,449.7166,318.0056,0],[1919,458.544,328.2829,1]],"d":-24.16965,"direct":[-86.39558448,263.03878218,327.94178268],"surface":[-35.10244611,211.78941451,379.23492105],"clean":1,"apart":0},{"id":1934,"b":1935,"k":2,"u":340.1667,"tag":"085a","day":"2015-03-26","g":"085","r":[[1934,461.2333,88.0,0],[1928,460.8666,105.4167,1],[1929,448.8584,109.8666,1],[1926,445.5666,117.725,1],[1944,444.4667,76.2083,0],[1942,440.525,85.4083,0]],"d":-6.60166,"direct":[-311.1954045,52.08527753,116.94608311],"surface":[-247.59992165,-11.50260736,180.54156596],"clean":1,"apart":0},{"id":1972,"b":1973,"k":3,"u":186.0145,"tag":"090a","day":"2015-03-31","g":"090","r":[[1972,402.0145,18.2698,0],[1989,407.6166,37.3522,0],[1980,406.2916,8.4022,0],[1970,398.6833,8.8522,1],[1974,410.6334,8.9188,0],[1981,411.8166,21.9522,0]],"d":0.0,"direct":[-157.05861818,-17.63795014,47.20890939],"surface":[-118.56091627,-56.13565206,85.70661131],"clean":1,"apart":0},{"id":1984,"b":1985,"k":4,"u":175.65,"tag":"090a","day":"2015-03-31","g":"090","r":[[1984,215.2917,42.6,0],[1981,207.9667,19.1083,1],[1986,224.05,46.6,0],[1970,194.8667,3.7166,1],[1974,194.9333,22.0167,1],[1980,194.4167,17.7083,1]],"d":0.0,"direct":[-146.69515453,6.68981708,71.54154266],"surface":[-106.94312438,-33.06221306,111.2935728],"clean":1,"apart":0},{"id":1987,"b":1988,"k":3,"u":53.475,"tag":"090a","day":"2015-03-31","g":"090","r":[[1987,417.1,157.7916,0],[1986,430.2417,170.575,1],[1981,411.8166,154.4917,1],[1984,397.0916,161.8167,1],[1964,396.9442,120.1519,1],[1970,398.6833,141.3917,1]],"d":8.1062,"direct":[-24.5323708,121.86989907,186.74466297],"surface":[16.21195377,81.11876409,227.48898755],"clean":1,"apart":0},{"id":2076,"b":2077,"k":2,"u":97.5,"tag":"090a","day":"2015-03-31","g":"090","r":[[2076,95.4,0.05,0],[2078,94.7667,0.9916,0],[2080,90.5417,3.2083,0],[2082,87.6167,1.9083,0]],"d":0.0,"direct":[-68.55296874,-35.85592834,28.98728723],"surface":[192.41048111,-296.8193782,289.95073709],"clean":0,"apart":0},{"id":2137,"b":2138,"k":2,"u":54.0166,"tag":"090a","day":"2015-03-31","g":"090","r":[[2137,421.0834,352.25,0],[2141,413.325,339.9584,0]],"d":12.2916,"direct":[-25.07391665,316.30885518,381.22251075],"surface":[12.4606115,278.93925136,418.75703891],"clean":0,"apart":1},{"id":2146,"b":2147,"k":3,"u":77.0416,"tag":"090a","day":"2015-03-31","g":"090","r":[[2146,396.8,89.825,0],[2145,403.3416,94.5251,1],[2148,385.575,119.7168,0]],"d":-9.8584,"direct":[-48.09661438,53.91009505,118.77126563],"surface":[-16.85938622,22.6728669,150.00849379],"clean":0,"apart":1},{"id":2180,"b":2181,"k":2,"u":247.4167,"tag":"090a","day":"2015-03-31","g":"090","r":[[2180,301.9833,18.1167,0],[2177,313.6333,86.0833,1],[2176,322.35,57.4666,1]],"d":0.0,"direct":[-218.45467857,-17.79103483,47.05579408],"surface":[-185.20147935,-51.04423406,80.30899331],"clean":0,"apart":0},{"id":2199,"b":2200,"k":3,"u":96.2978,"tag":"090a","day":"2015-03-31","g":"090","r":[[2199,444.1136,122.7173,0],[2201,441.725,124.8772,0],[2195,428.96,113.8189,1],[2194,403.8,83.9522,1],[2189,400.55,55.6439,1],[2187,391.7334,63.7272,1]],"d":14.97808,"direct":[-67.35088895,86.79910615,151.66685519],"surface":[-15.22651858,34.63255112,203.79122556],"clean":0,"apart":1},{"id":2201,"b":2202,"k":4,"u":139.8417,"tag":"090a","day":"2015-03-31","g":"090","r":[[2201,221.175,60.725,0],[2195,210.1167,61.1404,1]],"d":0.0,"direct":[-110.890435,24.81300476,89.66835534],"surface":[-57.00137218,-29.10413761,143.55741816],"clean":0,"apart":1},{"id":2203,"b":2204,"k":2,"u":206.1333,"tag":"090a","day":"2015-03-31","g":"090","r":[[2203,445.5667,214.5917,0],[2195,445.6933,222.8267,1],[2193,448.5667,159.4584,1],[2197,448.6405,236.4882,1],[2194,437.575,197.6667,1],[2199,466.3886,237.9803,1]],"d":3.70764,"direct":[-177.1754065,178.66431963,243.55044355],"surface":[-121.81323856,123.20560649,298.91261149],"clean":0,"apart":1},{"id":2205,"b":2206,"k":2,"u":218.1116,"tag":"090a","day":"2015-03-31","g":"090","r":[[2205,423.0884,227.8134,0],[2189,410.1083,182.4384,1],[2194,437.575,185.6884,1],[2187,404.8,173.6218,1],[2195,445.6933,210.8484,1],[2185,401.05,175.3301,1]],"d":42.22798,"direct":[-189.15250879,191.88469759,256.77346585],"surface":[-132.55460573,135.2818819,313.37136891],"clean":0,"apart":1},{"id":2219,"b":2220,"k":2,"u":262.575,"tag":"090a","day":"2015-03-31","g":"090","r":[[2219,428.225,170.4916,0],[2223,430.4334,162.4083,0],[2222,419.9583,160.475,0],[2221,394.7833,177.1167,0]],"d":3.82493333,"direct":[-233.6114629,134.5686292,199.4459331],"surface":[-192.55948448,93.52380615,240.49791151],"clean":0,"apart":1},{"id":2225,"b":2226,"k":2,"u":47.1768,"tag":"090a","day":"2015-03-31","g":"090","r":[[2225,106.0232,49.9808,0],[2227,103.7265,48.823,0],[2229,90.625,43.8816,0]],"d":0.0,"direct":[-18.23480056,14.06987907,78.92308081],"surface":[240.06674255,-244.42193553,337.22462393],"clean":0,"apart":1},{"id":2270,"b":2271,"k":2,"u":35.4865,"tag":"090a","day":"2015-03-31","g":"090","r":[[2270,92.6135,64.5808,0],[2269,94.8203,71.0509,1],[2275,97.1158,59.1978,0],[2273,87.8822,58.4899,0]],"d":0.0,"direct":[-6.54566947,28.66841922,93.52454096],"surface":[224.92393383,-202.80118408,324.99414426],"clean":0,"apart":0},{"id":2836,"b":2837,"k":3,"u":79.2583,"tag":"097a","day":"2015-04-07","g":"097","r":[[2836,86.1083,0.0084,0],[2841,88.7916,1.6417,0]],"d":0.0,"direct":[-50.31309273,-35.89752418,28.94568307],"surface":[98.24256353,-184.45318044,177.50133933],"clean":0,"apart":0},{"id":2940,"b":2941,"k":2,"u":136.9198,"tag":"100b","day":"2015-04-10","g":"097","r":[[2940,214.8802,92.478,0],[2942,214.1667,100.2219,0],[2939,212.475,91.0719,1],[2944,209.9917,95.4719,0],[2943,220.175,94.7885,0],[2953,208.8083,87.1969,0]],"d":-0.04438,"direct":[-107.96882716,56.56282978,121.42453095],"surface":[92.79275595,-144.3742727,322.18611407],"clean":1,"apart":0},{"id":2946,"b":2947,"k":3,"u":142.4667,"tag":"100b","day":"2015-04-10","g":"097","r":[[2946,237.2166,6.9,0],[2943,231.7083,14.1083,1],[2942,237.1417,13.7416,1],[2939,227.9917,14.3333,1],[2944,232.3917,6.4999,1],[2953,224.1167,10.5833,0]],"d":0.0,"direct":[-113.51517252,-29.00661328,35.8379723],"surface":[116.53790299,-259.05968879,265.89104782],"clean":1,"apart":1},{"id":2948,"b":2949,"k":2,"u":131.1917,"tag":"100b","day":"2015-04-10","g":"097","r":[[2948,215.8083,100.675,0],[2940,214.8802,98.2061,1],[2942,214.1667,105.95,1],[2939,212.475,96.8,1],[2943,220.175,100.5166,1],[2946,221.6167,106.0249,1]],"d":-1.8233,"direct":[-102.24129991,64.75901016,129.62235074],"surface":[134.48876282,-172.15537387,366.35241347],"clean":0,"apart":0},{"id":2950,"b":2951,"k":2,"u":63.6333,"tag":"100b","day":"2015-04-10","g":"097","r":[[2950,216.3667,164.2334,0],[2948,215.8083,168.2334,1],[2940,214.8802,165.7645,1],[2942,214.1667,173.5084,1],[2943,220.175,168.075,1],[2939,212.475,164.3584,1]],"d":-3.75454,"direct":[-34.68965508,128.31105496,193.18710721],"surface":[210.15876522,-116.87675589,438.03552751],"clean":0,"apart":0},{"id":3010,"b":3011,"k":2,"u":210.5084,"tag":"100b","day":"2015-04-10","g":"097","r":[[3010,256.7916,34.687,0],[3012,256.35,47.4416,0],[3009,251.9583,49.4833,1],[3014,264.075,58.0249,0],[2985,249.2886,45.3469,1],[2993,248.2083,19.9,1]],"d":0.0,"direct":[-181.55006903,-1.2223917,63.62775128],"surface":[-150.88945808,-31.88300265,94.28836223],"clean":0,"apart":1},{"id":3090,"b":3091,"k":3,"u":77.5605,"tag":"100b","day":"2015-04-10","g":"097","r":[[3090,237.5139,71.958,0],[3085,229.1916,74.9562,1]],"d":0.0,"direct":[-48.6154625,36.04488157,100.90247875],"surface":[143.79334816,-156.50062322,293.3112894],"clean":1,"apart":0},{"id":3100,"b":3101,"k":4,"u":124.881,"tag":"103a","day":"2016-04-12","g":"103","r":[[3100,386.0366,null,0],[3099,422.2584,null,1],[3096,420.1001,283.5773,1]],"d":58.21135,"direct":[-95.93123092,null,null],"surface":[106.05733793,null,null],"clean":0,"apart":1},{"id":3133,"b":3134,"k":4,"u":123.7666,"tag":"103a","day":"2016-04-12","g":"103","r":[[3133,169.0084,50.9667,0],[3137,168.5417,54.4917,0],[3144,169.0917,48.3751,0],[3135,157.8833,50.2167,0]],"d":0.0,"direct":[-94.81694235,15.05568049,79.90907941],"surface":[91.91840557,-171.79714868,266.64442733],"clean":0,"apart":0},{"id":3135,"b":3136,"k":4,"u":133.9333,"tag":"103a","day":"2016-04-12","g":"103","r":[[3135,157.8833,40.05,0],[3137,168.5417,44.325,0],[3144,169.0917,38.2084,0]],"d":0.0,"direct":[-104.98262578,4.14007206,68.99128763],"surface":[88.60951074,-189.45206446,262.58342414],"clean":0,"apart":0},{"id":3141,"b":3142,"k":2,"u":102.6084,"tag":"103a","day":"2016-04-12","g":"103","r":[[3141,202.4916,81.3833,0],[3137,199.325,89.8249,1],[3133,199.0584,87.0582,1],[3144,207.2,75.3582,0],[3139,207.3083,70.8083,1],[3135,195.475,84.9,1]],"d":0.0,"direct":[-73.66085796,45.46923914,110.32872137],"surface":[140.55729114,-168.85511987,324.54687047],"clean":0,"apart":0},{"id":3191,"b":3192,"k":2,"u":47.9584,"tag":"103a","day":"2016-04-12","g":"103","r":[[3191,293.0416,255.6916,0],[3195,292.3833,242.9916,0],[3198,287.9916,240.4916,0],[3193,285.525,246.1916,0],[3200,276.35,223.3749,0],[3209,275.7994,222.8076,0]],"d":20.52014,"direct":[-19.01632241,219.76011005,284.65445395],"surface":[117.34214949,83.12236089,421.01292584],"clean":1,"apart":0},{"id":3193,"b":3194,"k":2,"u":164.475,"tag":"103a","day":"2016-04-12","g":"103","r":[[3193,285.525,129.675,0],[3198,287.9916,123.975,0],[3195,292.3833,126.475,0],[3200,276.35,106.8583,0],[3207,261.5416,135.675,0],[3212,253.7697,80.2083,0]],"d":11.07834,"direct":[-135.52127191,93.75611045,158.62525103],"surface":[7.5939664,-49.53640925,301.74048934],"clean":1,"apart":0},{"id":3195,"b":3196,"k":2,"u":205.4167,"tag":"103a","day":"2016-04-12","g":"103","r":[[3195,292.3833,85.5333,0],[3198,287.9916,83.0333,0],[3200,276.35,65.9166,0],[3207,261.5416,94.7333,0],[3208,335.05,121.8167,0],[3212,253.7697,39.2666,0]],"d":-4.36334,"direct":[-176.45887815,49.61882418,114.47913642],"surface":[-27.16255718,-99.83572243,263.77545739],"clean":1,"apart":0},{"id":3209,"b":3210,"k":2,"u":56.6006,"tag":"103a","day":"2016-04-12","g":"103","r":[[3209,275.7994,214.1654,0],[3200,276.35,214.7327,1],[3193,285.525,237.5494,1],[3198,287.9916,231.8494,1],[3207,261.5416,243.5494,1],[3195,292.3833,234.3494,1]],"d":-18.24066,"direct":[-27.65765828,178.23806226,243.12410091],"surface":[206.84965017,-56.72752894,477.63140936],"clean":1,"apart":1},{"id":3719,"b":3720,"k":2,"u":42.7334,"tag":"133a","day":"2016-05-12","g":"133","r":[[3719,94.2666,55.9666,0],[3709,92.7,49.075,1],[3711,99.2917,42.5499,1],[3723,99.8167,56.0749,0],[3722,99.95,57.2051,0],[3705,88.8583,44.9916,1]],"d":0.0,"direct":[-13.79184486,20.05508055,84.90947945],"surface":[166.18787097,-160.05656594,264.88919528],"clean":0,"apart":1},{"id":30002,"b":30003,"k":2,"u":160.109946,"tag":"sw140a_Coda_2","day":"2018-05-20","g":"May","r":[[30002,486.53333,303.540054,0],[30007,484.76667,271.123387,0],[30004,490.60564,277.040054,0],[30024,491.43333,319.040054,0],[30011,478.13333,258.140054,0],[30026,476.86667,293.340054,0]],"d":19.8033334,"pre":[]},{"id":30024,"b":30025,"k":2,"u":307.733333,"tag":"sw140a_Coda_2","day":"2018-05-20","g":"May","r":[[30024,491.43333,171.416667,0],[30004,490.60564,129.416667,1],[30007,484.76667,123.5,1],[30011,478.13333,110.516667,1],[30026,476.86667,145.716667,0],[30009,472.51667,114.750001,1]],"d":46.6366666,"pre":[[30004,490.60564,129.416667,1],[30007,484.76667,123.5,1],[30011,478.13333,110.516667,1],[30009,472.51667,114.750001,1],[30013,466.83333,100.733333,1]],"best":[30004,490.60564,129.416667,1]},{"id":30026,"b":30027,"k":4,"u":123.216667,"tag":"sw140a_Coda_2","day":"2018-05-20","g":"May","r":[[30026,197.03333,104.033333,0],[30004,202.06667,94.649999,1],[30007,208.13333,77.483333,1],[30019,188.13333,80.316666,1],[30017,178.83333,76.416666,1],[30013,202.5,63.216667,1]],"d":4.033333,"pre":[[30004,202.06667,94.649999,1],[30007,208.13333,77.483333,1],[30019,188.13333,80.316666,1],[30017,178.83333,76.416666,1],[30013,202.5,63.216667,1]],"best":[30007,208.13333,77.483333,1]},{"id":40003,"b":40004,"k":4,"u":84.086022,"tag":"sw140a_Coda_3","day":"2018-05-20","g":"May","r":[[40003,131.1,42.797312,0],[40015,133.23333,48.863978,0],[40013,131.31667,47.830645,0]],"d":0.0,"pre":[]},{"id":40005,"b":40006,"k":4,"u":82.35,"tag":"sw140a_Coda_3","day":"2018-05-20","g":"May","r":[[40005,126.81667,47.583333,0],[40003,131.1,44.533334,1],[40015,133.23333,50.6,0],[40013,131.31667,49.566667,0]],"d":0.0,"pre":[[40003,131.1,44.533334,1]],"best":[40003,131.1,44.533334,1]},{"id":40007,"b":40008,"k":3,"u":56.744624,"tag":"sw140a_Coda_3","day":"2018-05-20","g":"May","r":[[40007,139.48333,70.555376,0],[40003,138.56667,74.355376,1],[40015,141.25,76.488709,0],[40013,145.21667,74.572042,0],[40005,139.26667,70.072043,1]],"d":0.0,"pre":[[40003,138.56667,74.355376,1],[40005,139.26667,70.072043,1]],"best":[40003,138.56667,74.355376,1]},{"id":50033,"b":50032,"k":4,"u":45.916667,"tag":"sw140b_Coda_11","day":"2018-05-20","g":"May","r":[[50033,200.48333,133.7,0],[50021,207.78333,136.25,1],[50019,192.6,138.816667,1],[50022,192.16667,116.283333,1],[50026,185.45,121.149999,1],[50002,184.43333,127.716666,1]],"d":5.656667,"pre":[[50021,207.78333,136.25,1],[50019,192.6,138.816667,1],[50022,192.16667,116.283333,1],[50026,185.45,121.149999,1],[50002,184.43333,127.716666,1]],"best":[50021,207.78333,136.25,1]},{"id":70018,"b":70017,"k":2,"u":96.883334,"tag":"sw140b_Coda_13","day":"2018-05-20","g":"May","r":[[70018,466.98333,334.2,0],[70006,465.72581,334.568279,1],[70019,469.16667,301.7,0],[70016,462.8,134.683332,1],[70008,460.78333,105.965322,1],[70002,475.41667,129.449999,1]],"d":132.9266136,"pre":[[70006,465.72581,334.568279,1],[70016,462.8,134.683332,1],[70008,460.78333,105.965322,1],[70002,475.41667,129.449999,1],[70012,456.46667,112.166666,1]],"best":[70006,465.72581,334.568279,1]},{"id":110013,"b":110014,"k":2,"u":102.95,"tag":"sw140b_Coda_25","day":"2018-05-20","g":"May","r":[[110013,263.66667,75.466666,0],[110036,269.95,72.566666,0],[110020,253.85,63.966667,0],[110029,250.0,71.339516,0],[110012,279.91667,76.883333,1],[110031,247.98387,76.082258,0]],"d":0.0,"pre":[[110012,279.91667,76.883333,1]],"best":[110012,279.91667,76.883333,1]},{"id":110041,"b":110040,"k":2,"u":126.757527,"tag":"sw140b_Coda_25","day":"2018-05-20","g":"May","r":[[110041,210.2,112.192473,0],[110051,210.75269,86.145699,0],[110045,213.95,84.042473,0],[110063,214.51613,39.996237,0],[110056,216.9,114.95914,0],[110039,228.21667,113.575806,1]],"d":6.4854838,"pre":[[110039,228.21667,113.575806,1],[110015,189.66667,21.492473,1],[110028,244.16667,57.925806,1],[110024,246.68333,41.70914,1],[110031,247.98387,52.274731,1]],"best":[110039,228.21667,113.575806,1]},{"id":110057,"b":110058,"k":3,"u":121.716667,"tag":"sw140b_Coda_25","day":"2018-05-20","g":"May","r":[[110057,192.88333,30.5,0],[110007,193.73333,35.2,1],[110009,184.56667,41.199999,1],[110010,188.85,46.866666,1],[110003,200.06667,55.516666,1],[110005,195.38333,45.416666,1]],"d":0.0,"pre":[[110007,193.73333,35.2,1],[110009,184.56667,41.199999,1],[110010,188.85,46.866666,1],[110003,200.06667,55.516666,1],[110005,195.38333,45.416666,1]],"best":[110007,193.73333,35.2,1]},{"id":110062,"b":110061,"k":2,"u":97.933333,"tag":"sw140b_Coda_25","day":"2018-05-20","g":"May","r":[[110062,430.33333,311.483334,0],[110071,437.3,310.416667,0],[110065,421.23333,302.400001,0],[110074,416.46667,124.866667,0],[110068,445.65,295.183334,0],[110077,412.61667,112.433333,0]],"d":82.4233336,"pre":[[110060,386.11667,111.233334,1],[110005,362.31667,97.45,1],[110003,362.26667,102.133334,1]]}],"inside":[[9,3,"061",179.184,121.4614,108.7383,174.025,16.65242082,81.50613912],[17,2,"061",327.4488,44.8417,53.2917,360.3667,279.58752731,344.49383789],[23,2,"061",327.2334,77.8083,69.3613,325.7333,211.99428663,276.88707721],[100,2,"061",367.0167,52.6917,52.9759,326.2917,237.66671939,302.56464497],[108,2,"061",391.7334,64.418,77.0702,394.875,294.51803426,359.42733123],[108,3,"061",194.4167,54.8075,84.7591,156.8084,66.08477758,130.94838334],[113,4,"061",172.425,60.05,55.1352,160.9084,64.94239182,129.80576908],[184,2,"061",385.0917,98.843,128.091,360.034,225.25896017,290.15440394],[184,3,"061",186.2417,64.0808,44.0421,175.5164,75.51853421,140.3840269],[190,4,"061",197.9583,78.3465,41.1031,190.7,76.43634243,141.3020187],[192,2,"061",452.6083,121.8486,83.7685,427.8,270.01488457,334.91928043],[194,2,"061",435.2416,80.5285,115.8668,451.175,334.70351571,399.62085059],[273,3,"061",237.4834,108.7001,132.0949,204.1417,59.52613345,124.38842734],[273,4,"061",223.0417,91.2167,78.8501,208.2167,81.08237782,145.9489834],[296,3,"061",290.3833,85.7989,78.2347,163.0667,41.35415065,106.21280978],[304,2,"061",472.4083,51.4313,53.7045,442.1242,354.74791127,419.66925543],[329,2,"061",327.2334,140.0791,127.7062,366.675,190.66731933,255.55584409],[342,4,"061",180.0667,112.966,84.3193,174.1417,25.2636597,90.11910041],[359,3,"061",186.5748,116.6637,112.6323,184.4584,31.88199786,96.73876238],[359,4,"061",169.0,101.9527,93.912,151.35,13.48643742,78.33952245],[368,4,"061",169.2333,103.1892,119.8537,154.8333,15.73301276,80.58654716],[387,2,"061",401.4598,95.3035,77.5888,363.5917,232.35545052,297.25231373],[415,2,"061",251.296,104.4275,105.9985,276.1333,135.78270779,200.66025453],[512,2,"061",250.0833,95.9231,94.2247,250.1417,118.29725634,183.17130563],[513,3,"061",158.944,37.1388,45.0277,151.4916,78.43544252,143.30151865],[523,2,"061",312.5417,63.7489,62.6056,320.1083,220.42784328,285.32232073],[530,3,"061",188.9084,55.635,60.3204,150.9417,59.39124694,124.25351385],[532,2,"061",315.25,103.4178,118.7964,339.5917,200.24436163,265.13480198],[534,2,"061",348.5,53.7709,72.6875,344.4,254.69411665,319.59544805],[560,3,"061",186.2417,45.7396,52.7999,200.2167,118.55573049,183.42983148],[564,3,"061",189.65,130.1566,136.7555,184.525,18.45704036,83.31111961],[572,4,"061",172.425,128.0867,130.5334,158.575,-5.42067187,59.42863136],[584,3,"061",290.1667,67.0664,88.1493,154.5436,51.56252981,116.42323082],[586,3,"061",277.125,90.196,108.4719,151.475,25.36694937,90.22241074],[592,2,"061",309.4667,104.3663,92.1097,229.8666,89.58182788,154.45013352],[595,3,"061",189.3,87.3115,127.0198,165.8167,42.59142692,107.45033354],[613,4,"061",164.9334,103.439,119.0995,169.525,30.17346872,95.02989149],[717,4,"061",177.3667,85.3647,109.3469,161.8416,40.56332973,105.42183068],[720,4,"061",177.3667,64.622,72.269,158.1917,57.65442062,122.51634014],[721,4,"061",173.675,59.3416,95.6311,160.0333,64.77570849,129.63905241],[724,3,"061",181.1833,78.0405,102.0262,158.475,44.52053401,109.37982648],[724,4,"061",174.6917,70.9426,95.1663,173.6,66.74121194,131.604949],[747,4,"061",174.6917,40.2715,49.5922,171.1416,94.95109095,159.82047055],[750,2,"061",400.55,96.0831,105.3354,374.95,242.93309275,307.83207171],[750,3,"061",186.2417,63.6062,42.2529,155.0917,55.57042902,120.43193169],[773,3,"061",172.5083,107.7581,84.7072,176.1584,32.48753731,97.34442294],[775,3,"061",183.472,53.0917,46.9241,151.5833,62.57582848,127.43873237],[777,3,"061",172.5083,99.2833,84.7,173.7667,38.57002906,103.42813131],[780,3,"061",170.0213,79.077,56.9918,163.45,48.4586402,113.31872037],[783,3,"061",177.9667,72.35,71.0982,163.9917,55.7266134,120.58814732],[789,2,"061",316.825,109.7056,116.6172,337.2377,191.60342572,256.49213772],[791,2,"061",316.825,43.7888,53.2549,343.7667,264.04198186,328.94518302],[791,3,"061",189.65,82.3187,105.2118,160.9333,42.70081598,107.55974448],[799,2,"061",401.4598,46.8663,56.3159,374.825,292.01998406,356.92878138],[801,2,"061",393.4417,90.1577,92.6518,367.9334,241.84200186,306.74076258],[809,2,"061",422.3416,44.9869,62.8242,405.925,324.99608645,389.91147965],[811,2,"061",404.2416,140.0632,138.2375,409.7583,233.76220984,298.65935444],[813,2,"061",428.96,35.6914,44.5196,397.4833,325.84980108,390.76536504],[855,4,"061",172.2417,44.1689,63.9305,156.9666,76.88049801,141.74626313],[860,2,"061",312.5417,116.6854,117.0006,274.6833,122.07617844,186.9509836],[864,2,"061",288.45,100.4998,98.8934,262.8916,126.4696391,191.34532303],[875,3,"061",175.096,82.9762,107.7735,169.825,50.93419264,115.79476798],[930,2,"061",288.45,80.8219,97.5974,255.125,138.37974809,203.25781428],[932,2,"061",288.0917,138.9717,133.5379,275.475,100.58372769,165.45423393],[936,2,"061",288.45,53.4871,77.5258,279.1916,189.77600846,254.66435494],[936,3,"061",282.7417,63.5809,74.1292,166.8167,67.31955411,132.18340684],[949,2,"061",367.0167,139.8377,123.6017,316.0333,140.27205886,205.15050355],[961,2,"061",382.2333,117.3766,140.4353,373.825,220.51683438,285.41132963],[964,2,"061",414.25,68.9738,53.9765,378.2,273.28935713,338.19440794],[967,2,"061",410.4243,61.6854,74.7049,380.575,282.95179088,347.85877438],[967,3,"061",180.7666,45.2336,72.9884,172.825,91.67271879,156.54144265],[995,2,"061",385.575,139.7999,132.7215,342.5,166.77390867,231.65765427],[997,2,"061",327.2334,61.4032,78.2895,401.9833,304.64012205,369.55144365],[1005,2,"061",425.375,85.8169,110.8099,422.125,300.36854921,365.2790164],[1007,2,"061",419.6193,94.0752,132.0263,419.1166,289.10297577,354.01118962],[1007,3,"061",202.5917,75.4977,71.078,175.8,64.38634743,129.24961346],[1168,2,"061",255.8553,106.952,87.8882,254.8131,111.94039202,176.81316982],[1171,2,"061",268.5333,56.6794,54.6534,258.4277,165.82220384,230.70575908],[1184,3,"061",156.2083,68.0946,67.0534,178.0917,74.08017804,138.94538304],[1246,4,"061",169.8667,64.9277,74.006,161.7333,60.88999706,125.75256376],[1264,2,"061",428.96,113.8105,112.6537,439.7,289.95099096,354.85937444],[1292,2,"078",359.9583,84.3394,112.4536,306.475,186.20746532,251.09509801],[1297,2,"078",245.425,77.7914,72.9889,234.925,121.21196487,186.08659716],[1319,2,"078",426.1334,130.8067,134.1733,430.225,263.48243782,328.38552705],[1319,3,"078",204.9667,51.4134,41.6935,202.8,115.46553951,180.3390224],[1358,3,"078",159.5916,99.6443,97.9809,155.15,19.59422664,84.44853336],[1369,2,"078",285.0417,78.5399,85.5122,226.302,111.84140192,176.71415992],[1382,3,"078",172.1083,36.9338,72.0939,172.4917,99.63842222,164.50873938],[1382,4,"078",164.9667,56.5536,43.5668,174.6917,82.22036403,147.08719722],[1387,2,"078",404.1417,131.0867,121.3983,374.3167,207.29975609,272.19160766],[1422,3,"078",184.6667,123.2975,119.4487,236.7417,77.52693337,142.39282778],[1422,4,"078",207.125,116.5362,98.0704,203.725,51.27415865,116.13480198],[1424,3,"078",173.5667,91.1856,80.4639,227.9917,100.88649741,165.75706421],[1444,3,"078",187.225,108.3214,79.0262,224.4417,80.20276579,145.06919542],[1444,4,"078",208.1583,89.731,89.8091,195.0583,69.41084498,134.27511601],[1445,4,"078",187.325,46.4706,47.2588,171.2667,88.87769829,153.74586309],[1546,2,"085",386.55,91.7069,84.682,429.5,301.85340072,366.76416492],[1549,2,"085",428.96,51.7124,63.0195,408.45,320.79600646,385.71055956],[1572,2,"085",420.725,87.5678,86.0231,411.5084,288.00228583,352.91027953],[1575,2,"085",423.8833,56.8049,79.2553,417.3334,324.58652741,389.50183869],[1652,3,"085",159.5916,106.6165,106.2863,157.8416,15.31405466,80.16750525],[1654,3,"085",161.3083,114.4182,104.5154,160.2167,9.88799726,74.74036254],[1654,4,"085",159.6917,105.4959,109.8432,161.9916,20.58412765,85.43863236],[1669,3,"085",295.9833,99.0697,99.6887,171.1166,36.13377269,100.99138764],[1669,4,"085",162.8,92.4419,111.0263,163.0084,34.65352071,99.51083959],[1698,4,"085",204.3917,132.9133,121.0118,193.875,25.04968109,89.90507901],[1705,3,"085",178.4833,139.2632,140.559,198.8417,23.6666194,88.52174068],[1705,4,"085",198.2,99.1795,122.2487,185.0417,49.94769129,114.80806931],[1707,3,"085",191.625,56.6579,70.3194,201.9084,109.33005306,174.20230873],[1715,4,"085",200.9821,138.3825,132.5726,201.475,27.18026804,92.03609211],[1717,4,"085",204.1333,109.2277,126.0613,203.1417,57.99868619,122.86067457],[1719,4,"085",204.3917,131.3949,136.7099,198.5167,31.20916515,96.06579508],[1755,2,"085",266.2583,43.7387,72.3932,279.0916,199.42344372,264.31371987],[1755,3,"085",172.5083,35.3037,57.049,161.95,90.72771329,155.59624813],[1768,4,"085",166.4833,117.6311,129.0345,159.3167,5.77550851,70.62705121],[1777,2,"085",406.2666,38.3862,46.1038,394.075,319.74731133,384.66165467],[1793,2,"085",420.6167,133.507,121.3962,378.088,208.650621,273.54274278],[1793,3,"085",172.825,87.2293,75.0854,195.8954,72.74931113,137.61424993],[1812,2,"085",343.7583,123.8994,133.9503,360.5666,200.7376123,265.62815132],[1812,3,"085",171.6666,97.8235,105.0322,189.65,55.91139492,120.7729658],[1827,4,"085",200.9821,68.1854,79.3248,208.7917,104.68631743,169.55764427],[1845,2,"085",423.8833,55.7081,56.09,421.05,329.39944612,394.31572007],[1853,2,"085",401.0,111.3525,115.5021,400.6667,253.37934813,318.28041654],[1891,2,"085",251.296,104.949,118.4316,244.1166,103.24776129,168.11880038],[1894,3,"085",178.4833,122.5746,113.1041,207.525,49.03598246,113.89617812],[1895,4,"085",195.0917,100.2806,127.9653,193.8917,57.69581648,122.55774428],[1904,4,"085",200.9821,51.7824,51.6974,192.6763,104.97388867,169.84527303],[1910,3,"085",191.3167,127.5,134.7489,196.5166,33.10377569,97.96078458],[1910,4,"085",198.7,88.9835,130.4085,196.4667,71.56652941,136.43123162],[1928,3,"085",212.6083,81.1715,75.386,207.1583,90.06827923,154.93668217],[1928,4,"085",213.475,36.7342,76.1132,210.8833,138.22576349,203.10379888],[1942,3,"085",199.7583,78.4154,71.4568,195.2584,80.92539352,145.7919677],[1942,4,"085",199.3833,87.0073,81.0897,176.2749,53.35275079,118.21380988],[1966,3,"090",175.1333,37.9602,43.7841,187.258,113.37694837,178.2500135],[1966,4,"090",184.2333,55.8164,62.1105,181.5173,89.78240782,154.65075358],[1982,4,"090",199.6083,107.3217,92.3111,204.3917,61.15437063,126.0169902],[1997,4,"090",197.9583,113.0975,123.9267,206.0916,57.07887817,121.94068257],[2005,2,"090",344.475,38.4933,55.6447,441.925,367.48543752,432.40932943],[2007,2,"090",379.95,55.2412,48.2412,426.5954,335.41114495,400.32862136],[2011,2,"090",379.0167,48.8319,52.5257,386.1704,301.39884618,366.30951945],[2011,3,"090",178.3,72.97,60.482,180.7666,71.87989807,136.74466297],[2032,2,"090",425.575,105.4269,72.9565,416.375,275.01108495,339.91648015],[2032,3,"090",207.8,86.2887,83.3125,178.375,56.17116895,121.03279178],[2034,2,"090",430.95,48.4953,58.8656,437.2666,352.82650341,417.74746325],[2038,2,"090",423.1916,115.3543,121.0636,411.7416,260.45174089,325.35422392],[2038,3,"090",208.9666,119.5339,103.1976,152.5417,-2.90142379,61.94838334],[2040,3,"090",209.975,111.6542,77.1913,162.7917,15.22646342,80.07989649],[2040,4,"090",178.425,144.4115,137.8039,175.1666,-5.15389855,59.69545805],[2044,3,"090",207.2834,39.9394,42.9965,187.225,111.36494957,176.23761226],[2044,4,"090",189.6166,53.0457,51.9811,177.6,88.63592247,153.50403891],[2046,3,"090",208.9666,121.7424,121.1046,174.15,16.49643642,81.35012351],[2046,4,"090",181.3583,146.8678,134.427,190.825,8.04688137,72.89887839],[2139,3,"090",184.675,90.075,117.8262,206.4083,80.41574449,145.28221672],[2178,3,"090",186.525,81.1554,87.6988,184.2333,67.1616699,132.02549105],[2180,4,"090",160.7584,69.7042,58.2769,165.5083,59.8885972,124.7509636],[2245,3,"090",193.675,146.181,135.7972,190.7178,8.62642342,73.47853636],[2250,3,"090",211.3583,97.6038,104.7643,175.2227,41.70521554,106.5639449],[2250,4,"090",195.1583,111.1788,107.7539,187.0545,39.96218984,104.82057056],[2584,2,"090",423.65,105.3306,117.4839,448.0916,306.82080398,371.73256176],[2586,3,"090",215.575,58.4628,61.7346,177.875,83.49433663,148.36142464],[2586,4,"090",192.0084,73.7857,51.1879,202.8166,93.11207486,157.98108661],[2588,2,"090",428.1667,47.9023,67.0646,436.175,352.32795327,417.24881338],[2981,3,"097",186.525,56.1968,121.1561,186.5748,94.45904016,159.32832133],[2982,3,"097",173.7667,87.9978,89.4293,172.9393,49.02708335,113.88727723],[2985,3,"097",170.816,85.7058,83.078,167.6712,46.05128093,110.91087959],[2988,2,"097",251.296,50.1579,46.9388,249.6834,163.5996261,228.48273678],[2988,3,"097",158.6015,108.2799,76.6289,150.875,6.68491757,71.53664217],[2993,2,"097",253.944,45.968,48.8339,230.4084,148.51603446,213.39612811],[2998,2,"097",241.1,92.072,114.7117,240.675,112.68221784,177.55514402],[3006,2,"097",244.1166,83.9297,64.6966,249.7833,129.93109295,194.80746925],[3085,3,"097",165.4333,84.9259,94.6273,152.5167,31.67811825,96.53484199],[3088,4,"097",167.5583,65.6601,69.5035,152.4188,50.84410165,115.70465897],[3111,3,"103",204.8,79.0537,67.1152,468.8833,353.88469759,418.80586909],[3123,3,"103",170.325,64.4666,61.9759,305.425,205.02838322,269.91978048],[3123,4,"103",171.2667,56.4622,57.3664,305.0667,212.67371869,277.56664517],[3125,3,"103",175.2917,129.2514,86.0743,296.1583,130.98428763,195.86087459],[3125,4,"103",175.0,106.2176,123.5264,298.8417,156.69891617,221.58064657],[3128,2,"103",276.8,117.6097,38.4086,283.3667,129.83450261,194.71085959],[3129,3,"103",170.325,111.5853,122.39,302.9,155.3896471,220.27111561],[3129,4,"103",170.925,120.432,116.8792,308.025,151.66831923,216.54904341],[3144,4,"103",158.5166,83.8751,105.2626,172.1417,52.35185088,117.21270977],[3193,4,"103",170.925,146.2156,108.8958,295.9334,113.79690637,178.67005551],[3198,2,"103",279.1916,37.9515,52.7276,288.45,214.56752931,279.46083459],[3198,3,"103",163.8084,47.6697,50.3598,286.1834,202.58392767,267.47483599],[3207,3,"103",174.025,59.9173,45.8075,260.35,164.50673539,229.3900275],[3207,4,"103",170.775,136.4473,49.2839,306.7834,134.41314475,199.29041754],[3215,2,"103",274.3085,55.7917,52.3436,264.0,172.28155791,237.16640514],[3215,3,"103",172.5083,90.4334,90.1165,268.9917,142.63452261,207.51343985],[3215,4,"103",170.775,134.4,38.8902,276.4083,106.08817724,170.95978448],[3216,3,"103",167.7417,110.125,96.9427,281.5667,135.5186342,200.39612811],[3216,4,"103",170.775,124.6333,117.6888,283.3916,122.83650241,187.71145965],[3219,2,"103",276.8,47.1917,53.1029,267.4917,184.37204886,249.25931443],[3219,3,"103",179.184,69.8333,78.0248,282.2,176.43954211,241.32522102],[3219,4,"103",170.775,98.675,53.6881,288.4583,153.85840022,218.73956246],[3249,3,"106",167.6712,88.3592,95.3891,254.875,130.59322674,195.46973548],[3250,3,"106",166.5334,86.8073,113.7659,273.25,150.51813425,215.39862836],[3459,3,"115",164.6416,40.453,41.783,550.0,null,null],[3510,3,"119",176.225,132.6347,114.9359,550.0,null,null],[3515,3,"119",200.1917,57.6584,48.0785,157.1166,63.54233183,128.40542904],[3897,4,"133",161.9916,99.016,93.1845,154.104,19.17656841,84.03079158],[3900,2,"133",271.775,63.759,63.2042,267.415,167.72971309,232.61364987]],"trio":{"intervaldirect":[27.17856821,92.03439194],"onsetdirect":[342.07297876,406.99178768],"intervalsurface":[-2.31771442,121.54927831],"onsetsurface":[312.57669614,436.64223702],"A":[-115.4,98.9041],"B":[-100.2,214.7259],"C":[0.0,277.8167]},"cases23":{"1":[96.4,350.825,344.4583,325.2708,-19.1875],"2":[77.8083,325.7333,327.2334,331.4569,-4.2235]},"sensors":[[-22.28,-21.47,-20.75,9.27,10.06,10.97],[-14.29,-13.5,-12.69,17.31,18.09,18.9]],"days":[["2014-04-16","106",1,-1.779175],["2014-04-24","114",6,-12.84263667],["2015-03-02","061",30,-1.11072006],["2015-03-19","078",7,-2.72510714],["2015-03-26","085",28,0.83742298],["2015-03-31","090",14,5.37700238],["2015-04-07","097",1,0.0],["2015-04-10","097",6,-0.93703667],["2016-04-12","103",8,8.40072875],["2016-05-12","133",1,0.0]]};
+const el=id=>document.getElementById(id),
+ put=(id,t)=>{el(id).textContent=t},
+ html=(id,s)=>{el(id).innerHTML=s},
+ primary=DATA.sets.filter(i=>i.g!=='May'), may=DATA.sets.filter(i=>i.g==='May'),
+ num=(v,n=2)=>Number(v).toFixed(n).replace('-','−'),
+ sign=(v,n=2)=>(v>.5*10**(-n)?'+':'')+num(Math.abs(v)<.5*10**(-n)?0:v,n),
+ ms=(v,n=2)=>num(v,n)+' ms',
+ mean=xs=>xs.reduce((a,b)=>a+b,0)/xs.length,
+ score=y=>Math.max(0,Math.min(400,y??400)-100),
+ clip=(v,l,h)=>Math.max(l,Math.min(v,h)),
+ keyval=(id,k)=>document.querySelectorAll('#'+id+' button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.key===String(k)))),
+ modes=(id,fn)=>document.querySelectorAll('#'+id+' button').forEach(b=>b.addEventListener('click',()=>{keyval(id,b.dataset.key);fn(b.dataset.key)})),
+ describeDate=s=>new Date(s+'T12:00:00Z').toLocaleDateString('en-GB',{year:'numeric',month:'short',day:'numeric',timeZone:'UTC'}),
+ ink='#102f3c',sea='#006b68',warm='#aa451f',blue='#365b9d',axis='#cbd7d7',soft='#e1f1ec',
+ label=(x,y,v,cls='',a='middle')=>'<text x="'+x+'" y="'+y+'" text-anchor="'+a+'" class="'+cls+'">'+v+'</text>',
+ line=(x,y,u,v,col=axis,width=1,dash='')=>'<line x1="'+x+'" y1="'+y+'" x2="'+u+'" y2="'+v+'" stroke="'+col+'" stroke-width="'+width+'" '+(dash?'stroke-dasharray="'+dash+'"':'')+'/>',
+ rect=(x,y,w,h,col,rx=0)=>'<rect x="'+x+'" y="'+y+'" width="'+Math.max(0,w)+'" height="'+h+'" rx="'+rx+'" fill="'+col+'"/>',
+ dot=(x,y,c,r=5)=>'<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="'+c+'"/>',
+ tick=(x,y,c)=>line(x,y-10,x,y+10,c,3)+dot(x,y,c,4),
+ bracket=(x,y,u,col)=>line(x,y,u,y,col,1.3)+line(x,y-4,x,y+4,col,1.3)+line(u,y-4,u,y+4,col,1.3),
+ diagram=(id,height,desc,draw)=>{
+    const w=Math.max(230,el(id).clientWidth);
+    html(id,'<svg aria-label="'+desc+'" class="diagram" role="img" width="100%" viewBox="0 0 '+w+' '+height+'"><title>'+desc+'</title>'+draw(w,height)+'</svg>');
+ };
+function pairTest(){
+ const width=+el('pairWidth').value, k=+el('pairWeight').value, off=+el('pairMark').value;
+ const {a,b,d,start,last}=DATA.ending, q=Math.max(0,width-d), target=last+off;
+const drawn=[['Predicted',a,a+d],['Observed',0,d+a+b]];
+ diagram('overlapPlot',184,'Intervals starting at both second clicks. Expected overlap '+ms(q)+', measured overlap '+ms(Math.max(0,q-a-b))+'.',w=>{
+     const x=t=>24+t*(w-31)/320;
+     let svg='';
+     drawn.forEach(([title,u,v],i)=>{
+        const y=16+92*i,z=Math.max(u+width-v,0);
+        svg+=label(0,y,title,'heavy','start')+label(w-2,y,ms(z),'heavy','end');
+        for(const [role,t,dy] of [['A',u,23],['B',v,44]]){
+          const h=y+dy;
+          svg+=label(1,h+4,role,'','start')+line(23,h,w-3,h,axis,1)
+          +rect(x(t),h-6,x(t+width)-x(t),12,sea,1)
+          +rect(x(v),h-6,x(v+z)-x(v),12,warm)+line(x(t),h-8,x(t),h+8,ink,2);
+        }
+        if(z>0) svg+=rect(x(v),y+29,x(v+z)-x(v),9,'#e6bca7');
+     });
+     return svg;
+ });
+ const A=Math.min(q,a)*k,B=Math.min(q,b)*k,J=Math.min(q,a+b)*k;
+ const x=[0,A,B,A+B,J].map(v=>start-v), errors=x.map(v=>Math.abs(v-target)), best=Math.min(...errors.slice(0,4)), margin=best-errors[4];
+ const names=['C alone','A only','B only','A + B separately','Joint overlap'];
+ put('pairWidthV',ms(width,2));put('pairWeightV',num(k*100,2)+'%');put('pairMarkV',sign(off,1)+' ms');
+ html('pairRows',x.map((v,i)=>'<tr><td>'+names[i]+'</td><td class="num">'+num(v)+'</td><td class="num">'+(errors[i]<=Math.min(...errors)+1e-8?'<b class="good">'+num(errors[i])+'</b>':num(errors[i]))+'</td></tr>').join(''));
+ let text;
+ if(Math.abs(margin)<1e-7&&Math.abs(A+B-J)<1e-7)text='Joint and additive predictions tie for best.';
+ else if(Math.abs(margin)<1e-7)text='The joint rule ties its best rival.';
+ else if(margin>0)text='Joint wins by '+(margin<.005?'under 0.01 ms':ms(margin))+'.';
+ else text='A rival wins by '+(-margin<.005?'under 0.01 ms':ms(-margin))+'.';
+ html('pairResult','<b>'+text+'</b> Target '+ms(target)+'. '+(margin>1e-7?'This is one previously seen outcome. Change the mark to test the fit.':Math.abs(A+B-J)<1e-7?'The separate changes add up to the full change.':'The new combination adds no accuracy at these settings.'));
+}
+for(const key of ['pairWidth','pairWeight','pairMark'])el(key).addEventListener('input',pairTest);
+for(const key of ['tunedPair','plannedPair']) el(key).onclick=()=>{
+ const {k,w}=DATA.ending,fit=key==='tunedPair';
+ el('pairWidth').value=fit?w:150;el('pairWeight').value=fit?k:.5;el('pairMark').value=0;
+ pairTest();
+};
+pairTest();
+
+const templates=DATA.opportunities, keys=['pa0','pb0','pa','pb','pbase'];
+html('designSelect',templates.map(([name,times],i)=>'<option value="'+i+'">'+name+'</option>').join(''));
+function designLoad(){
+ const [name,values,explanation]=templates[+el('designSelect').value];
+ keys.forEach((id,j)=>el(id).value=values[j]);
+ put('designCaption',explanation);screenPair();
+}
+function screenPair(){
+ const [a0,b0,a,b,m]=keys.map(id=>el(id).valueAsNumber);
+ const original=templates[+el('designSelect').value];
+ if(keys.some(id=>!Number.isFinite(el(id).valueAsNumber)||!el(id).validity.valid||Math.abs(el(id).valueAsNumber)>1e5)){
+   put('designCaption','Edited example. Check the times below.');
+   put('nearestGap','');html('designRows','');
+   put('designVerdict','Enter five numbers. Measured partner times must be zero or earlier. C’s forecast must be from 0 to 1,000 ms. Use times within 100 seconds of the decision.');
+   return;
+ }
+ const custom=keys.some((id,i)=>Math.abs(el(id).valueAsNumber-original[1][i])>1e-8);
+ put('designCaption',custom?'Edited example. These values are hypothetical.':original[2]);
+ const overlap=(x,y)=>Math.max(0,150-Math.abs(x-y)),d=overlap(a0,b0);
+ const A=.5*(overlap(a,b0)-d),B=.5*(overlap(a0,b)-d),J=.5*(overlap(a,b)-d);
+ const vals=[0,A,B,A+B,J].map(v=>m+v),floor=Math.max(0,136+Math.max(a,b));
+ const fitted=vals.map(x=>clip(x,floor,1000)),diff=fitted.slice(0,4).map(x=>Math.abs(x-fitted[4])),D=Math.min(...diff);
+ const radius=[0,10,10,20,10],free=vals.map((x,i)=>x-radius[i]>=floor&&x+radius[i]<=1000);
+ const lower=Math.max(0,Math.min(...diff.map((x,i)=>x-(free[i]&&free[4]?(i===3?20:10):radius[i]+10))));
+ const names=['C alone','A only','B only','A + B separately','Joint overlap'];
+ put('nearestGap',ms(D));
+ html('designRows',names.map((name,i)=>'<tr><td>'+name+(i<4&&diff[i]<=D+1e-8?' <small>· closest</small>':'')+'</td><td class="num">'+ms(fitted[i]).replace(' ms','')+'</td></tr>').join(''));
+ const claim=D<1e-8?'No unique forecast.':D<=10+1e-8?'The closest rival is within 10 ms.':lower>10+1e-8?'The forecasts stay separated.':'The forecasts differ at these times.';
+ const detail=D<1e-8?'At least one other rule gives exactly this answer.':('Allowing for input uncertainty, the guaranteed gap is at least '+ms(lower)+'.');
+ html('designVerdict','<b>'+claim+'</b> '+detail+' This checks the design only.');
+}
+el('designSelect').addEventListener('change',designLoad);
+for(const key of keys)el(key).addEventListener('input',screenPair);
+el('designReset').onclick=designLoad;
+designLoad();
+
+let trioMode='interval',selected=1529,ruleMode='stop',square=1529,arrayMode=0,sensor=0;
+function trio(){
+ const t=DATA.trio,iv=trioMode==='interval',e=el('trioEcho').checked,r=+el('trioR').value,
+ [lo,hi]=t[trioMode+(e?'surface':'direct')],last=t.B[iv?1:0],end=t.C[1];
+ put('trioV',r+' ms');
+ put('trioQuestion',iv?'Can C use both first intervals?':'Can C use both starts?');
+ put('trioRange',num(lo,2)+' to '+ms(hi,2));
+ html('trioExplain',iv?'<b>At the tag, 63.09 ms remained.</b> B’s second click arrived 214.73 ms after C started. C’s second click came at 277.82 ms.':'<b>At the tag, 378.02 ms remained.</b> B began 100.2 ms before C’s first click. Here the cue could already affect the choice to start.');
+ let answer=hi<r?'Too little time.':lo>=r?'Enough time in this model.':'Order or timing uncertain.';
+ const detail=hi<r?'Even the upper end of the range is below the assumed minimum.':lo>=r?'Timing alone allows a response. The recording cannot tell whether C changed its plan.':'Some allowed paths leave enough time. Other paths do not.';
+ html('trioResult','<div class="box '+(lo>=r?'':'warn')+'"><b>'+answer+'</b> '+detail+'</div>');
+ diagram('trioPlot',222,'Timing at the recorder. A first at minus 115.4 ms, B first at minus 100.2 ms, C first at zero. Second clicks at 98.9, 214.7 and 277.8 ms.',(w,h)=>{
+   const l=41,R=w-25,x=u=>l+(u+158)/496*(R-l),rows=['A','B','C'];let s='';
+   s+=rect(x(last),24,x(end)-x(last),163,'#e1f1ec',3);
+   for(const v of [-100,0,100,200,300]){
+      s+=line(x(v),23,x(v),188,v===0?'#88a4a8':axis,1,v===0?'':'3 4')+label(x(v),206,num(v,0),'ticks');
+   }
+   s+=label(w-1,206,'ms','ticks','end');
+   s+=line(x(last),20,x(last),191,warm,1.3,'4 3')+line(x(end),20,x(end),191,sea,1.3,'4 3');
+   rows.forEach((role,i)=>{
+      const y=49+i*59,c=i===2?sea:ink,a=x(t[role][0]),b=x(t[role][1]);
+      s+=label(3,y+4,role,'heavy '+(i===2?'on':''),'start')+line(26,y,w-5,y)+line(a,y,b,y,c,2.2);
+      t[role].forEach((v,j)=>{
+        const chosen=i===1&&j===(iv?1:0),color=chosen?warm:c;
+        s+=tick(x(v),y,color);
+        const txt=role+(j+1)+' · '+num(v,j===0&&i===2?0:1);
+        s+=label(clip(x(v),65,w-39),y-17,txt,'ticks heavy '+(chosen?'hot':i===2?'on':''));
+      });
+   });
+   return s;
+ });
+}
+function mainPlot(){
+ const rows=[['Main comparison',102,-.51618434,-5.02446859,3.99209991],['Pace, depth and activity',72,-1.33572871,-4.48950546,1.81804804],['Assignment screen',57,-2.04463866,-6.47303214,2.38375481]];
+ diagram('mainPlot',227,'Mean waiting difference and 95 percent group intervals. Main minus 0.52 ms, interval minus 5.02 to plus 3.99. Additional matching minus 1.34. Assignment screen minus 2.04.',(w,h)=>{
+  const x=v=>18+(v+10)/34*(w-38);
+  let s='';
+  for(const z of [-10,0,10,20]){
+    s+=line(x(z),34,x(z),192,z===20?warm:z===0?ink:axis,1.2,z===20?'3 3':'');
+    s+=label(x(z),211,sign(z,0),z===20?'hot':'');
+  }
+  s+=label(w-1,211,'ms','ticks','end');
+  rows.forEach(([title,n,m,l,r],i)=>{
+    const y=47+i*66;
+    s+=rect(0,y-37,w,21,'#fffefa');
+    s+=label(1,y-22,title+' · '+n,'heavy smalltext','start')+label(w-1,y-22,sign(m)+' ms','on heavy','end');
+    s+=bracket(x(l),y,x(r),sea)+dot(x(m),y,sea,6);
+    s+=label(x(l)-7,y+4,num(l,2),'ticks','end')+label(x(r)+7,y+4,sign(r),'ticks','start');
+  });
+  return s;
+ });
+}
+function mayResults(){
+ const k=el('mayMatch').value,values=[];
+ for(const a of may){
+    if(k==='omit_both'&&[70018,110062].includes(a.id))continue;
+    const matches=k==='one'?a.r.slice(1,2):k==='earlier_one'?(a.best?[a.best]:[]):k==='earlier'?a.pre:a.r.slice(1);
+    if(matches.length)values.push(score(a.r[0][2])-mean(matches.map(y=>score(y[2]))));
+ }
+ put('mayMean',sign(mean(values))+' ms');
+ put('mayExplain',values.length+' matched cases on one date. '+values.filter(n=>n>1e-8).length+' longer, '+values.filter(n=>n< -1e-8).length+' shorter and '+values.filter(n=>Math.abs(n)<1e-8).length+' tied. '+(k==='earlier_one'?'Search the original five or fewer for the nearest earlier first gap.':k==='earlier'?'Find up to five earlier controls from all eligible calls before applying the cap.':k==='omit_both'?'C70018 and C110062 are left out.':'Controls can be recorded before or after a case.'));
+}
+const NOTES={
+ 1529:'This next click leaves time for a response even allowing a surface return. The controls also leave long waits. A continuation with time to respond can look ordinary.',
+ 3100:'The only case with no listed successor. C3099, an earlier four-click call, has previous gaps matching these to within 4.20 ms. An ordinary ending is possible.',
+ 411:'The sixth click looks credible. The first comparison, C423, already had two other rows under way. Removing busy openings still leaves C340 and C357, both ending at five.',
+ 70018:'Three of the five controls have a short second gap. B1 could be early enough to matter, while B2 is at least 276 ms too late for the short beat. The long alternative C70006 tracks the next three times within 6.78 ms.',
+ 110062:'Two of five controls have a short second gap. B2 is at least 90 ms too late for the short beat. The presumed wearer’s third click is clipped.',
+ 2836:'The first click of B2837 is only 8.4 microseconds from C’s fourth mark. That is about one sample. Treat this attribution with caution.',
+ 3246:'A near-coincidence between rows could be an internal pulse in a click. Assigning this third mark to another row would create a spurious stop on a one-case date.',
+ 3415:'A later gap of just 3.9 microseconds is shorter than one sample. Treating the pair as one mark removes the apparent extra click. The original annotation is shown here.',
+ 1695:'A later gap of just 6.1 microseconds is shorter than one sample. Merging this tiny run removes one of the largest deviations over the rest of the call.'
+};
+function choose(id){
+ selected=Number(id);const a=DATA.sets.find(v=>v.id===selected),set=a.g==='May'?may:primary;
+ keyval('sample',a.g==='May'?'may':'main');
+ html('chooseCase',set.map((x,i)=>'<option value="'+x.id+'">'+(i+1)+' / '+set.length+' · C'+x.id+'</option>').join(''));
+ el('chooseCase').value=a.id;
+ put('caseTitle','C'+a.id+' with B'+a.b);
+ put('caseSub',describeDate(a.day)+' · '+a.tag+' · B started '+ms(a.u,1)+' after C click '+a.k+'.');
+ const value=score(a.r[0][2]),ctrl=mean(a.r.slice(1).map(r=>score(r[2])));
+ put('caseValue',num(value));put('caseCtrl',num(ctrl));put('caseDelta',sign(a.d));
+ put('caseNote',NOTES[a.id]||(a.r[0][2]<=100?'The listed next mark arrived by +100 ms, before the scoring window. Its waiting score is zero.':a.r[0][2]>=400?'The annotated wait runs to the end of the scoring window. The maximum score is 300 ms.':'The score is the remaining wait after +100 ms, capped at 300 ms. A difference in this case need not indicate a response.'));
+ put('caseTiming',a.g==='May'?'These cases share a single day. File keys combine the workbook index and the row number.':a.direct[1]===null?'A missing continuation has no measurable post-cue time.':'Direct timing range from B to the next click is '+num(a.direct[1],1)+' to '+ms(a.direct[2],1)+'. '+(a.direct[1]<0?'A negative lower limit means actual order is uncertain.':'The interval includes the tag and propagation uncertainties.'));
+ el('caseTable').tBodies[0].innerHTML=a.r.map(([id,gap,wait,prior],i)=>'<tr><td>C'+id+(i?(prior?' · earlier':' · later'):' · case')+'</td><td class="num">'+num(gap)+'</td><td class="num">'+(wait===null?'None':wait===400?'≥400':num(wait))+'</td><td class="num">'+num(score(wait))+'</td></tr>').join('');
+ const H=a.r.length*36+74;
+ diagram('casePlot',H,'Remaining waits and scores for case '+a.id+'. The data table follows the graph.',(w,h)=>{
+   const left=w<380?56:72, right=w-47, start=-Math.ceil(a.u/50)*50, x=v=>left+(v-start)/(400-start)*(right-left), bottom=H-35;
+   let s=rect(x(100),28,x(400)-x(100),bottom-27,soft,2);
+   const ticks=[0,100,400];
+   if(w>390)ticks.splice(2,0,200,300);
+   for(const z of ticks){
+     s+=line(x(z),26,x(z),bottom,z===0?ink:'#a7c7c3',1,z===0?'':'3 3')+label(x(z),h-15,sign(z,0),'ticks');
+   }
+   s+=label(left-6,13,'C row','ticks','end')+label(x(0),13,'Entry','ticks heavy')+label(w-2,13,'Score','ticks heavy','end')+label(w-2,h-15,'ms','ticks','end');
+   a.r.forEach(([id,gap,wait],i)=>{
+      const y=i*36+42,c=i===0?warm:sea,v=wait??400;
+      s+=label(left-7,y+4,id,'ticks heavy '+(i===0?'hot':''),'end')+line(x(-a.u),y,x(v),y,c,1.8);
+      s+=line(x(-a.u),y-6,x(-a.u),y+6,c,2);
+      if(v>100)s+=line(x(100),y,x(v),y,c,6);
+      if(wait===null)s+=label(x(400)-2,y-8,'None','ticks hot','end');
+      else if(wait===400)s+=label(x(400),y+3,'›','heavy');
+      else s+=dot(x(v),y,c,4.4);
+      s+=label(w-1,y+4,num(score(wait),1),'ticks '+(i===0?'hot':'on'),'end');
+   });
+   return s;
+ });
+}
+function moveCase(j){
+ const arr=may.some(a=>a.id===selected)?may:primary,idx=arr.findIndex(a=>a.id===selected);
+ choose(arr[(idx+j+arr.length)%arr.length].id);
+}
+function world(){
+ const r=+el('reaction').value,d=ruleMode==='stop'?Infinity:+el('delta').value,path=el('echo').checked?'surface':'direct',clean=el('clean').checked,apart=el('apart').checked;
+ el('deltaControl').hidden=ruleMode==='stop';
+ put('reactionV',r+' ms');put('deltaV',el('delta').value+' ms');
+ const admitted=x=>(!clean||x.clean)&&(!apart||x.apart);
+ const contradiction=x=>{
+   const [before,lo,hi]=x[path];
+   return admitted(x)&&before!==null&&before<0&&lo!==null&&lo>=r&&hi<r+d;
+ };
+ const incl=primary.filter(admitted),v=incl.filter(contradiction),ng=new Set(v.map(x=>x.g)).size;
+ put('vetoNumber',v.length+' of '+incl.length);
+ put('vetoText',v.length?'The rule conflicts with '+v.length+' '+(v.length===1?'continuation':'continuations')+' in '+ng+' date '+(ng===1?'group.':'groups.'):'No sure counterexample under these assumptions. The rule is still unproven.');
+ put('lawDescription',d===Infinity?'Any secure continuation at least '+r+' ms after B contradicts a compulsory stop. A click already too near to change does not count.':'A continuation must fall entirely between '+r+' ms inclusive and '+(r+d)+' ms exclusive. A time range straddling a boundary is inconclusive.');
+ if(!primary.some(a=>a.id===square))square=1529;
+ const focused=document.activeElement?.dataset?.square;
+ html('decisionDots',primary.map(a=>{
+    const verdict=!admitted(a)?'Screened out':contradiction(a)?'Contradicts the rule':a[path][1]===null?'No next mark':'Unresolved';
+    return '<button type="button" class="'+(!admitted(a)?'omitted':contradiction(a)?'hit':a[path][1]===null?'missing':'')+(a.id===square?' selected':'')+'" tabindex="'+(a.id===square?0:-1)+'" data-square="'+a.id+'" title="C'+a.id+' · '+verdict+'" aria-label="C'+a.id+', '+verdict+'" aria-pressed="'+(a.id===square)+'">'+a.id+'</button>';
+ }).join(''));
+ if(focused)document.querySelector('[data-square="'+square+'"]')?.focus({preventScroll:true});
+ const a=primary.find(i=>i.id===square),[before,lo,hi]=a[path];
+ const issue=!admitted(a)?'Excluded by your assignment screen.':lo===null?'No subsequent mark is listed.':before==null||before>=0?'The cue may have reached C before the preceding click.':contradiction(a)?'This continuation contradicts the rule.':lo<r?'The next click may already be too close to change.':'The upper end of the range still allows the delay.';
+ html('gridExplain','<b>C'+a.id+' · B'+a.b+'</b> '+(lo===null?'':num(lo,1)+' to '+ms(hi,1)+' from cue to next click. ')+issue+' <button class="link" data-jump="'+a.id+'">Inspect this case ↑</button>');
+}
+function rhythm(){
+ const a=+el('weight').value/100;
+ function err(w){
+   const groups={};
+   for(const [id,k,g,m,x,h,y] of DATA.inside){
+     (groups[g]??=[]).push(Math.abs(clip(m+w*(x-h),150,550)-y));
+   }
+   return mean(Object.values(groups).map(mean));
+ }
+ const base=err(0),b=err(a);
+ put('weightV',Math.round(a*100)+'%');put('errBase',num(base));put('errNow',num(b));put('errGain',sign(base-b));
+ el('errGain').className='measure '+(b>base?'warntext':'good');
+ diagram('weightsPlot',168,'Average absolute error by fraction copied. Error is '+num(b)+' milliseconds at '+Math.round(100*a)+' percent.',(w,h)=>{
+   const left=35,x=u=>left+(w-left-16)*u,y=v=>138-(v-88.4)*41;
+   let s='';
+   for(const v of [89,90,91]){
+     s+=label(24,y(v)+4,num(v,0),'ticks','end')+line(left,y(v),w-14,y(v));
+   }
+   for(const f of [0,.25,.5,.75,1])s+=label(x(f),159,Math.round(100*f)+'%','ticks');
+   s+=line(left,y(base),w-14,y(base),sea,1,'4 3')+line(x(a),y(b),x(a),141,warm,1,'2 2');
+   const points=Array.from({length:101},(_,i)=>x(i/100)+','+y(err(i/100))).join(' ');
+   s+='<polyline points="'+points+'" stroke="'+ink+'" fill="none" stroke-width="2.5"/>';
+   s+=dot(x(0),y(base),sea,5)+dot(x(a),y(b),warm,5);
+   s+=label(24,16,'ms','ticks','end');
+   return s;
+ });
+}
+function stereo(){
+ const a=DATA.cases23['1'],b=DATA.cases23['2'];
+ diagram('stereoPlot',174,'B1 minus 238.4, C1 zero, B2 at 96.4, C2 at 350.8, B3 at 428.6 and C3 at 676.6 ms. B2 precedes C2 by 254.4 ms and B3 precedes C3 by 247.9 ms.',(w,h)=>{
+   const x=v=>44+(v+280)/1020*(w-65),left=28;
+   let s='';
+   const B=[-238.4,a[0],a[1]+b[0]], C=[0,a[1],a[1]+b[1]];
+   for(let j=1;j<=2;j++){
+     let A=x(B[j]),T=x(C[j]);
+     s+=rect(A,32,T-A,89,soft,2)+bracket(A,77,T,sea);
+     s+=label((A+T)*.5,70,num(C[j]-B[j],1)+(w>390?' ms':''),'on ticks heavy');
+   }
+   s+=label(2,42,'B','hot heavy','start')+label(2,119,'C','on heavy','start');
+   s+=line(left,38,w-9,38)+line(left,115,w-9,115);
+   B.forEach((v,i)=>{ s+=tick(x(v),38,warm)+label(x(v),20,'B'+(i+1),'hot heavy') });
+   C.forEach((v,i)=>{ s+=tick(x(v),115,sea)+label(x(v),140,'C'+(i+1),'on heavy')+label(x(v),155,num(v,i===0?0:1)+' ms','ticks') });
+   return s;
+ });
+}
+function receivers(){
+ const xs=DATA.sensors[arrayMode],x=xs[sensor],a=arrayMode===0?'417.2':'417.4',b=arrayMode===0?'418.1':'418.3';
+ const focus=document.activeElement?.dataset?.phone;
+ html('sensorBars',xs.map((v,i)=>'<button data-phone="'+i+'" aria-pressed="'+(i===sensor)+'" aria-label="Receiver '+i+', '+num(v)+' ms"><span class="mono">'+i+'</span><span><i style="left:'+(v<0?50+v*2:50)+'%;width:'+Math.abs(v*2)+'%;background:'+(v<0?sea:warm)+'"></i></span><span class="mono">'+sign(v)+' ms</span></button>').join(''));
+ if(focus!=null)document.querySelector('[data-phone="'+focus+'"]')?.focus({preventScroll:true});
+ html('sensorInfo','<b>Receiver '+sensor+'</b> · '+(x<0?a:b)+' arrives <b>'+ms(Math.abs(x))+'</b> before '+(x<0?b:a)+'. The signed difference changes by '+ms(Math.max(...xs)-Math.min(...xs))+' across the array.');
+ put('sensorCaveat',arrayMode===0?'At all six receivers a waveform test preferred this pairing over exchanging the marks. One individual mark failed on receiver 1. A higher frequency band also failed a strict check.':'The second reversal is weaker. At receiver 2 a waveform comparison preferred exchanging these two marks. This reduces confidence in their attribution.');
+}
+function draw(){
+ trio();pairTest();mainPlot();choose(selected);rhythm();stereo();
+}
+el('decisionDots').addEventListener('click',e=>{const b=e.target.closest('button[data-square]');if(!b)return;square=+b.dataset.square;world()});
+el('decisionDots').addEventListener('keydown',e=>{
+ const k=e.key,cols=getComputedStyle(el('decisionDots')).gridTemplateColumns.split(' ').length;
+ const i=primary.findIndex(a=>a.id===square),j={ArrowRight:i+1,ArrowLeft:i-1,ArrowUp:i-cols,ArrowDown:i+cols,Home:0,End:primary.length-1}[k];
+ if(j===undefined)return;
+ e.preventDefault();square=primary[clip(j,0,primary.length-1)].id;world();
+ const b=el('decisionDots').querySelector('[aria-pressed=true]');b.focus({preventScroll:true});b.scrollIntoView({block:'nearest'});
+});
+el('gridExplain').addEventListener('click',e=>{if(e.target.dataset.jump){choose(+e.target.dataset.jump);el('inspect').scrollIntoView();el('chooseCase').focus({preventScroll:true})}});
+el('sensorBars').addEventListener('click',e=>{const b=e.target.closest('[data-phone]');if(!b)return;sensor=+b.dataset.phone;receivers()});
+document.querySelectorAll('button[data-case]').forEach(b=>b.onclick=()=>choose(b.dataset.case));
+modes('trioModes',k=>{trioMode=k;trio()});modes('sample',k=>choose(k==='main'?1529:70018));
+modes('testKind',k=>{ruleMode=k;world()});modes('arrayMode',k=>{arrayMode=Number(k);receivers()});
+for(const k of ['trioR','trioEcho'])el(k).addEventListener('input',trio);
+for(const k of ['reaction','delta','clean','apart','echo'])el(k).addEventListener('input',world);
+el('resetRule').onclick=()=>{
+ el('reaction').value=el('delta').value=100;el('echo').checked=el('clean').checked=el('apart').checked=false;
+ ruleMode='stop';keyval('testKind','stop');square=1529;world();
+};
+el('weight').oninput=rhythm;
+el('mayMatch').onchange=mayResults;
+el('chooseCase').onchange=e=>choose(e.target.value);
+el('prev').onclick=()=>moveCase(-1);el('nextCase').onclick=()=>moveCase(1);
+el('dayTable').tBodies[0].innerHTML=DATA.days.map(([date,g,n,d])=>'<tr><td class="date">'+describeDate(date)+'</td><td class="num">'+g+'</td><td class="num">'+n+'</td><td class="num">'+sign(d)+'</td></tr>').join('');
+el('export').onclick=()=>{
+ const rows=[['source','date','group','tag','C','B','k','elapsed_ms','n_controls','score_ms','control_mean_ms','change_ms','direct_low','direct_high','surface_low','surface_high']];
+ for(const a of DATA.sets)rows.push([a.g==='May'?'S04':'S19A',a.day,a.g,a.tag,a.id,a.b,a.k,a.u,a.r.length-1,score(a.r[0][2]).toFixed(6),mean(a.r.slice(1).map(r=>score(r[2]))).toFixed(6),a.d,a.direct?.[1],a.direct?.[2],a.surface?.[1],a.surface?.[2]]);
+ const url=URL.createObjectURL(new Blob([rows.map(x=>x.join(',')).join('\r\n')+'\r\n'],{type:'text/csv;charset=utf-8'})),z=document.createElement('a');
+ z.href=url;z.download='coda-entry-summaries.csv';document.body.appendChild(z);z.click();z.remove();
+ setTimeout(()=>URL.revokeObjectURL(url),2000);
+ put('exportStatus','Prepared 102 S19A and 12 S04 cases. Empty fields indicate no estimate.');
+};
+mayResults();draw();world();receivers();
+let pending;
+window.addEventListener('resize',()=>{cancelAnimationFrame(pending);pending=requestAnimationFrame(draw)});
+if('IntersectionObserver' in window){
+ const io=new IntersectionObserver(entries=>{
+   for(const obj of entries)if(obj.isIntersecting)document.querySelectorAll('nav a').forEach(t=>t.classList.toggle('active',t.hash==='#'+obj.target.id))
+ },{rootMargin:'-10% 0px -70% 0px'});
+ document.querySelectorAll('main section').forEach(s=>io.observe(s));
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+candidate 42 43 marks 1 1
+  2-35 ms individual maxima ms and values [2.1833 2.1833 2.05  ] [0.15822 0.20269 0.14519]
+  same-train maxima, 150-control p95 [0.28818 0.25855 0.21717] [0.13103 0.16524 0.13249]
+  median target delays [14.062 13.021]
+  marked lag, rel ms, fit 3.13333 0.0 0.83236 delays orig, residual, short and short residual [-7.292, -8.854] [-4.167, -7.812] [-7.292, -9.375] [-7.812, -7.812] spatial [0.03784 0.04751 0.06397] pass False
+  max-min lag, rel ms, fit 2.4 -0.73333 0.42487 delays orig, residual, short and short residual [26.042, 26.042] [25.521, 25.521] [22.396, 23.438] [23.438, 23.958] spatial [0.15822 0.20269 0.14519] pass False
+candidate 93 92 marks 4 4
+  2-35 ms individual maxima ms and values [6.9833 7.15   6.9833] [0.27616 0.21204 0.27886]
+  same-train maxima, 150-control p95 [0.0807  0.06063 0.07964] [0.17973 0.17033 0.17728]
+  median target delays [-23.958 -21.875]
+  marked lag, rel ms, fit 10.28333 849.15 0.01042 delays orig, residual, short and short residual [-25.0, -24.479] [-25.0, -24.479] [-23.958, -23.958] [-23.958, -23.958] spatial [0.12171 0.12171 0.12061] pass False
+  max-min lag, rel ms, fit 6.98333 845.85 -0.00472 delays orig, residual, short and short residual [-25.0, -23.958] [-25.521, -24.479] [-24.479, -23.438] [-25.0, -23.438] spatial [0.27616 0.21204 0.27886] pass True
+candidate 137 136 marks 4 3
+  2-35 ms individual maxima ms and values [13.8083 13.9   ] [0.06412 0.07901]
+  same-train maxima, 150-control p95 [0.03731 0.04404] [0.18591 0.16409]
+  median target delays [-12.5   -17.188]
+  marked lag, rel ms, fit 9.43333 294.15 0.95844 delays orig, residual, short and short residual [0.0, 0.521] [1.042, 1.042] [-1.042, -0.521] [0.521, 1.042] spatial [0.01976 0.01973] pass False
+  max-min lag, rel ms, fit 17.1 301.81667 0.12265 delays orig, residual, short and short residual [-13.021, -16.667] [-13.542, -16.667] [-14.583, -16.667] [-15.104, -16.667] spatial [0.04445 0.04162] pass False
+  full planned alternate test
+  304.933 lag, rel ms, fit 20.21667 304.93333 -0.01742 delays orig, residual, short and short residual [-13.542, -14.583] [-14.062, -15.104] [-14.583, -14.062] [-14.583, -14.062] spatial [0.02381 0.02539] pass False
+  ascent 35 p95, equal or higher per template [0.06773 0.06802] [33 30]
+  descent 65 p95, equal or higher per template [0.04774 0.04758] [56 61]
+  surface 50 p95, equal or higher per template [0.21017 0.20326] [50 50]
+  held 1 original and alternate energy predicted, spatial maxima 0.7915 -2.324 [0.001511 0.00176 ] whole window [0.037    0.044038]
+  held 2 original and alternate energy predicted, spatial maxima 0.9192 -1.5499 [0.001423 0.001406] whole window [0.022487 0.030519]
+  held 3 original and alternate energy predicted, spatial maxima 0.8888 -0.8335 [0.001821 0.002021] whole window [0.027479 0.030714]
+  held 4 original and alternate energy predicted, spatial maxima 0.9584 -0.0174 [0.023809 0.025393] whole window [0.064122 0.079008]
+  held 5 original and alternate energy predicted, spatial maxima 0.8887 -3.6587 [0.001656 0.001705] whole window [0.037306 0.04308 ]
+  standard early fit orig, alt and alt residual delay 0.94381 -0.01985 [-14.062 -15.104]
+  standard all fit orig, alt and alt residual delay 0.95844 -0.01742 [-14.062 -15.104]
+  standard donor1 fit orig, alt and alt residual delay 0.76853 -0.16545 [-13.021 -14.583]
+  standard donor2 fit orig, alt and alt residual delay 0.91066 -0.09218 [-13.542 -14.583]
+  standard donor3 fit orig, alt and alt residual delay 0.94031 0.14289 [-14.583 -15.625]
+  standard donor5 fit orig, alt and alt residual delay 0.87664 -0.01941 [-14.062 -15.104]
+  raw early fit orig, alt and alt residual delay 0.94304 0.02529 [-14.062 -15.104]
+  raw all fit orig, alt and alt residual delay 0.95784 0.02785 [-14.062 -15.104]
+  raw donor1 fit orig, alt and alt residual delay 0.7691 -0.11071 [-13.021 -14.583]
+  raw donor2 fit orig, alt and alt residual delay 0.90969 -0.04889 [-13.542 -14.583]
+  raw donor3 fit orig, alt and alt residual delay 0.93942 0.17883 [-14.583 -15.625]
+  raw donor5 fit orig, alt and alt residual delay 0.87627 0.02665 [-14.062 -15.104]
+scan maximum using each weak template. relative ms and projections
+  cross-template probe 1 relative peak ms and strength 199.4417 0.05054
+  peaks [[298.525, 0.06412], [28.85, 0.05786], [348.18333, 0.04693], [301.69167, 0.04445], [284.71667, 0.04348], [125.09167, 0.03797], [32.03333, 0.03712], [351.25, 0.036], [35.11667, 0.03293], [354.46667, 0.02986], [287.79167, 0.02866], [219.91667, 0.02764]]
+  cross-template probe 2 relative peak ms and strength -0.1333 0.07726
+  peaks [[298.61667, 0.07901], [28.95833, 0.05872], [31.71667, 0.04359], [351.05833, 0.04229], [301.63333, 0.04162], [125.20833, 0.03698], [34.925, 0.03648], [287.59167, 0.03551], [347.975, 0.03379], [284.83333, 0.03375], [354.15, 0.03241], [127.95833, 0.03084]]
+spatial normalized correlation within ±0.35 ms of peak using short and long templates
+  134 [0.7174, 0.7174, 0.7093] [0.5969, 0.687, 0.6634]
+  136 [0.593, 0.6333] [0.5992, 0.5629]
+  138 [0.6329, 0.6147, 0.5799] [0.3498, 0.3303, 0.3252]
+  141 [0.6123, 0.5789, 0.468] [0.1913, 0.3939, 0.4095]
+  142 [0.4415, 0.3486, 0.2844] [0.2245, 0.2143, 0.2365]
+  144 [0.506, 0.6409, 0.7013] [0.3709, 0.5747, 0.6102]
+  2–35 ms strongest residual peaks 1 ms apart, rel ms, residual amplitude, delays, corr
+  298.61667 0.07973 -10.41667 -15.10417 0.97554
+  287.79167 0.05524 -2.08333 -2.60417 0.93722
+  301.775 0.04753 -14.0625 -16.66667 0.97436
+  304.93333 0.03362 -14.0625 -15.10417 0.97915
+  290.9 0.02685 1.04167 1.04167 0.97287
+  293.98333 0.02517 1.04167 1.04167 0.97163
+  289.4 0.01943 -1.04167 -6.77083 0.96712
+  297.075 0.01536 1.04167 2.60417 0.95753
+  308.08333 0.01521 -15.625 -17.1875 0.94767
+  292.575 0.01261 -0.52083 -3.125 0.98393
+  311.25 0.01018 -14.0625 -14.0625 0.96771
+  312.28333 0.00893 -9.375 -9.89583 0.95663
+candidate 190 189 marks 3 3
+  2-35 ms individual maxima ms and values [3.0083 5.9667 3.025  2.8083] [0.05586 0.04692 0.05569 0.04704]
+  same-train maxima, 150-control p95 [0.07848 0.06347 0.05588 0.05991] [0.14449 0.18778 0.15588 0.19812]
+  median target delays [ 0.521 -0.781]
+  marked lag, rel ms, fit 6.39167 904.40833 0.98092 delays orig, residual, short and short residual [8.854, 7.292] [7.292, 6.25] [7.812, 7.292] [6.771, 6.771] spatial [0.04531 0.04131 0.03527 0.03536] pass False
+  max-min lag, rel ms, fit 2.90833 900.925 0.99454 delays orig, residual, short and short residual [8.854, 8.333] [7.292, 6.771] [7.812, 7.292] [5.729, 4.167] spatial [0.05586 0.04391 0.05569 0.04704] pass False

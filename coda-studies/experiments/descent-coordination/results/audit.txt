@@ -1,0 +1,9 @@
+alternate group reconstruction 65 2559
+tick count and exposures 116 1934064991/40000000 269311/3125
+joint support, cohort and log-root solution
+7 [[32.0, 6.605948], [66.0, 34.173996]] 2.650109401
+7 [[32.0, 17.94552], [66.0, 54.53386]] 1.442724751
+stage counts {'ascent': 7, 'descent': 42, 'shallow': 29, 'surface': 36, 'unknown': 2}
+scalar top tenth {'other': 9, 'down': 4} expected {'other': 7.31795, 'down': 4.27441}
+independent rational envelope, certain misses by ms {1: 21, 2: 14}
+all pair IDs, date ratios, grid points and midpoint scores agree 114 21112 maximum error 1.53e-10

@@ -1,0 +1,1066 @@
+data	path	scope	C	k	group	status	low	high
+S19A	direct	eligible	79	2	061	certain	-32.85622831	31.98758726
+S19A	direct	eligible	86	3	061	certain	-30.84922901	33.99498800
+S19A	direct	eligible	114	2	061	certain	6.31475459	71.16640514
+S19A	direct	eligible	174	4	061	certain	-35.85582835	28.98738724
+S19A	direct	eligible	239	2	061	certain	6.56482958	71.41653015
+S19A	direct	eligible	244	2	061	certain	63.20916515	128.07219572
+S19A	direct	eligible	278	3	061	certain	-12.69984395	52.14800330
+S19A	direct	eligible	307	2	061	certain	352.15527054	417.07609611
+S19A	direct	eligible	309	2	061	certain	243.09117695	307.99018752
+S19A	direct	eligible	320	3	061	certain	81.43234283	146.29901840
+S19A	direct	eligible	342	2	061	certain	319.91679438	384.83117162
+S19A	direct	eligible	364	2	061	certain	215.10187588	279.99528803
+S19A	direct	eligible	366	2	061	certain	153.57512855	218.45623413
+S19A	direct	eligible	411	2	061	certain	110.58772729	175.46023453
+S19A	direct	eligible	415	2	061	certain	146.22586348	211.10549905
+S19A	direct	eligible	562	3	061	certain	33.62042402	98.47753626
+S19A	direct	eligible	570	2	061	certain	-4.68404553	60.16540504
+S19A	direct	eligible	604	2	061	certain	19.28015805	84.13440194
+S19A	direct	eligible	610	2	061	certain	207.41134493	272.30321882
+S19A	direct	eligible	731	2	061	certain	219.40184588	284.29611811
+S19A	direct	eligible	784	2	061	certain	21.08837722	85.94298280
+S19A	direct	eligible	860	2	061	certain	2.62352371	67.47443595
+S19A	direct	eligible	878	2	061	certain	89.17326874	154.04149265
+S19A	direct	eligible	921	2	061	certain	127.61042502	192.48633714
+S19A	direct	eligible	924	3	061	certain	70.49173689	135.35622412
+S19A	direct	eligible	957	3	061	certain	-35.88082585	28.96238474
+S19A	direct	eligible	1011	2	061	certain	160.29105696	225.17350585
+S19A	direct	eligible	1161	2	061	certain	113.78750731	178.66065457
+S19A	direct	eligible	1188	2	061	certain	80.41784428	145.28431693
+S19A	direct	eligible	1236	2	061	certain	195.28755731	260.17700620
+S19A	direct	eligible	1251	2	061	certain	203.49513655	268.38622712
+S19A	direct	eligible	1253	2	061	certain	310.64922114	375.56174468
+S19A	direct	eligible	1298	2	078	certain	21.20496557	86.05959446
+S19A	direct	eligible	1312	3	078	certain	-35.80593334	29.03729223
+S19A	direct	eligible	1341	4	078	certain	53.54553151	118.40662916
+S19A	direct	eligible	1366	3	078	certain	34.42034403	99.27761626
+S19A	direct	eligible	1369	4	078	certain	7.60642542	72.45833434
+S19A	direct	eligible	1403	4	078	certain	1.10697537	65.95758426
+S19A	direct	eligible	1439	3	078	certain	34.03708235	98.89427793
+S19A	direct	eligible	1529	2	085	certain	300.79340672	365.70395890
+S19A	direct	eligible	1534	3	085	certain	21.38834723	86.24301280
+S19A	direct	eligible	1552	3	085	certain	7.53143292	72.38332683
+S19A	direct	eligible	1557	3	085	certain	65.42564350	130.28911741
+S19A	direct	eligible	1560	2	085	certain	177.60852521	242.49443795
+S19A	direct	eligible	1562	3	085	certain	-8.50036390	56.34832333
+S19A	direct	eligible	1656	2	085	certain	128.79420664	193.67035554
+S19A	direct	eligible	1659	2	085	certain	-22.55725821	42.28861736
+S19A	direct	eligible	1687	3	085	certain	105.13837223	170.00978948
+S19A	direct	eligible	1689	2	085	certain	227.95109095	292.84707321
+S19A	direct	eligible	1691	2	085	certain	117.31215485	182.18600710
+S19A	direct	eligible	1695	2	085	certain	209.94449161	274.83687219
+S19A	direct	eligible	1701	3	085	certain	144.52603346	209.40532903
+S19A	direct	eligible	1710	2	085	certain	299.70221584	364.61254976
+S19A	direct	eligible	1712	2	085	certain	306.28835723	371.20000850
+S19A	direct	eligible	1764	2	085	certain	28.68761730	93.54374288
+S19A	direct	eligible	1778	3	085	certain	-21.91602234	42.92998150
+S19A	direct	eligible	1794	2	085	certain	243.19956611	308.09859836
+S19A	direct	eligible	1796	2	085	certain	187.48843722	252.37632613
+S19A	direct	eligible	1798	3	085	certain	91.08977709	155.95838434
+S19A	direct	eligible	1808	2	085	certain	262.10597547	327.00878938
+S19A	direct	eligible	1860	3	085	certain	38.31995407	103.17800630
+S19A	direct	eligible	1897	2	085	certain	298.60232583	363.51243975
+S19A	direct	eligible	1899	2	085	certain	99.76380968	164.63415192
+S19A	direct	eligible	1906	3	085	certain	68.79190687	133.65605411
+S19A	direct	eligible	1919	2	085	certain	177.14407166	242.02989149
+S19A	direct	eligible	1921	2	085	certain	263.03878218	327.94178268
+S19A	direct	eligible	1923	2	085	certain	106.34645142	171.21811031
+S19A	direct	eligible	1934	2	085	certain	52.08527753	116.94608311
+S19A	direct	eligible	1972	3	090	certain	-17.63795014	47.20890939
+S19A	direct	eligible	1984	4	090	certain	6.68981708	71.54154266
+S19A	direct	eligible	1987	3	090	certain	121.86989907	186.74466297
+S19A	direct	eligible	2076	2	090	certain	-35.85592834	28.98728723
+S19A	direct	eligible	2137	2	090	certain	316.30885518	381.22251075
+S19A	direct	eligible	2146	3	090	certain	53.91009505	118.77126563
+S19A	direct	eligible	2180	2	090	certain	-17.79103483	47.05579408
+S19A	direct	eligible	2197	4	090	certain	75.23906216	140.10449895
+S19A	direct	eligible	2199	3	090	certain	86.79910615	151.66685519
+S19A	direct	eligible	2201	4	090	certain	24.81300476	89.66835534
+S19A	direct	eligible	2203	2	090	certain	178.66431963	243.55044355
+S19A	direct	eligible	2205	2	090	certain	191.88469759	256.77346585
+S19A	direct	eligible	2219	2	090	certain	134.56862920	199.44593310
+S19A	direct	eligible	2225	2	090	certain	14.06987907	78.92308081
+S19A	direct	eligible	2270	2	090	certain	28.66841922	93.52454096
+S19A	direct	eligible	2836	3	097	certain	-35.89752418	28.94568307
+S19A	direct	eligible	2940	2	097	certain	56.56282978	121.42453095
+S19A	direct	eligible	2946	3	097	certain	-29.00661328	35.83797230
+S19A	direct	eligible	2948	2	097	certain	64.75901016	129.62235074
+S19A	direct	eligible	2950	2	097	certain	128.31105496	193.18710721
+S19A	direct	eligible	3010	2	097	certain	-1.22239170	63.62775128
+S19A	direct	eligible	3090	3	097	certain	36.04488157	100.90247875
+S19A	direct	eligible	3100	4	103	no next		""
+S19A	direct	eligible	3133	4	103	certain	15.05568049	79.90907941
+S19A	direct	eligible	3135	4	103	certain	4.14007206	68.99128763
+S19A	direct	eligible	3139	3	103	certain	-35.85592834	28.98728723
+S19A	direct	eligible	3141	2	103	certain	45.46923914	110.32872137
+S19A	direct	eligible	3191	2	103	certain	219.76011005	284.65445395
+S19A	direct	eligible	3193	2	103	certain	93.75611045	158.62525103
+S19A	direct	eligible	3195	2	103	certain	49.61882418	114.47913642
+S19A	direct	eligible	3209	2	103	certain	178.23806226	243.12410091
+S19A	direct	eligible	3246	2	106	certain	36.49513655	101.35282378
+S19A	direct	eligible	3407	4	114	certain	33.31215485	98.16920542
+S19A	direct	eligible	3413	3	114	certain	60.06777928	124.93018152
+S19A	direct	eligible	3415	2	114	certain	153.50013605	218.38122662
+S19A	direct	eligible	3419	2	114	certain	356.58542752	421.50713922
+S19A	direct	eligible	3421	3	114	certain	72.57492857	137.43983248
+S19A	direct	eligible	3423	2	114	certain	343.02818324	407.94718322
+S19A	direct	eligible	3719	2	133	certain	20.05508055	84.90947945
+S19A	direct	matched	79	2	061	certain	-32.85622831	31.98758726
+S19A	direct	matched	114	2	061	certain	6.31475459	71.16640514
+S19A	direct	matched	174	4	061	certain	-35.85582835	28.98738724
+S19A	direct	matched	239	2	061	certain	6.56482958	71.41653015
+S19A	direct	matched	244	2	061	certain	63.20916515	128.07219572
+S19A	direct	matched	278	3	061	certain	-12.69984395	52.14800330
+S19A	direct	matched	307	2	061	certain	352.15527054	417.07609611
+S19A	direct	matched	309	2	061	certain	243.09117695	307.99018752
+S19A	direct	matched	320	3	061	certain	81.43234283	146.29901840
+S19A	direct	matched	342	2	061	certain	319.91679438	384.83117162
+S19A	direct	matched	364	2	061	certain	215.10187588	279.99528803
+S19A	direct	matched	366	2	061	certain	153.57512855	218.45623413
+S19A	direct	matched	411	2	061	certain	110.58772729	175.46023453
+S19A	direct	matched	415	2	061	certain	146.22586348	211.10549905
+S19A	direct	matched	562	3	061	certain	33.62042402	98.47753626
+S19A	direct	matched	570	2	061	certain	-4.68404553	60.16540504
+S19A	direct	matched	604	2	061	certain	19.28015805	84.13440194
+S19A	direct	matched	610	2	061	certain	207.41134493	272.30321882
+S19A	direct	matched	731	2	061	certain	219.40184588	284.29611811
+S19A	direct	matched	784	2	061	certain	21.08837722	85.94298280
+S19A	direct	matched	860	2	061	certain	2.62352371	67.47443595
+S19A	direct	matched	878	2	061	certain	89.17326874	154.04149265
+S19A	direct	matched	921	2	061	certain	127.61042502	192.48633714
+S19A	direct	matched	924	3	061	certain	70.49173689	135.35622412
+S19A	direct	matched	957	3	061	certain	-35.88082585	28.96238474
+S19A	direct	matched	1011	2	061	certain	160.29105696	225.17350585
+S19A	direct	matched	1161	2	061	certain	113.78750731	178.66065457
+S19A	direct	matched	1188	2	061	certain	80.41784428	145.28431693
+S19A	direct	matched	1236	2	061	certain	195.28755731	260.17700620
+S19A	direct	matched	1253	2	061	certain	310.64922114	375.56174468
+S19A	direct	matched	1298	2	078	certain	21.20496557	86.05959446
+S19A	direct	matched	1312	3	078	certain	-35.80593334	29.03729223
+S19A	direct	matched	1341	4	078	certain	53.54553151	118.40662916
+S19A	direct	matched	1366	3	078	certain	34.42034403	99.27761626
+S19A	direct	matched	1369	4	078	certain	7.60642542	72.45833434
+S19A	direct	matched	1403	4	078	certain	1.10697537	65.95758426
+S19A	direct	matched	1439	3	078	certain	34.03708235	98.89427793
+S19A	direct	matched	1529	2	085	certain	300.79340672	365.70395890
+S19A	direct	matched	1534	3	085	certain	21.38834723	86.24301280
+S19A	direct	matched	1552	3	085	certain	7.53143292	72.38332683
+S19A	direct	matched	1557	3	085	certain	65.42564350	130.28911741
+S19A	direct	matched	1560	2	085	certain	177.60852521	242.49443795
+S19A	direct	matched	1562	3	085	certain	-8.50036390	56.34832333
+S19A	direct	matched	1656	2	085	certain	128.79420664	193.67035554
+S19A	direct	matched	1659	2	085	certain	-22.55725821	42.28861736
+S19A	direct	matched	1687	3	085	certain	105.13837223	170.00978948
+S19A	direct	matched	1689	2	085	certain	227.95109095	292.84707321
+S19A	direct	matched	1691	2	085	certain	117.31215485	182.18600710
+S19A	direct	matched	1695	2	085	certain	209.94449161	274.83687219
+S19A	direct	matched	1701	3	085	certain	144.52603346	209.40532903
+S19A	direct	matched	1710	2	085	certain	299.70221584	364.61254976
+S19A	direct	matched	1712	2	085	certain	306.28835723	371.20000850
+S19A	direct	matched	1764	2	085	certain	28.68761730	93.54374288
+S19A	direct	matched	1778	3	085	certain	-21.91602234	42.92998150
+S19A	direct	matched	1794	2	085	certain	243.19956611	308.09859836
+S19A	direct	matched	1796	2	085	certain	187.48843722	252.37632613
+S19A	direct	matched	1798	3	085	certain	91.08977709	155.95838434
+S19A	direct	matched	1808	2	085	certain	262.10597547	327.00878938
+S19A	direct	matched	1860	3	085	certain	38.31995407	103.17800630
+S19A	direct	matched	1897	2	085	certain	298.60232583	363.51243975
+S19A	direct	matched	1899	2	085	certain	99.76380968	164.63415192
+S19A	direct	matched	1906	3	085	certain	68.79190687	133.65605411
+S19A	direct	matched	1919	2	085	certain	177.14407166	242.02989149
+S19A	direct	matched	1921	2	085	certain	263.03878218	327.94178268
+S19A	direct	matched	1934	2	085	certain	52.08527753	116.94608311
+S19A	direct	matched	1972	3	090	certain	-17.63795014	47.20890939
+S19A	direct	matched	1984	4	090	certain	6.68981708	71.54154266
+S19A	direct	matched	1987	3	090	certain	121.86989907	186.74466297
+S19A	direct	matched	2076	2	090	certain	-35.85592834	28.98728723
+S19A	direct	matched	2137	2	090	certain	316.30885518	381.22251075
+S19A	direct	matched	2146	3	090	certain	53.91009505	118.77126563
+S19A	direct	matched	2180	2	090	certain	-17.79103483	47.05579408
+S19A	direct	matched	2199	3	090	certain	86.79910615	151.66685519
+S19A	direct	matched	2201	4	090	certain	24.81300476	89.66835534
+S19A	direct	matched	2203	2	090	certain	178.66431963	243.55044355
+S19A	direct	matched	2205	2	090	certain	191.88469759	256.77346585
+S19A	direct	matched	2219	2	090	certain	134.56862920	199.44593310
+S19A	direct	matched	2225	2	090	certain	14.06987907	78.92308081
+S19A	direct	matched	2270	2	090	certain	28.66841922	93.52454096
+S19A	direct	matched	2836	3	097	certain	-35.89752418	28.94568307
+S19A	direct	matched	2940	2	097	certain	56.56282978	121.42453095
+S19A	direct	matched	2946	3	097	certain	-29.00661328	35.83797230
+S19A	direct	matched	2948	2	097	certain	64.75901016	129.62235074
+S19A	direct	matched	2950	2	097	certain	128.31105496	193.18710721
+S19A	direct	matched	3010	2	097	certain	-1.22239170	63.62775128
+S19A	direct	matched	3090	3	097	certain	36.04488157	100.90247875
+S19A	direct	matched	3100	4	103	no next		""
+S19A	direct	matched	3133	4	103	certain	15.05568049	79.90907941
+S19A	direct	matched	3135	4	103	certain	4.14007206	68.99128763
+S19A	direct	matched	3141	2	103	certain	45.46923914	110.32872137
+S19A	direct	matched	3191	2	103	certain	219.76011005	284.65445395
+S19A	direct	matched	3193	2	103	certain	93.75611045	158.62525103
+S19A	direct	matched	3195	2	103	certain	49.61882418	114.47913642
+S19A	direct	matched	3209	2	103	certain	178.23806226	243.12410091
+S19A	direct	matched	3246	2	106	certain	36.49513655	101.35282378
+S19A	direct	matched	3407	4	114	certain	33.31215485	98.16920542
+S19A	direct	matched	3413	3	114	certain	60.06777928	124.93018152
+S19A	direct	matched	3415	2	114	certain	153.50013605	218.38122662
+S19A	direct	matched	3419	2	114	certain	356.58542752	421.50713922
+S19A	direct	matched	3421	3	114	certain	72.57492857	137.43983248
+S19A	direct	matched	3423	2	114	certain	343.02818324	407.94718322
+S19A	direct	matched	3719	2	133	certain	20.05508055	84.90947945
+S19A	direct	extended	73	6	061	no next		""
+S19A	direct	extended	75	5	061	no next		""
+S19A	direct	extended	81	6	061	no next		""
+S19A	direct	extended	86	3	061	certain	-30.84922901	33.99498800
+S19A	direct	extended	174	4	061	certain	-35.85582835	28.98738724
+S19A	direct	extended	278	3	061	certain	-12.69984395	52.14800330
+S19A	direct	extended	280	5	061	no next		""
+S19A	direct	extended	320	3	061	certain	81.43234283	146.29901840
+S19A	direct	extended	346	5	061	no next		""
+S19A	direct	extended	401	18	061	no next		""
+S19A	direct	extended	406	15	061	certain	19.43854221	84.29281778
+S19A	direct	extended	451	5	061	no next		""
+S19A	direct	extended	483	6	061	no next		""
+S19A	direct	extended	504	5	061	no next		""
+S19A	direct	extended	517	5	061	no next		""
+S19A	direct	extended	562	3	061	certain	33.62042402	98.47753626
+S19A	direct	extended	580	5	061	no next		""
+S19A	direct	extended	871	12	061	certain	-35.85592834	28.98728723
+S19A	direct	extended	924	3	061	certain	70.49173689	135.35622412
+S19A	direct	extended	957	3	061	certain	-35.88082585	28.96238474
+S19A	direct	extended	1224	5	061	no next		""
+S19A	direct	extended	1227	5	061	no next		""
+S19A	direct	extended	1241	6	061	no next		""
+S19A	direct	extended	1312	3	078	certain	-35.80593334	29.03729223
+S19A	direct	extended	1341	4	078	certain	53.54553151	118.40662916
+S19A	direct	extended	1366	3	078	certain	34.42034403	99.27761626
+S19A	direct	extended	1369	4	078	certain	7.60642542	72.45833434
+S19A	direct	extended	1373	5	078	no next		""
+S19A	direct	extended	1403	4	078	certain	1.10697537	65.95758426
+S19A	direct	extended	1408	5	078	no next		""
+S19A	direct	extended	1439	3	078	certain	34.03708235	98.89427793
+S19A	direct	extended	1534	3	085	certain	21.38834723	86.24301280
+S19A	direct	extended	1552	3	085	certain	7.53143292	72.38332683
+S19A	direct	extended	1555	5	085	no next		""
+S19A	direct	extended	1557	3	085	certain	65.42564350	130.28911741
+S19A	direct	extended	1562	3	085	certain	-8.50036390	56.34832333
+S19A	direct	extended	1648	6	085	certain	-26.71514242	38.12990149
+S19A	direct	extended	1687	3	085	certain	105.13837223	170.00978948
+S19A	direct	extended	1701	3	085	certain	144.52603346	209.40532903
+S19A	direct	extended	1778	3	085	certain	-21.91602234	42.92998150
+S19A	direct	extended	1782	5	085	no next		""
+S19A	direct	extended	1798	3	085	certain	91.08977709	155.95838434
+S19A	direct	extended	1800	5	085	no next		""
+S19A	direct	extended	1829	5	085	no next		""
+S19A	direct	extended	1860	3	085	certain	38.31995407	103.17800630
+S19A	direct	extended	1862	5	085	no next		""
+S19A	direct	extended	1878	5	085	no next		""
+S19A	direct	extended	1906	3	085	certain	68.79190687	133.65605411
+S19A	direct	extended	1970	5	090	no next		""
+S19A	direct	extended	1972	3	090	certain	-17.63795014	47.20890939
+S19A	direct	extended	1984	4	090	certain	6.68981708	71.54154266
+S19A	direct	extended	1987	3	090	certain	121.86989907	186.74466297
+S19A	direct	extended	1990	5	090	no next		""
+S19A	direct	extended	2146	3	090	certain	53.91009505	118.77126563
+S19A	direct	extended	2195	5	090	no next		""
+S19A	direct	extended	2197	4	090	certain	75.23906216	140.10449895
+S19A	direct	extended	2199	3	090	certain	86.79910615	151.66685519
+S19A	direct	extended	2201	4	090	certain	24.81300476	89.66835534
+S19A	direct	extended	2227	5	090	no next		""
+S19A	direct	extended	2671	5	090	no next		""
+S19A	direct	extended	2673	5	090	no next		""
+S19A	direct	extended	2832	5	097	no next		""
+S19A	direct	extended	2836	3	097	certain	-35.89752418	28.94568307
+S19A	direct	extended	2932	5	097	no next		""
+S19A	direct	extended	2946	3	097	certain	-29.00661328	35.83797230
+S19A	direct	extended	3090	3	097	certain	36.04488157	100.90247875
+S19A	direct	extended	3100	4	103	no next		""
+S19A	direct	extended	3133	4	103	certain	15.05568049	79.90907941
+S19A	direct	extended	3135	4	103	certain	4.14007206	68.99128763
+S19A	direct	extended	3137	6	103	certain	-35.84762917	28.99558806
+S19A	direct	extended	3139	3	103	certain	-35.85592834	28.98728723
+S19A	direct	extended	3231	9	106	no next		""
+S19A	direct	extended	3233	8	106	certain	-15.54125981	49.30601910
+S19A	direct	extended	3237	7	106	no next		""
+S19A	direct	extended	3405	5	114	no next		""
+S19A	direct	extended	3407	4	114	certain	33.31215485	98.16920542
+S19A	direct	extended	3409	5	114	no next		""
+S19A	direct	extended	3413	3	114	certain	60.06777928	124.93018152
+S19A	direct	extended	3421	3	114	certain	72.57492857	137.43983248
+S19A	direct	extended	3538	5	119	no next		""
+S19A	direct	extended	3894	9	133	certain	103.82010405	168.69125763
+S19A	direct	joint	114	2	061	certain	6.31475459	71.16640514
+S19A	direct	joint	239	2	061	certain	6.56482958	71.41653015
+S19A	direct	joint	244	2	061	certain	63.20916515	128.07219572
+S19A	direct	joint	278	3	061	certain	-12.69984395	52.14800330
+S19A	direct	joint	320	3	061	certain	81.43234283	146.29901840
+S19A	direct	joint	342	2	061	certain	319.91679438	384.83117162
+S19A	direct	joint	364	2	061	certain	215.10187588	279.99528803
+S19A	direct	joint	366	2	061	certain	153.57512855	218.45623413
+S19A	direct	joint	570	2	061	certain	-4.68404553	60.16540504
+S19A	direct	joint	731	2	061	certain	219.40184588	284.29611811
+S19A	direct	joint	784	2	061	certain	21.08837722	85.94298280
+S19A	direct	joint	921	2	061	certain	127.61042502	192.48633714
+S19A	direct	joint	1011	2	061	certain	160.29105696	225.17350585
+S19A	direct	joint	1188	2	061	certain	80.41784428	145.28431693
+S19A	direct	joint	1236	2	061	certain	195.28755731	260.17700620
+S19A	direct	joint	1403	4	078	certain	1.10697537	65.95758426
+S19A	direct	joint	1439	3	078	certain	34.03708235	98.89427793
+S19A	direct	joint	1529	2	085	certain	300.79340672	365.70395890
+S19A	direct	joint	1534	3	085	certain	21.38834723	86.24301280
+S19A	direct	joint	1552	3	085	certain	7.53143292	72.38332683
+S19A	direct	joint	1557	3	085	certain	65.42564350	130.28911741
+S19A	direct	joint	1560	2	085	certain	177.60852521	242.49443795
+S19A	direct	joint	1562	3	085	certain	-8.50036390	56.34832333
+S19A	direct	joint	1659	2	085	certain	-22.55725821	42.28861736
+S19A	direct	joint	1687	3	085	certain	105.13837223	170.00978948
+S19A	direct	joint	1689	2	085	certain	227.95109095	292.84707321
+S19A	direct	joint	1691	2	085	certain	117.31215485	182.18600710
+S19A	direct	joint	1701	3	085	certain	144.52603346	209.40532903
+S19A	direct	joint	1710	2	085	certain	299.70221584	364.61254976
+S19A	direct	joint	1712	2	085	certain	306.28835723	371.20000850
+S19A	direct	joint	1764	2	085	certain	28.68761730	93.54374288
+S19A	direct	joint	1778	3	085	certain	-21.91602234	42.92998150
+S19A	direct	joint	1794	2	085	certain	243.19956611	308.09859836
+S19A	direct	joint	1796	2	085	certain	187.48843722	252.37632613
+S19A	direct	joint	1798	3	085	certain	91.08977709	155.95838434
+S19A	direct	joint	1860	3	085	certain	38.31995407	103.17800630
+S19A	direct	joint	1897	2	085	certain	298.60232583	363.51243975
+S19A	direct	joint	1919	2	085	certain	177.14407166	242.02989149
+S19A	direct	joint	1921	2	085	certain	263.03878218	327.94178268
+S19A	direct	joint	1934	2	085	certain	52.08527753	116.94608311
+S19A	direct	joint	1972	3	090	certain	-17.63795014	47.20890939
+S19A	direct	joint	1984	4	090	certain	6.68981708	71.54154266
+S19A	direct	joint	1987	3	090	certain	121.86989907	186.74466297
+S19A	direct	joint	2940	2	097	certain	56.56282978	121.42453095
+S19A	direct	joint	2946	3	097	certain	-29.00661328	35.83797230
+S19A	direct	joint	3090	3	097	certain	36.04488157	100.90247875
+S19A	direct	joint	3191	2	103	certain	219.76011005	284.65445395
+S19A	direct	joint	3193	2	103	certain	93.75611045	158.62525103
+S19A	direct	joint	3195	2	103	certain	49.61882418	114.47913642
+S19A	direct	joint	3209	2	103	certain	178.23806226	243.12410091
+S19A	direct	joint	3246	2	106	certain	36.49513655	101.35282378
+S19A	direct	joint	3407	4	114	certain	33.31215485	98.16920542
+S19A	direct	joint	3413	3	114	certain	60.06777928	124.93018152
+S19A	direct	joint	3415	2	114	certain	153.50013605	218.38122662
+S19A	direct	joint	3419	2	114	certain	356.58542752	421.50713922
+S19A	direct	joint	3421	3	114	certain	72.57492857	137.43983248
+S19A	direct	joint	3423	2	114	certain	343.02818324	407.94718322
+S19A	direct	joint_ipi	278	3	061	certain	-12.69984395	52.14800330
+S19A	direct	joint_ipi	342	2	061	certain	319.91679438	384.83117162
+S19A	direct	joint_ipi	364	2	061	certain	215.10187588	279.99528803
+S19A	direct	joint_ipi	366	2	061	certain	153.57512855	218.45623413
+S19A	direct	joint_ipi	570	2	061	certain	-4.68404553	60.16540504
+S19A	direct	joint_ipi	1011	2	061	certain	160.29105696	225.17350585
+S19A	direct	joint_ipi	1188	2	061	certain	80.41784428	145.28431693
+S19A	direct	joint_ipi	1236	2	061	certain	195.28755731	260.17700620
+S19A	direct	joint_ipi	1439	3	078	certain	34.03708235	98.89427793
+S19A	direct	joint_ipi	1529	2	085	certain	300.79340672	365.70395890
+S19A	direct	joint_ipi	1534	3	085	certain	21.38834723	86.24301280
+S19A	direct	joint_ipi	1552	3	085	certain	7.53143292	72.38332683
+S19A	direct	joint_ipi	1557	3	085	certain	65.42564350	130.28911741
+S19A	direct	joint_ipi	1560	2	085	certain	177.60852521	242.49443795
+S19A	direct	joint_ipi	1562	3	085	certain	-8.50036390	56.34832333
+S19A	direct	joint_ipi	1710	2	085	certain	299.70221584	364.61254976
+S19A	direct	joint_ipi	1712	2	085	certain	306.28835723	371.20000850
+S19A	direct	joint_ipi	1764	2	085	certain	28.68761730	93.54374288
+S19A	direct	joint_ipi	2946	3	097	certain	-29.00661328	35.83797230
+S19A	direct	joint_ipi	3209	2	103	certain	178.23806226	243.12410091
+S19A	direct	joint_ipi	3246	2	106	certain	36.49513655	101.35282378
+S19A	direct	joint_ipi	3407	4	114	certain	33.31215485	98.16920542
+S19A	direct	joint_ipi	3413	3	114	certain	60.06777928	124.93018152
+S19A	direct	joint_ipi	3415	2	114	certain	153.50013605	218.38122662
+S19A	direct	joint_ipi	3419	2	114	certain	356.58542752	421.50713922
+S19A	direct	joint_ipi	3421	3	114	certain	72.57492857	137.43983248
+S19A	direct	joint_ipi	3423	2	114	certain	343.02818324	407.94718322
+S19A	surface	eligible	79	2	061	order uncertain	-276.87623758	276.00759653
+S19A	surface	eligible	86	3	061	order uncertain	-357.55303242	360.69879141
+S19A	surface	eligible	114	2	061	certain	-27.87402392	105.34245153
+S19A	surface	eligible	174	4	061	order uncertain	-356.58922329	349.72078218
+S19A	surface	eligible	239	2	061	certain	-89.58586014	167.56721987
+S19A	surface	eligible	244	2	061	certain	-56.75652239	247.87530022
+S19A	surface	eligible	278	3	061	order uncertain	-343.79595510	383.24411444
+S19A	surface	eligible	307	2	061	order uncertain	194.29646779	575.34895179
+S19A	surface	eligible	309	2	061	order uncertain	90.53226012	460.87258291
+S19A	surface	eligible	320	3	061	order uncertain	25.91881864	202.00341164
+S19A	surface	eligible	342	2	061	order uncertain	286.97281577	417.69860362
+S19A	surface	eligible	364	2	061	certain	177.57708025	317.55390173
+S19A	surface	eligible	366	2	061	certain	115.74939004	256.36995946
+S19A	surface	eligible	411	2	061	certain	78.52242427	207.55911293
+S19A	surface	eligible	415	2	061	certain	114.58660831	242.79383110
+S19A	surface	eligible	562	3	061	order uncertain	-136.70844907	268.77566340
+S19A	surface	eligible	570	2	061	certain	-180.61899916	236.10035867
+S19A	surface	eligible	604	2	061	certain	-197.92547646	301.34003644
+S19A	surface	eligible	610	2	061	order uncertain	-17.01745300	496.57921186
+S19A	surface	eligible	731	2	061	order uncertain	77.78354324	426.07365566
+S19A	surface	eligible	784	2	061	certain	-14.29414002	121.32550005
+S19A	surface	eligible	860	2	061	certain	-27.85355372	97.95151337
+S19A	surface	eligible	878	2	061	certain	55.02749027	188.17114674
+S19A	surface	eligible	921	2	061	certain	90.10465200	229.99211016
+S19A	surface	eligible	924	3	061	order uncertain	31.95579125	173.84696804
+S19A	surface	eligible	957	3	061	certain	-122.15855280	115.24011169
+S19A	surface	eligible	1011	2	061	certain	-0.13523952	385.51852203
+S19A	surface	eligible	1161	2	061	certain	79.95149207	212.51426090
+S19A	surface	eligible	1188	2	061	order uncertain	-99.97909972	325.55396361
+S19A	surface	eligible	1236	2	061	order uncertain	-54.86446827	510.84125845
+S19A	surface	eligible	1251	2	061	certain	38.73420199	433.56121268
+S19A	surface	eligible	1253	2	061	order uncertain	156.02845053	531.11487280
+S19A	surface	eligible	1298	2	078	certain	-33.69934717	140.97846193
+S19A	surface	eligible	1312	3	078	certain	-84.86150947	78.09286835
+S19A	surface	eligible	1341	4	078	certain	20.86578845	151.06393931
+S19A	surface	eligible	1366	3	078	certain	-2.34338326	136.03814560
+S19A	surface	eligible	1369	4	078	certain	-29.81302814	109.87778789
+S19A	surface	eligible	1403	4	078	certain	-51.36882582	118.42689972
+S19A	surface	eligible	1439	3	078	certain	-6.26191110	139.19327138
+S19A	surface	eligible	1529	2	085	certain	251.58244127	414.86468620
+S19A	surface	eligible	1534	3	085	certain	-29.33283959	136.96419962
+S19A	surface	eligible	1552	3	085	certain	-47.23307531	127.14783507
+S19A	surface	eligible	1557	3	085	certain	9.66663710	186.04529263
+S19A	surface	eligible	1560	2	085	certain	123.41051515	296.70556806
+S19A	surface	eligible	1562	3	085	certain	-62.31953726	110.16749669
+S19A	surface	eligible	1656	2	085	certain	95.37935029	227.08202504
+S19A	surface	eligible	1659	2	085	certain	-56.15818808	75.88954724
+S19A	surface	eligible	1687	3	085	order uncertain	53.03259335	222.10756738
+S19A	surface	eligible	1689	2	085	certain	175.60467965	345.16478445
+S19A	surface	eligible	1691	2	085	certain	65.12157503	234.37658692
+S19A	surface	eligible	1695	2	085	certain	158.06250696	326.74679873
+S19A	surface	eligible	1701	3	085	order uncertain	93.47575614	260.45889734
+S19A	surface	eligible	1710	2	085	certain	250.33621994	413.98009839
+S19A	surface	eligible	1712	2	085	order uncertain	257.02037276	420.46501130
+S19A	surface	eligible	1764	2	085	certain	-13.80563040	136.01098484
+S19A	surface	eligible	1778	3	085	certain	-68.75722883	89.77118800
+S19A	surface	eligible	1794	2	085	certain	193.85742896	357.41169062
+S19A	surface	eligible	1796	2	085	certain	138.20100322	301.67156422
+S19A	surface	eligible	1798	3	085	certain	42.08864628	204.96388603
+S19A	surface	eligible	1808	2	085	certain	218.64767112	370.57198571
+S19A	surface	eligible	1860	3	085	order uncertain	-165.92785676	307.36223754
+S19A	surface	eligible	1897	2	085	certain	251.13742139	410.93661449
+S19A	surface	eligible	1899	2	085	certain	51.88782071	212.50795613
+S19A	surface	eligible	1906	3	085	certain	18.13736521	184.29289884
+S19A	surface	eligible	1919	2	085	certain	125.50407047	293.69429198
+S19A	surface	eligible	1921	2	085	certain	211.78941451	379.23492105
+S19A	surface	eligible	1923	2	085	certain	55.65759259	221.91005525
+S19A	surface	eligible	1934	2	085	certain	-11.50260736	180.54156596
+S19A	surface	eligible	1972	3	090	certain	-56.13565206	85.70661131
+S19A	surface	eligible	1984	4	090	certain	-33.06221306	111.29357280
+S19A	surface	eligible	1987	3	090	order uncertain	81.11876409	227.48898755
+S19A	surface	eligible	2076	2	090	order uncertain	-296.81937820	289.95073709
+S19A	surface	eligible	2137	2	090	order uncertain	278.93925136	418.75703891
+S19A	surface	eligible	2146	3	090	certain	22.67286690	150.00849379
+S19A	surface	eligible	2180	2	090	certain	-51.04423406	80.30899331
+S19A	surface	eligible	2197	4	090	certain	24.70206517	190.56463389
+S19A	surface	eligible	2199	3	090	certain	34.63255112	203.79122556
+S19A	surface	eligible	2201	4	090	certain	-29.10413761	143.55741816
+S19A	surface	eligible	2203	2	090	certain	123.20560649	298.91261149
+S19A	surface	eligible	2205	2	090	certain	135.28188190	313.37136891
+S19A	surface	eligible	2219	2	090	certain	93.52380615	240.49791151
+S19A	surface	eligible	2225	2	090	order uncertain	-244.42193553	337.22462393
+S19A	surface	eligible	2270	2	090	order uncertain	-202.80118408	324.99414426
+S19A	surface	eligible	2836	3	097	order uncertain	-184.45318044	177.50133933
+S19A	surface	eligible	2940	2	097	order uncertain	-144.37427270	322.18611407
+S19A	surface	eligible	2946	3	097	order uncertain	-259.05968879	265.89104782
+S19A	surface	eligible	2948	2	097	order uncertain	-172.15537387	366.35241347
+S19A	surface	eligible	2950	2	097	order uncertain	-116.87675589	438.03552751
+S19A	surface	eligible	3010	2	097	certain	-31.88300265	94.28836223
+S19A	surface	eligible	3090	3	097	order uncertain	-156.50062322	293.31128940
+S19A	surface	eligible	3100	4	103	no next		""
+S19A	surface	eligible	3133	4	103	order uncertain	-171.79714868	266.64442733
+S19A	surface	eligible	3135	4	103	order uncertain	-189.45206446	262.58342414
+S19A	surface	eligible	3139	3	103	order uncertain	-244.41418318	237.54554206
+S19A	surface	eligible	3141	2	103	order uncertain	-168.85511987	324.54687047
+S19A	surface	eligible	3191	2	103	order uncertain	83.12236089	421.01292584
+S19A	surface	eligible	3193	2	103	order uncertain	-49.53640925	301.74048934
+S19A	surface	eligible	3195	2	103	certain	-99.83572243	263.77545739
+S19A	surface	eligible	3209	2	103	order uncertain	-56.72752894	477.63140936
+S19A	surface	eligible	3246	2	106	order uncertain	-170.17922117	308.02718150
+S19A	surface	eligible	3407	4	114	order uncertain	-418.11137767	549.75933283
+S19A	surface	eligible	3413	3	114	order uncertain	-364.09340328	549.28610780
+S19A	surface	eligible	3415	2	114	order uncertain	-262.25968603	634.57214032
+S19A	surface	eligible	3419	2	114	order uncertain	-42.60694578	821.58872456
+S19A	surface	eligible	3421	3	114	order uncertain	-317.26149656	527.52097860
+S19A	surface	eligible	3423	2	114	order uncertain	-38.24798178	789.89594856
+S19A	surface	eligible	3719	2	133	order uncertain	-160.05656594	264.88919528
+S19A	surface	matched	79	2	061	order uncertain	-276.87623758	276.00759653
+S19A	surface	matched	114	2	061	certain	-27.87402392	105.34245153
+S19A	surface	matched	174	4	061	order uncertain	-356.58922329	349.72078218
+S19A	surface	matched	239	2	061	certain	-89.58586014	167.56721987
+S19A	surface	matched	244	2	061	certain	-56.75652239	247.87530022
+S19A	surface	matched	278	3	061	order uncertain	-343.79595510	383.24411444
+S19A	surface	matched	307	2	061	order uncertain	194.29646779	575.34895179
+S19A	surface	matched	309	2	061	order uncertain	90.53226012	460.87258291
+S19A	surface	matched	320	3	061	order uncertain	25.91881864	202.00341164
+S19A	surface	matched	342	2	061	order uncertain	286.97281577	417.69860362
+S19A	surface	matched	364	2	061	certain	177.57708025	317.55390173
+S19A	surface	matched	366	2	061	certain	115.74939004	256.36995946
+S19A	surface	matched	411	2	061	certain	78.52242427	207.55911293
+S19A	surface	matched	415	2	061	certain	114.58660831	242.79383110
+S19A	surface	matched	562	3	061	order uncertain	-136.70844907	268.77566340
+S19A	surface	matched	570	2	061	certain	-180.61899916	236.10035867
+S19A	surface	matched	604	2	061	certain	-197.92547646	301.34003644
+S19A	surface	matched	610	2	061	order uncertain	-17.01745300	496.57921186
+S19A	surface	matched	731	2	061	order uncertain	77.78354324	426.07365566
+S19A	surface	matched	784	2	061	certain	-14.29414002	121.32550005
+S19A	surface	matched	860	2	061	certain	-27.85355372	97.95151337
+S19A	surface	matched	878	2	061	certain	55.02749027	188.17114674
+S19A	surface	matched	921	2	061	certain	90.10465200	229.99211016
+S19A	surface	matched	924	3	061	order uncertain	31.95579125	173.84696804
+S19A	surface	matched	957	3	061	certain	-122.15855280	115.24011169
+S19A	surface	matched	1011	2	061	certain	-0.13523952	385.51852203
+S19A	surface	matched	1161	2	061	certain	79.95149207	212.51426090
+S19A	surface	matched	1188	2	061	order uncertain	-99.97909972	325.55396361
+S19A	surface	matched	1236	2	061	order uncertain	-54.86446827	510.84125845
+S19A	surface	matched	1253	2	061	order uncertain	156.02845053	531.11487280
+S19A	surface	matched	1298	2	078	certain	-33.69934717	140.97846193
+S19A	surface	matched	1312	3	078	certain	-84.86150947	78.09286835
+S19A	surface	matched	1341	4	078	certain	20.86578845	151.06393931
+S19A	surface	matched	1366	3	078	certain	-2.34338326	136.03814560
+S19A	surface	matched	1369	4	078	certain	-29.81302814	109.87778789
+S19A	surface	matched	1403	4	078	certain	-51.36882582	118.42689972
+S19A	surface	matched	1439	3	078	certain	-6.26191110	139.19327138
+S19A	surface	matched	1529	2	085	certain	251.58244127	414.86468620
+S19A	surface	matched	1534	3	085	certain	-29.33283959	136.96419962
+S19A	surface	matched	1552	3	085	certain	-47.23307531	127.14783507
+S19A	surface	matched	1557	3	085	certain	9.66663710	186.04529263
+S19A	surface	matched	1560	2	085	certain	123.41051515	296.70556806
+S19A	surface	matched	1562	3	085	certain	-62.31953726	110.16749669
+S19A	surface	matched	1656	2	085	certain	95.37935029	227.08202504
+S19A	surface	matched	1659	2	085	certain	-56.15818808	75.88954724
+S19A	surface	matched	1687	3	085	order uncertain	53.03259335	222.10756738
+S19A	surface	matched	1689	2	085	certain	175.60467965	345.16478445
+S19A	surface	matched	1691	2	085	certain	65.12157503	234.37658692
+S19A	surface	matched	1695	2	085	certain	158.06250696	326.74679873
+S19A	surface	matched	1701	3	085	order uncertain	93.47575614	260.45889734
+S19A	surface	matched	1710	2	085	certain	250.33621994	413.98009839
+S19A	surface	matched	1712	2	085	order uncertain	257.02037276	420.46501130
+S19A	surface	matched	1764	2	085	certain	-13.80563040	136.01098484
+S19A	surface	matched	1778	3	085	certain	-68.75722883	89.77118800
+S19A	surface	matched	1794	2	085	certain	193.85742896	357.41169062
+S19A	surface	matched	1796	2	085	certain	138.20100322	301.67156422
+S19A	surface	matched	1798	3	085	certain	42.08864628	204.96388603
+S19A	surface	matched	1808	2	085	certain	218.64767112	370.57198571
+S19A	surface	matched	1860	3	085	order uncertain	-165.92785676	307.36223754
+S19A	surface	matched	1897	2	085	certain	251.13742139	410.93661449
+S19A	surface	matched	1899	2	085	certain	51.88782071	212.50795613
+S19A	surface	matched	1906	3	085	certain	18.13736521	184.29289884
+S19A	surface	matched	1919	2	085	certain	125.50407047	293.69429198
+S19A	surface	matched	1921	2	085	certain	211.78941451	379.23492105
+S19A	surface	matched	1934	2	085	certain	-11.50260736	180.54156596
+S19A	surface	matched	1972	3	090	certain	-56.13565206	85.70661131
+S19A	surface	matched	1984	4	090	certain	-33.06221306	111.29357280
+S19A	surface	matched	1987	3	090	order uncertain	81.11876409	227.48898755
+S19A	surface	matched	2076	2	090	order uncertain	-296.81937820	289.95073709
+S19A	surface	matched	2137	2	090	order uncertain	278.93925136	418.75703891
+S19A	surface	matched	2146	3	090	certain	22.67286690	150.00849379
+S19A	surface	matched	2180	2	090	certain	-51.04423406	80.30899331
+S19A	surface	matched	2199	3	090	certain	34.63255112	203.79122556
+S19A	surface	matched	2201	4	090	certain	-29.10413761	143.55741816
+S19A	surface	matched	2203	2	090	certain	123.20560649	298.91261149
+S19A	surface	matched	2205	2	090	certain	135.28188190	313.37136891
+S19A	surface	matched	2219	2	090	certain	93.52380615	240.49791151
+S19A	surface	matched	2225	2	090	order uncertain	-244.42193553	337.22462393
+S19A	surface	matched	2270	2	090	order uncertain	-202.80118408	324.99414426
+S19A	surface	matched	2836	3	097	order uncertain	-184.45318044	177.50133933
+S19A	surface	matched	2940	2	097	order uncertain	-144.37427270	322.18611407
+S19A	surface	matched	2946	3	097	order uncertain	-259.05968879	265.89104782
+S19A	surface	matched	2948	2	097	order uncertain	-172.15537387	366.35241347
+S19A	surface	matched	2950	2	097	order uncertain	-116.87675589	438.03552751
+S19A	surface	matched	3010	2	097	certain	-31.88300265	94.28836223
+S19A	surface	matched	3090	3	097	order uncertain	-156.50062322	293.31128940
+S19A	surface	matched	3100	4	103	no next		""
+S19A	surface	matched	3133	4	103	order uncertain	-171.79714868	266.64442733
+S19A	surface	matched	3135	4	103	order uncertain	-189.45206446	262.58342414
+S19A	surface	matched	3141	2	103	order uncertain	-168.85511987	324.54687047
+S19A	surface	matched	3191	2	103	order uncertain	83.12236089	421.01292584
+S19A	surface	matched	3193	2	103	order uncertain	-49.53640925	301.74048934
+S19A	surface	matched	3195	2	103	certain	-99.83572243	263.77545739
+S19A	surface	matched	3209	2	103	order uncertain	-56.72752894	477.63140936
+S19A	surface	matched	3246	2	106	order uncertain	-170.17922117	308.02718150
+S19A	surface	matched	3407	4	114	order uncertain	-418.11137767	549.75933283
+S19A	surface	matched	3413	3	114	order uncertain	-364.09340328	549.28610780
+S19A	surface	matched	3415	2	114	order uncertain	-262.25968603	634.57214032
+S19A	surface	matched	3419	2	114	order uncertain	-42.60694578	821.58872456
+S19A	surface	matched	3421	3	114	order uncertain	-317.26149656	527.52097860
+S19A	surface	matched	3423	2	114	order uncertain	-38.24798178	789.89594856
+S19A	surface	matched	3719	2	133	order uncertain	-160.05656594	264.88919528
+S19A	surface	extended	73	6	061	no next		""
+S19A	surface	extended	75	5	061	no next		""
+S19A	surface	extended	81	6	061	no next		""
+S19A	surface	extended	86	3	061	order uncertain	-357.55303242	360.69879141
+S19A	surface	extended	174	4	061	order uncertain	-356.58922329	349.72078218
+S19A	surface	extended	278	3	061	order uncertain	-343.79595510	383.24411444
+S19A	surface	extended	280	5	061	no next		""
+S19A	surface	extended	320	3	061	order uncertain	25.91881864	202.00341164
+S19A	surface	extended	346	5	061	no next		""
+S19A	surface	extended	401	18	061	no next		""
+S19A	surface	extended	406	15	061	order uncertain	-13.52779090	117.29721907
+S19A	surface	extended	451	5	061	no next		""
+S19A	surface	extended	483	6	061	no next		""
+S19A	surface	extended	504	5	061	no next		""
+S19A	surface	extended	517	5	061	no next		""
+S19A	surface	extended	562	3	061	order uncertain	-136.70844907	268.77566340
+S19A	surface	extended	580	5	061	no next		""
+S19A	surface	extended	871	12	061	order uncertain	-69.12737244	62.25873132
+S19A	surface	extended	924	3	061	order uncertain	31.95579125	173.84696804
+S19A	surface	extended	957	3	061	certain	-122.15855280	115.24011169
+S19A	surface	extended	1224	5	061	no next		""
+S19A	surface	extended	1227	5	061	no next		""
+S19A	surface	extended	1241	6	061	no next		""
+S19A	surface	extended	1312	3	078	certain	-84.86150947	78.09286835
+S19A	surface	extended	1341	4	078	certain	20.86578845	151.06393931
+S19A	surface	extended	1366	3	078	certain	-2.34338326	136.03814560
+S19A	surface	extended	1369	4	078	certain	-29.81302814	109.87778789
+S19A	surface	extended	1373	5	078	no next		""
+S19A	surface	extended	1403	4	078	certain	-51.36882582	118.42689972
+S19A	surface	extended	1408	5	078	no next		""
+S19A	surface	extended	1439	3	078	certain	-6.26191110	139.19327138
+S19A	surface	extended	1534	3	085	certain	-29.33283959	136.96419962
+S19A	surface	extended	1552	3	085	certain	-47.23307531	127.14783507
+S19A	surface	extended	1555	5	085	no next		""
+S19A	surface	extended	1557	3	085	certain	9.66663710	186.04529263
+S19A	surface	extended	1562	3	085	certain	-62.31953726	110.16749669
+S19A	surface	extended	1648	6	085	certain	-60.38110631	71.79586537
+S19A	surface	extended	1687	3	085	order uncertain	53.03259335	222.10756738
+S19A	surface	extended	1701	3	085	order uncertain	93.47575614	260.45889734
+S19A	surface	extended	1778	3	085	certain	-68.75722883	89.77118800
+S19A	surface	extended	1782	5	085	no next		""
+S19A	surface	extended	1798	3	085	certain	42.08864628	204.96388603
+S19A	surface	extended	1800	5	085	no next		""
+S19A	surface	extended	1829	5	085	no next		""
+S19A	surface	extended	1860	3	085	order uncertain	-165.92785676	307.36223754
+S19A	surface	extended	1862	5	085	no next		""
+S19A	surface	extended	1878	5	085	no next		""
+S19A	surface	extended	1906	3	085	certain	18.13736521	184.29289884
+S19A	surface	extended	1970	5	090	no next		""
+S19A	surface	extended	1972	3	090	certain	-56.13565206	85.70661131
+S19A	surface	extended	1984	4	090	certain	-33.06221306	111.29357280
+S19A	surface	extended	1987	3	090	order uncertain	81.11876409	227.48898755
+S19A	surface	extended	1990	5	090	no next		""
+S19A	surface	extended	2146	3	090	certain	22.67286690	150.00849379
+S19A	surface	extended	2195	5	090	no next		""
+S19A	surface	extended	2197	4	090	certain	24.70206517	190.56463389
+S19A	surface	extended	2199	3	090	certain	34.63255112	203.79122556
+S19A	surface	extended	2201	4	090	certain	-29.10413761	143.55741816
+S19A	surface	extended	2227	5	090	no next		""
+S19A	surface	extended	2671	5	090	no next		""
+S19A	surface	extended	2673	5	090	no next		""
+S19A	surface	extended	2832	5	097	no next		""
+S19A	surface	extended	2836	3	097	order uncertain	-184.45318044	177.50133933
+S19A	surface	extended	2932	5	097	no next		""
+S19A	surface	extended	2946	3	097	order uncertain	-259.05968879	265.89104782
+S19A	surface	extended	3090	3	097	order uncertain	-156.50062322	293.31128940
+S19A	surface	extended	3100	4	103	no next		""
+S19A	surface	extended	3133	4	103	order uncertain	-171.79714868	266.64442733
+S19A	surface	extended	3135	4	103	order uncertain	-189.45206446	262.58342414
+S19A	surface	extended	3137	6	103	order uncertain	-237.94308644	231.09104532
+S19A	surface	extended	3139	3	103	order uncertain	-244.41418318	237.54554206
+S19A	surface	extended	3231	9	106	no next		""
+S19A	surface	extended	3233	8	106	order uncertain	-167.84961506	201.61437436
+S19A	surface	extended	3237	7	106	no next		""
+S19A	surface	extended	3405	5	114	no next		""
+S19A	surface	extended	3407	4	114	order uncertain	-418.11137767	549.75933283
+S19A	surface	extended	3409	5	114	no next		""
+S19A	surface	extended	3413	3	114	order uncertain	-364.09340328	549.28610780
+S19A	surface	extended	3421	3	114	order uncertain	-317.26149656	527.52097860
+S19A	surface	extended	3538	5	119	no next		""
+S19A	surface	extended	3894	9	133	order uncertain	72.82023219	199.68954743
+S19A	surface	joint	114	2	061	certain	-27.87402392	105.34245153
+S19A	surface	joint	239	2	061	certain	-89.58586014	167.56721987
+S19A	surface	joint	244	2	061	certain	-56.75652239	247.87530022
+S19A	surface	joint	278	3	061	order uncertain	-343.79595510	383.24411444
+S19A	surface	joint	320	3	061	order uncertain	25.91881864	202.00341164
+S19A	surface	joint	342	2	061	order uncertain	286.97281577	417.69860362
+S19A	surface	joint	364	2	061	certain	177.57708025	317.55390173
+S19A	surface	joint	366	2	061	certain	115.74939004	256.36995946
+S19A	surface	joint	570	2	061	certain	-180.61899916	236.10035867
+S19A	surface	joint	731	2	061	order uncertain	77.78354324	426.07365566
+S19A	surface	joint	784	2	061	certain	-14.29414002	121.32550005
+S19A	surface	joint	921	2	061	certain	90.10465200	229.99211016
+S19A	surface	joint	1011	2	061	certain	-0.13523952	385.51852203
+S19A	surface	joint	1188	2	061	order uncertain	-99.97909972	325.55396361
+S19A	surface	joint	1236	2	061	order uncertain	-54.86446827	510.84125845
+S19A	surface	joint	1403	4	078	certain	-51.36882582	118.42689972
+S19A	surface	joint	1439	3	078	certain	-6.26191110	139.19327138
+S19A	surface	joint	1529	2	085	certain	251.58244127	414.86468620
+S19A	surface	joint	1534	3	085	certain	-29.33283959	136.96419962
+S19A	surface	joint	1552	3	085	certain	-47.23307531	127.14783507
+S19A	surface	joint	1557	3	085	certain	9.66663710	186.04529263
+S19A	surface	joint	1560	2	085	certain	123.41051515	296.70556806
+S19A	surface	joint	1562	3	085	certain	-62.31953726	110.16749669
+S19A	surface	joint	1659	2	085	certain	-56.15818808	75.88954724
+S19A	surface	joint	1687	3	085	order uncertain	53.03259335	222.10756738
+S19A	surface	joint	1689	2	085	certain	175.60467965	345.16478445
+S19A	surface	joint	1691	2	085	certain	65.12157503	234.37658692
+S19A	surface	joint	1701	3	085	order uncertain	93.47575614	260.45889734
+S19A	surface	joint	1710	2	085	certain	250.33621994	413.98009839
+S19A	surface	joint	1712	2	085	order uncertain	257.02037276	420.46501130
+S19A	surface	joint	1764	2	085	certain	-13.80563040	136.01098484
+S19A	surface	joint	1778	3	085	certain	-68.75722883	89.77118800
+S19A	surface	joint	1794	2	085	certain	193.85742896	357.41169062
+S19A	surface	joint	1796	2	085	certain	138.20100322	301.67156422
+S19A	surface	joint	1798	3	085	certain	42.08864628	204.96388603
+S19A	surface	joint	1860	3	085	order uncertain	-165.92785676	307.36223754
+S19A	surface	joint	1897	2	085	certain	251.13742139	410.93661449
+S19A	surface	joint	1919	2	085	certain	125.50407047	293.69429198
+S19A	surface	joint	1921	2	085	certain	211.78941451	379.23492105
+S19A	surface	joint	1934	2	085	certain	-11.50260736	180.54156596
+S19A	surface	joint	1972	3	090	certain	-56.13565206	85.70661131
+S19A	surface	joint	1984	4	090	certain	-33.06221306	111.29357280
+S19A	surface	joint	1987	3	090	order uncertain	81.11876409	227.48898755
+S19A	surface	joint	2940	2	097	order uncertain	-144.37427270	322.18611407
+S19A	surface	joint	2946	3	097	order uncertain	-259.05968879	265.89104782
+S19A	surface	joint	3090	3	097	order uncertain	-156.50062322	293.31128940
+S19A	surface	joint	3191	2	103	order uncertain	83.12236089	421.01292584
+S19A	surface	joint	3193	2	103	order uncertain	-49.53640925	301.74048934
+S19A	surface	joint	3195	2	103	certain	-99.83572243	263.77545739
+S19A	surface	joint	3209	2	103	order uncertain	-56.72752894	477.63140936
+S19A	surface	joint	3246	2	106	order uncertain	-170.17922117	308.02718150
+S19A	surface	joint	3407	4	114	order uncertain	-418.11137767	549.75933283
+S19A	surface	joint	3413	3	114	order uncertain	-364.09340328	549.28610780
+S19A	surface	joint	3415	2	114	order uncertain	-262.25968603	634.57214032
+S19A	surface	joint	3419	2	114	order uncertain	-42.60694578	821.58872456
+S19A	surface	joint	3421	3	114	order uncertain	-317.26149656	527.52097860
+S19A	surface	joint	3423	2	114	order uncertain	-38.24798178	789.89594856
+S19A	surface	joint_ipi	278	3	061	order uncertain	-343.79595510	383.24411444
+S19A	surface	joint_ipi	342	2	061	order uncertain	286.97281577	417.69860362
+S19A	surface	joint_ipi	364	2	061	certain	177.57708025	317.55390173
+S19A	surface	joint_ipi	366	2	061	certain	115.74939004	256.36995946
+S19A	surface	joint_ipi	570	2	061	certain	-180.61899916	236.10035867
+S19A	surface	joint_ipi	1011	2	061	certain	-0.13523952	385.51852203
+S19A	surface	joint_ipi	1188	2	061	order uncertain	-99.97909972	325.55396361
+S19A	surface	joint_ipi	1236	2	061	order uncertain	-54.86446827	510.84125845
+S19A	surface	joint_ipi	1439	3	078	certain	-6.26191110	139.19327138
+S19A	surface	joint_ipi	1529	2	085	certain	251.58244127	414.86468620
+S19A	surface	joint_ipi	1534	3	085	certain	-29.33283959	136.96419962
+S19A	surface	joint_ipi	1552	3	085	certain	-47.23307531	127.14783507
+S19A	surface	joint_ipi	1557	3	085	certain	9.66663710	186.04529263
+S19A	surface	joint_ipi	1560	2	085	certain	123.41051515	296.70556806
+S19A	surface	joint_ipi	1562	3	085	certain	-62.31953726	110.16749669
+S19A	surface	joint_ipi	1710	2	085	certain	250.33621994	413.98009839
+S19A	surface	joint_ipi	1712	2	085	order uncertain	257.02037276	420.46501130
+S19A	surface	joint_ipi	1764	2	085	certain	-13.80563040	136.01098484
+S19A	surface	joint_ipi	2946	3	097	order uncertain	-259.05968879	265.89104782
+S19A	surface	joint_ipi	3209	2	103	order uncertain	-56.72752894	477.63140936
+S19A	surface	joint_ipi	3246	2	106	order uncertain	-170.17922117	308.02718150
+S19A	surface	joint_ipi	3407	4	114	order uncertain	-418.11137767	549.75933283
+S19A	surface	joint_ipi	3413	3	114	order uncertain	-364.09340328	549.28610780
+S19A	surface	joint_ipi	3415	2	114	order uncertain	-262.25968603	634.57214032
+S19A	surface	joint_ipi	3419	2	114	order uncertain	-42.60694578	821.58872456
+S19A	surface	joint_ipi	3421	3	114	order uncertain	-317.26149656	527.52097860
+S19A	surface	joint_ipi	3423	2	114	order uncertain	-38.24798178	789.89594856
+collapsed	direct	matched	79	2	061	certain	-32.85622831	31.98758726
+collapsed	direct	matched	114	2	061	certain	6.31475459	71.16640514
+collapsed	direct	matched	174	4	061	certain	-35.85582835	28.98738724
+collapsed	direct	matched	239	2	061	certain	6.56482958	71.41653015
+collapsed	direct	matched	244	2	061	certain	63.20916515	128.07219572
+collapsed	direct	matched	278	3	061	certain	-12.69984395	52.14800330
+collapsed	direct	matched	307	2	061	certain	352.15527054	417.07609611
+collapsed	direct	matched	309	2	061	certain	243.09117695	307.99018752
+collapsed	direct	matched	320	3	061	certain	81.43234283	146.29901840
+collapsed	direct	matched	342	2	061	certain	319.91679438	384.83117162
+collapsed	direct	matched	364	2	061	certain	215.10187588	279.99528803
+collapsed	direct	matched	366	2	061	certain	153.57512855	218.45623413
+collapsed	direct	matched	411	2	061	certain	110.58772729	175.46023453
+collapsed	direct	matched	415	2	061	certain	146.22586348	211.10549905
+collapsed	direct	matched	562	3	061	certain	33.62042402	98.47753626
+collapsed	direct	matched	570	2	061	certain	-4.68404553	60.16540504
+collapsed	direct	matched	604	2	061	certain	19.28015805	84.13440194
+collapsed	direct	matched	610	2	061	certain	207.41134493	272.30321882
+collapsed	direct	matched	731	2	061	certain	219.40184588	284.29611811
+collapsed	direct	matched	784	2	061	certain	21.08837722	85.94298280
+collapsed	direct	matched	860	2	061	certain	2.62352371	67.47443595
+collapsed	direct	matched	878	2	061	certain	89.17326874	154.04149265
+collapsed	direct	matched	921	2	061	certain	127.61042502	192.48633714
+collapsed	direct	matched	924	3	061	certain	70.49173689	135.35622412
+collapsed	direct	matched	957	3	061	certain	-35.88082585	28.96238474
+collapsed	direct	matched	1011	2	061	certain	160.29105696	225.17350585
+collapsed	direct	matched	1161	2	061	certain	113.78750731	178.66065457
+collapsed	direct	matched	1188	2	061	certain	80.41784428	145.28431693
+collapsed	direct	matched	1236	2	061	certain	195.28755731	260.17700620
+collapsed	direct	matched	1253	2	061	certain	310.64922114	375.56174468
+collapsed	direct	matched	1298	2	078	certain	21.20496557	86.05959446
+collapsed	direct	matched	1312	3	078	certain	-35.80593334	29.03729223
+collapsed	direct	matched	1341	4	078	certain	53.54553151	118.40662916
+collapsed	direct	matched	1366	3	078	certain	34.42034403	99.27761626
+collapsed	direct	matched	1369	4	078	certain	7.60642542	72.45833434
+collapsed	direct	matched	1403	4	078	certain	1.10697537	65.95758426
+collapsed	direct	matched	1439	3	078	certain	34.03708235	98.89427793
+collapsed	direct	matched	1529	2	085	certain	300.79340672	365.70395890
+collapsed	direct	matched	1534	3	085	certain	21.38834723	86.24301280
+collapsed	direct	matched	1552	3	085	certain	7.53143292	72.38332683
+collapsed	direct	matched	1557	3	085	certain	65.42564350	130.28911741
+collapsed	direct	matched	1560	2	085	certain	177.60852521	242.49443795
+collapsed	direct	matched	1562	3	085	certain	-8.50036390	56.34832333
+collapsed	direct	matched	1656	2	085	certain	128.79420664	193.67035554
+collapsed	direct	matched	1659	2	085	certain	-22.55725821	42.28861736
+collapsed	direct	matched	1687	3	085	certain	105.13837223	170.00978948
+collapsed	direct	matched	1689	2	085	certain	227.95109095	292.84707321
+collapsed	direct	matched	1691	2	085	certain	117.31215485	182.18600710
+collapsed	direct	matched	1695	2	085	certain	209.94449161	274.83687219
+collapsed	direct	matched	1701	3	085	certain	144.52603346	209.40532903
+collapsed	direct	matched	1710	2	085	certain	299.70221584	364.61254976
+collapsed	direct	matched	1712	2	085	certain	306.28835723	371.20000850
+collapsed	direct	matched	1764	2	085	certain	28.68761730	93.54374288
+collapsed	direct	matched	1778	3	085	certain	-21.91602234	42.92998150
+collapsed	direct	matched	1794	2	085	certain	243.19956611	308.09859836
+collapsed	direct	matched	1796	2	085	certain	187.48843722	252.37632613
+collapsed	direct	matched	1798	3	085	certain	91.08977709	155.95838434
+collapsed	direct	matched	1808	2	085	certain	262.10597547	327.00878938
+collapsed	direct	matched	1860	3	085	certain	38.31995407	103.17800630
+collapsed	direct	matched	1897	2	085	certain	298.60232583	363.51243975
+collapsed	direct	matched	1899	2	085	certain	99.76380968	164.63415192
+collapsed	direct	matched	1906	3	085	certain	68.79190687	133.65605411
+collapsed	direct	matched	1919	2	085	certain	177.14407166	242.02989149
+collapsed	direct	matched	1921	2	085	certain	263.03878218	327.94178268
+collapsed	direct	matched	1934	2	085	certain	52.08527753	116.94608311
+collapsed	direct	matched	1972	3	090	certain	-17.63795014	47.20890939
+collapsed	direct	matched	1984	4	090	certain	6.68981708	71.54154266
+collapsed	direct	matched	1987	3	090	certain	121.86989907	186.74466297
+collapsed	direct	matched	2076	2	090	certain	-35.85592834	28.98728723
+collapsed	direct	matched	2137	2	090	certain	316.30885518	381.22251075
+collapsed	direct	matched	2146	3	090	certain	53.91009505	118.77126563
+collapsed	direct	matched	2180	2	090	certain	-17.79103483	47.05579408
+collapsed	direct	matched	2197	3	090	certain	75.23906216	140.10449895
+collapsed	direct	matched	2199	3	090	certain	86.79910615	151.66685519
+collapsed	direct	matched	2201	4	090	certain	24.81300476	89.66835534
+collapsed	direct	matched	2203	2	090	certain	178.66431963	243.55044355
+collapsed	direct	matched	2205	2	090	certain	191.88469759	256.77346585
+collapsed	direct	matched	2219	2	090	certain	134.56862920	199.44593310
+collapsed	direct	matched	2225	2	090	certain	14.06987907	78.92308081
+collapsed	direct	matched	2270	2	090	certain	28.66841922	93.52454096
+collapsed	direct	matched	2836	3	097	certain	-35.89752418	28.94568307
+collapsed	direct	matched	2940	2	097	certain	56.56282978	121.42453095
+collapsed	direct	matched	2946	3	097	certain	-29.00661328	35.83797230
+collapsed	direct	matched	2948	2	097	certain	64.75901016	129.62235074
+collapsed	direct	matched	2950	2	097	certain	128.31105496	193.18710721
+collapsed	direct	matched	3010	2	097	certain	-1.22239170	63.62775128
+collapsed	direct	matched	3090	3	097	certain	36.04488157	100.90247875
+collapsed	direct	matched	3100	4	103	no next		""
+collapsed	direct	matched	3133	4	103	certain	15.05568049	79.90907941
+collapsed	direct	matched	3135	4	103	certain	4.14007206	68.99128763
+collapsed	direct	matched	3141	2	103	certain	45.46923914	110.32872137
+collapsed	direct	matched	3191	2	103	certain	219.76011005	284.65445395
+collapsed	direct	matched	3193	2	103	certain	93.75611045	158.62525103
+collapsed	direct	matched	3195	2	103	certain	49.61882418	114.47913642
+collapsed	direct	matched	3209	2	103	certain	178.23806226	243.12410091
+collapsed	direct	matched	3246	2	106	certain	36.49513655	101.35282378
+collapsed	direct	matched	3407	4	114	certain	33.31215485	98.16920542
+collapsed	direct	matched	3413	3	114	certain	60.06777928	124.93018152
+collapsed	direct	matched	3415	2	114	certain	153.50013605	218.38122662
+collapsed	direct	matched	3419	2	114	certain	356.58542752	421.50713922
+collapsed	direct	matched	3421	3	114	certain	72.57492857	137.43983248
+collapsed	direct	matched	3423	2	114	certain	343.02818324	407.94718322
+collapsed	direct	matched	3719	2	133	certain	20.05508055	84.90947945
+stress	direct	matched	79	2	061	certain	38.98658740	103.84477298
+stress	direct	matched	114	2	061	certain	6.31475459	71.16640514
+stress	direct	matched	140	3	061	certain	10.83110295	75.68365687
+stress	direct	matched	174	4	061	certain	166.28315775	231.16680518
+stress	direct	matched	239	2	061	certain	6.56482958	71.41653015
+stress	direct	matched	244	2	061	certain	63.20916515	128.07219572
+stress	direct	matched	278	3	061	certain	-12.69984395	52.14800330
+stress	direct	matched	307	2	061	certain	352.15527054	417.07609611
+stress	direct	matched	309	2	061	certain	243.09117695	307.99018752
+stress	direct	matched	320	3	061	certain	81.43234283	146.29901840
+stress	direct	matched	342	2	061	certain	319.91679438	384.83117162
+stress	direct	matched	364	2	061	certain	215.10187588	279.99528803
+stress	direct	matched	366	2	061	certain	153.57512855	218.45623413
+stress	direct	matched	411	2	061	certain	110.58772729	175.46023453
+stress	direct	matched	415	2	061	certain	146.22586348	211.10549905
+stress	direct	matched	562	3	061	certain	33.62042402	98.47753626
+stress	direct	matched	570	2	061	certain	-4.68404553	60.16540504
+stress	direct	matched	604	2	061	certain	19.28015805	84.13440194
+stress	direct	matched	610	2	061	certain	207.41134493	272.30321882
+stress	direct	matched	731	2	061	certain	219.40184588	284.29611811
+stress	direct	matched	784	2	061	certain	21.08837722	85.94298280
+stress	direct	matched	860	2	061	certain	2.62352371	67.47443595
+stress	direct	matched	921	2	061	certain	127.61042502	192.48633714
+stress	direct	matched	924	3	061	certain	70.49173689	135.35622412
+stress	direct	matched	957	3	061	no next		""
+stress	direct	matched	1011	2	061	certain	160.29105696	225.17350585
+stress	direct	matched	1161	2	061	certain	113.78750731	178.66065457
+stress	direct	matched	1188	2	061	certain	80.41784428	145.28431693
+stress	direct	matched	1236	2	061	certain	195.28755731	260.17700620
+stress	direct	matched	1253	2	061	certain	310.64922114	375.56174468
+stress	direct	matched	1298	2	078	certain	21.20496557	86.05959446
+stress	direct	matched	1312	3	078	certain	149.06727933	213.94748325
+stress	direct	matched	1341	4	078	certain	53.54553151	118.40662916
+stress	direct	matched	1366	3	078	certain	34.42034403	99.27761626
+stress	direct	matched	1403	4	078	certain	1.10697537	65.95758426
+stress	direct	matched	1439	3	078	certain	34.03708235	98.89427793
+stress	direct	matched	1529	2	085	certain	300.79340672	365.70395890
+stress	direct	matched	1534	3	085	certain	21.38834723	86.24301280
+stress	direct	matched	1552	3	085	certain	7.53143292	72.38332683
+stress	direct	matched	1557	3	085	certain	65.42564350	130.28911741
+stress	direct	matched	1560	2	085	certain	177.60852521	242.49443795
+stress	direct	matched	1562	3	085	certain	-8.50036390	56.34832333
+stress	direct	matched	1656	2	085	certain	128.79420664	193.67035554
+stress	direct	matched	1659	2	085	certain	-22.55725821	42.28861736
+stress	direct	matched	1687	3	085	certain	105.13837223	170.00978948
+stress	direct	matched	1689	2	085	certain	227.95109095	292.84707321
+stress	direct	matched	1691	2	085	certain	117.31215485	182.18600710
+stress	direct	matched	1695	2	085	certain	209.94449161	274.83687219
+stress	direct	matched	1701	3	085	certain	144.52603346	209.40532903
+stress	direct	matched	1710	2	085	certain	299.70221584	364.61254976
+stress	direct	matched	1712	2	085	certain	306.28835723	371.20000850
+stress	direct	matched	1764	2	085	certain	28.68761730	93.54374288
+stress	direct	matched	1778	3	085	certain	-21.91602234	42.92998150
+stress	direct	matched	1794	2	085	certain	243.19956611	308.09859836
+stress	direct	matched	1796	2	085	certain	187.48843722	252.37632613
+stress	direct	matched	1798	3	085	certain	91.08977709	155.95838434
+stress	direct	matched	1808	2	085	certain	262.10597547	327.00878938
+stress	direct	matched	1860	3	085	certain	38.31995407	103.17800630
+stress	direct	matched	1874	4	085	certain	136.63522254	201.51293980
+stress	direct	matched	1897	2	085	certain	298.60232583	363.51243975
+stress	direct	matched	1899	2	085	certain	99.76380968	164.63415192
+stress	direct	matched	1906	3	085	certain	68.79190687	133.65605411
+stress	direct	matched	1919	2	085	certain	177.14407166	242.02989149
+stress	direct	matched	1921	2	085	certain	263.03878218	327.94178268
+stress	direct	matched	1934	2	085	certain	52.08527753	116.94608311
+stress	direct	matched	1972	3	090	certain	-17.63795014	47.20890939
+stress	direct	matched	1984	4	090	certain	6.68981708	71.54154266
+stress	direct	matched	1987	3	090	certain	121.86989907	186.74466297
+stress	direct	matched	2076	2	090	certain	38.82830323	103.68645715
+stress	direct	matched	2137	2	090	certain	316.30885518	381.22251075
+stress	direct	matched	2146	3	090	certain	53.91009505	118.77126563
+stress	direct	matched	2180	2	090	certain	-17.79103483	47.05579408
+stress	direct	matched	2199	3	090	certain	86.79910615	151.66685519
+stress	direct	matched	2201	4	090	certain	24.81300476	89.66835534
+stress	direct	matched	2203	2	090	certain	178.66431963	243.55044355
+stress	direct	matched	2205	2	090	certain	191.88469759	256.77346585
+stress	direct	matched	2219	2	090	certain	134.56862920	199.44593310
+stress	direct	matched	2225	2	090	certain	14.06987907	78.92308081
+stress	direct	matched	2270	2	090	certain	28.66841922	93.52454096
+stress	direct	matched	2836	3	097	certain	33.67881818	98.53594210
+stress	direct	matched	2940	2	097	certain	56.56282978	121.42453095
+stress	direct	matched	2946	3	097	certain	101.08867719	165.95928443
+stress	direct	matched	2948	2	097	certain	351.63862220	416.55934444
+stress	direct	matched	2950	2	097	certain	128.31105496	193.18710721
+stress	direct	matched	2989	2	097	certain	123.41144492	188.28651715
+stress	direct	matched	3010	2	097	certain	-1.22239170	63.62775128
+stress	direct	matched	3090	3	097	certain	36.04488157	100.90247875
+stress	direct	matched	3100	4	103	no next		""
+stress	direct	matched	3133	4	103	certain	15.05568049	79.90907941
+stress	direct	matched	3135	4	103	certain	4.14007206	68.99128763
+stress	direct	matched	3141	2	103	certain	45.46923914	110.32872137
+stress	direct	matched	3191	2	103	certain	219.76011005	284.65445395
+stress	direct	matched	3193	2	103	certain	93.75611045	158.62525103
+stress	direct	matched	3195	2	103	certain	49.61882418	114.47913642
+stress	direct	matched	3209	2	103	certain	178.23806226	243.12410091
+stress	direct	matched	3246	2	106	certain	299.00228583	363.91247975
+stress	direct	matched	3407	4	114	certain	33.31215485	98.16920542
+stress	direct	matched	3413	3	114	certain	60.06777928	124.93018152
+stress	direct	matched	3415	2	114	certain	153.50013605	218.38122662
+stress	direct	matched	3419	2	114	certain	356.58542752	421.50713922
+stress	direct	matched	3421	3	114	certain	72.57492857	137.43983248
+stress	direct	matched	3423	2	114	certain	343.02818324	407.94718322
+stress	direct	matched	3457	2	115	no next		""
+stress	direct	matched	3702	2	133	certain	39.47823824	104.33652215
+stress	direct	matched	3719	2	133	certain	20.05508055	84.90947945
+S01	direct	matched	79	2	061	certain	-32.85622831	31.98758726
+S01	direct	matched	114	2	061	certain	6.31475459	71.16640514
+S01	direct	matched	174	4	061	certain	-35.85582835	28.98738724
+S01	direct	matched	186	4	061	certain	57.70031603	122.56224473
+S01	direct	matched	242	2	061	certain	6.56482958	71.41653015
+S01	direct	matched	247	2	061	certain	63.20916515	128.07219572
+S01	direct	matched	281	3	061	certain	-12.69984395	52.14800330
+S01	direct	matched	297	2	061	certain	-6.46886705	58.38022652
+S01	direct	matched	311	2	061	certain	352.15527054	417.07609611
+S01	direct	matched	313	2	061	certain	243.09117695	307.99018752
+S01	direct	matched	324	3	061	certain	81.43234283	146.29901840
+S01	direct	matched	346	2	061	certain	319.91679438	384.83117162
+S01	direct	matched	368	2	061	certain	215.10187588	279.99528803
+S01	direct	matched	370	2	061	certain	153.57512855	218.45623413
+S01	direct	matched	417	2	061	certain	110.58772729	175.46023453
+S01	direct	matched	421	2	061	certain	146.22586348	211.10549905
+S01	direct	matched	568	3	061	certain	33.62042402	98.47753626
+S01	direct	matched	576	2	061	certain	-4.68404553	60.16540504
+S01	direct	matched	610	2	061	certain	19.28015805	84.13440194
+S01	direct	matched	616	2	061	certain	207.41134493	272.30321882
+S01	direct	matched	738	2	061	certain	219.40184588	284.29611811
+S01	direct	matched	791	2	061	certain	21.08837722	85.94298280
+S01	direct	matched	868	2	061	certain	2.62352371	67.47443595
+S01	direct	matched	888	2	061	certain	89.17326874	154.04149265
+S01	direct	matched	933	2	061	certain	127.61042502	192.48633714
+S01	direct	matched	936	3	061	certain	70.49173689	135.35622412
+S01	direct	matched	969	3	061	certain	-35.88082585	28.96238474
+S01	direct	matched	1023	2	061	certain	160.29105696	225.17350585
+S01	direct	matched	1174	2	061	certain	113.78750731	178.66065457
+S01	direct	matched	1201	2	061	certain	80.41784428	145.28431693
+S01	direct	matched	1249	2	061	certain	195.28755731	260.17700620
+S01	direct	matched	1265	2	061	certain	203.49513655	268.38622712
+S01	direct	matched	1267	2	061	certain	310.64922114	375.56174468
+S01	direct	matched	1312	2	078	certain	21.20496557	86.05959446
+S01	direct	matched	1326	3	078	certain	-35.80593334	29.03729223
+S01	direct	matched	1356	4	078	certain	53.54553151	118.40662916
+S01	direct	matched	1382	3	078	certain	34.42034403	99.27761626
+S01	direct	matched	1385	4	078	certain	7.60642542	72.45833434
+S01	direct	matched	1420	4	078	certain	1.10697537	65.95758426
+S01	direct	matched	1456	3	078	certain	34.03708235	98.89427793
+S01	direct	matched	1553	2	085	certain	300.79340672	365.70395890
+S01	direct	matched	1558	3	085	certain	21.38834723	86.24301280
+S01	direct	matched	1576	3	085	certain	7.53143292	72.38332683
+S01	direct	matched	1581	3	085	certain	65.42564350	130.28911741
+S01	direct	matched	1584	2	085	certain	177.60852521	242.49443795
+S01	direct	matched	1586	3	085	certain	-8.50036390	56.34832333
+S01	direct	matched	1684	2	085	certain	128.79420664	193.67035554
+S01	direct	matched	1687	2	085	certain	-22.55725821	42.28861736
+S01	direct	matched	1715	3	085	certain	105.13837223	170.00978948
+S01	direct	matched	1717	2	085	certain	227.95109095	292.84707321
+S01	direct	matched	1719	2	085	certain	117.31215485	182.18600710
+S01	direct	matched	1723	2	085	certain	209.94449161	274.83687219
+S01	direct	matched	1729	3	085	certain	144.52603346	209.40532903
+S01	direct	matched	1738	2	085	certain	299.70221584	364.61254976
+S01	direct	matched	1740	2	085	certain	306.28835723	371.20000850
+S01	direct	matched	1794	2	085	certain	28.68761730	93.54374288
+S01	direct	matched	1808	3	085	certain	-21.91602234	42.92998150
+S01	direct	matched	1824	2	085	certain	243.19956611	308.09859836
+S01	direct	matched	1826	2	085	certain	187.48843722	252.37632613
+S01	direct	matched	1828	3	085	certain	91.08977709	155.95838434
+S01	direct	matched	1838	2	085	certain	262.10597547	327.00878938
+S01	direct	matched	1890	3	085	certain	38.31995407	103.17800630
+S01	direct	matched	1930	2	085	certain	298.60232583	363.51243975
+S01	direct	matched	1932	2	085	certain	99.76380968	164.63415192
+S01	direct	matched	1939	3	085	certain	68.79190687	133.65605411
+S01	direct	matched	1952	2	085	certain	177.14407166	242.02989149
+S01	direct	matched	1954	2	085	certain	263.03878218	327.94178268
+S01	direct	matched	1967	2	085	certain	52.08527753	116.94608311
+S01	direct	matched	2005	3	090	certain	-17.63795014	47.20890939
+S01	direct	matched	2017	4	090	certain	6.68981708	71.54154266
+S01	direct	matched	2020	3	090	certain	121.86989907	186.74466297
+S01	direct	matched	2109	2	090	certain	-35.85592834	28.98728723
+S01	direct	matched	2171	2	090	certain	316.30885518	381.22251075
+S01	direct	matched	2180	3	090	certain	53.91009505	118.77126563
+S01	direct	matched	2214	2	090	certain	-17.79103483	47.05579408
+S01	direct	matched	2231	3	090	certain	75.23426264	140.09969847
+S01	direct	matched	2233	3	090	certain	86.79910615	151.66685519
+S01	direct	matched	2235	4	090	certain	24.81300476	89.66835534
+S01	direct	matched	2237	2	090	certain	178.66431963	243.55044355
+S01	direct	matched	2239	2	090	certain	191.88469759	256.77346585
+S01	direct	matched	2253	2	090	certain	134.56862920	199.44593310
+S01	direct	matched	2259	2	090	certain	14.06987907	78.92308081
+S01	direct	matched	2304	2	090	certain	28.66841922	93.52454096
+S01	direct	matched	2874	3	097	certain	-35.89752418	28.94568307
+S01	direct	matched	2978	2	097	certain	56.56282978	121.42453095
+S01	direct	matched	2984	3	097	certain	-29.00661328	35.83797230
+S01	direct	matched	2986	2	097	certain	64.75901016	129.62235074
+S01	direct	matched	2988	2	097	certain	128.31105496	193.18710721
+S01	direct	matched	3048	2	097	certain	-1.22239170	63.62775128
+S01	direct	matched	3128	3	097	certain	36.04488157	100.90247875
+S01	direct	matched	3152	2	106	certain	36.49513655	101.35282378
+S01	direct	matched	3313	4	114	certain	33.31215485	98.16920542
+S01	direct	matched	3319	3	114	certain	60.06777928	124.93018152
+S01	direct	matched	3321	2	114	certain	153.50013605	218.38122662
+S01	direct	matched	3325	2	114	certain	356.58542752	421.50713922
+S01	direct	matched	3327	3	114	certain	72.57492857	137.43983248
+S01	direct	matched	3329	2	114	certain	343.02818324	407.94718322
+May	direct	matched	30002	2	May	certain	267.60377968	332.50769327
+May	direct	matched	30024	2	May	certain	135.49360370	200.37109261
+May	direct	matched	30026	4	May	certain	68.11700736	132.98101960
+May	direct	matched	40003	4	May	certain	6.88710935	71.73887439
+May	direct	matched	40005	4	May	certain	11.67265180	76.52537404
+May	direct	matched	40007	3	May	certain	34.64239782	99.49971447
+May	direct	matched	50033	4	May	certain	97.78070799	162.65065357
+May	direct	matched	70018	2	May	certain	298.26066000	363.17070557
+May	direct	matched	110013	2	May	certain	39.55319674	104.41149565
+May	direct	matched	110041	2	May	certain	76.27533153	141.14097560
+May	direct	matched	110057	3	May	certain	-5.40897304	59.44033253
+May	direct	matched	110062	2	May	certain	275.54626544	340.45176768

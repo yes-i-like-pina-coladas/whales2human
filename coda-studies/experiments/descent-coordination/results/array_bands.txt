@@ -1,0 +1,106 @@
+verified S08 minutes 4
+{'all': 2360, 'likely': 715}
+SET (429, 430, 431) [5, 9, 10]
+  minute 1706_20170719_004046_861 clip samples 0
+ band (2000, 18000)
+  template ms, hits, rival, shifted, passes 2 [5, 8, 10] 0 [0 0] True
+  template ms, hits, rival, shifted, passes 1 [5, 7, 10] 0 [0 0] False
+  template ms, hits, rival, shifted, passes 4 [5, 7, 10] 0 [0 0] False
+  continuous total groups, identified 4 [429, 430, 431]
+  fourth group 3 -19.2161 relative span ms [1919.13 2181.89] gaps ms [137.716 125.048]
+  neighboring rows <30s and within .25 ms 6
+  ordered max matches (0, 2) (0, 2) (1, 1)
+ pair 429 430 modeled onset offsets across array ms [112.78  112.748 112.716 111.5   111.468 111.436]
+  channel, onset us, better, choices, top, ±2 ms, top and ineligible deletions 0 (112804, 101, 168, False) [False, False] 0 2
+  channel, onset us, better, choices, top, ±2 ms, top and ineligible deletions 1 (112760, 101, 168, False) [False, False] 0 2
+  channel, onset us, better, choices, top, ±2 ms, top and ineligible deletions 2 (112726, 101, 168, False) [False, False] 0 2
+  channel, onset us, better, choices, top, ±2 ms, top and ineligible deletions 3 (111502, 96, 168, False) [False, False] 0 2
+  channel, onset us, better, choices, top, ±2 ms, top and ineligible deletions 4 (111476, 97, 168, False) [False, False] 0 2
+  channel, onset us, better, choices, top, ±2 ms, top and ineligible deletions 5 (111442, 95, 168, False) [False, False] 0 2
+ pair 430 431 modeled onset offsets across array ms [91.881 92.059 92.237 99.    99.178 99.356]
+  channel, onset us, better, choices, top, ±2 ms, top and ineligible deletions 0 (91786, 32, 168, False) [False, False] 1 1
+  channel, onset us, better, choices, top, ±2 ms, top and ineligible deletions 1 (91980, 32, 168, False) [False, False] 1 1
+  channel, onset us, better, choices, top, ±2 ms, top and ineligible deletions 2 (91866, 32, 168, False) [False, False] 1 1
+  channel, onset us, better, choices, top, ±2 ms, top and ineligible deletions 3 (99052, 3, 168, True) [True, False] 15 1
+  channel, onset us, better, choices, top, ±2 ms, top and ineligible deletions 4 (99072, 3, 168, True) [True, False] 15 1
+  channel, onset us, better, choices, top, ±2 ms, top and ineligible deletions 5 (99258, 2, 168, True) [True, False] 15 1
+  minute 1706_20170719_004046_861 clip samples 0
+ band (4000, 15000)
+  template ms, hits, rival, shifted, passes 2 [4, 8, 6] 0 [0 0] False
+  continuous total groups, identified 2 [429, 430]
+ pair 429 430 modeled onset offsets across array ms [112.78  112.748 112.716 111.5   111.468 111.436]
+  channel, onset us, better, choices, top, ±2 ms, top and ineligible deletions 0 (112878, 101, 168, False) [False, False] 0 2
+  channel, onset us, better, choices, top, ±2 ms, top and ineligible deletions 1 (112838, 101, 168, False) [False, False] 0 2
+  channel, onset us, better, choices, top, ±2 ms, top and ineligible deletions 2 (112794, 101, 168, False) [False, False] 0 2
+  channel, onset us, better, choices, top, ±2 ms, top and ineligible deletions 3 (111570, 95, 168, False) [False, False] 0 2
+  channel, onset us, better, choices, top, ±2 ms, top and ineligible deletions 4 (111478, 97, 168, False) [False, False] 0 2
+  channel, onset us, better, choices, top, ±2 ms, top and ineligible deletions 5 (111600, 95, 168, False) [False, False] 0 2
+ pair 430 431 modeled onset offsets across array ms [91.881 92.059 92.237 99.    99.178 99.356]
+  channel, onset us, better, choices, top, ±2 ms, top and ineligible deletions 0 (91200, 35, 167, False) [False, False] 1 1
+  channel, onset us, better, choices, top, ±2 ms, top and ineligible deletions 1 (91446, 34, 168, False) [False, False] 1 1
+  channel, onset us, better, choices, top, ±2 ms, top and ineligible deletions 2 (91810, 32, 168, False) [False, False] 1 1
+  channel, onset us, better, choices, top, ±2 ms, top and ineligible deletions 3 (99196, 3, 168, True) [True, False] 15 1
+  channel, onset us, better, choices, top, ±2 ms, top and ineligible deletions 4 (99444, 2, 168, True) [True, False] 15 1
+  channel, onset us, better, choices, top, ±2 ms, top and ineligible deletions 5 (98950, 4, 168, True) [True, False] 15 1
+  minute 1706_20170719_004046_861 clip samples 0
+ band (2500, 15000)
+  continuous total groups, identified 4 [429, 430, 431]
+  fourth group 3 -19.217 relative span ms [1919.13 2181.89] gaps ms [137.62  125.144]
+  neighboring rows <30s and within .25 ms 6
+  ordered max matches (0, 2) (0, 2) (1, 1)
+ pair 429 430 modeled onset offsets across array ms [112.78  112.748 112.716 111.5   111.468 111.436]
+  channel, onset us, better, choices, top, ±2 ms, top and ineligible deletions 0 (112806, 101, 168, False) [False, False] 0 2
+  channel, onset us, better, choices, top, ±2 ms, top and ineligible deletions 1 (112764, 102, 168, False) [False, False] 0 2
+  channel, onset us, better, choices, top, ±2 ms, top and ineligible deletions 2 (112726, 101, 168, False) [False, False] 0 2
+  channel, onset us, better, choices, top, ±2 ms, top and ineligible deletions 3 (111502, 96, 168, False) [False, False] 0 2
+  channel, onset us, better, choices, top, ±2 ms, top and ineligible deletions 4 (111474, 97, 168, False) [False, False] 0 2
+  channel, onset us, better, choices, top, ±2 ms, top and ineligible deletions 5 (111440, 95, 168, False) [False, False] 0 2
+ pair 430 431 modeled onset offsets across array ms [91.881 92.059 92.237 99.    99.178 99.356]
+  channel, onset us, better, choices, top, ±2 ms, top and ineligible deletions 0 (91628, 33, 168, False) [False, False] 1 1
+  channel, onset us, better, choices, top, ±2 ms, top and ineligible deletions 1 (91978, 32, 168, False) [False, False] 1 1
+  channel, onset us, better, choices, top, ±2 ms, top and ineligible deletions 2 (91866, 32, 168, False) [False, False] 1 1
+  channel, onset us, better, choices, top, ±2 ms, top and ineligible deletions 3 (99044, 3, 168, True) [True, False] 15 1
+  channel, onset us, better, choices, top, ±2 ms, top and ineligible deletions 4 (99070, 3, 168, True) [True, False] 15 1
+  channel, onset us, better, choices, top, ±2 ms, top and ineligible deletions 5 (99254, 2, 168, True) [True, False] 15 1
+SET (524, 525) [11, 6]
+  minute 1706_20170719_004746_862 clip samples 0
+ band (2000, 18000)
+  template ms, hits, rival, shifted, passes 2 [10, 4] 0 [0 1] False
+  template ms, hits, rival, shifted, passes 1 [10, 2] 0 [0 0] False
+  template ms, hits, rival, shifted, passes 4 [10, 3] 0 [0 0] False
+  continuous total groups, identified 1 [524]
+  minute 1706_20170719_004746_862 clip samples 0
+ band (4000, 15000)
+  template ms, hits, rival, shifted, passes 2 [11, 4] 0 [0 0] False
+  continuous total groups, identified 2 [524]
+  minute 1706_20170719_004746_862 clip samples 0
+ band (2500, 15000)
+  continuous total groups, identified 1 [524]
+SET (805, 806) [5, 7]
+  minute 1706_20170719_013446_862 clip samples 0
+ band (2000, 18000)
+  template ms, hits, rival, shifted, passes 2 [5, 6] 0 [0 0] True
+  template ms, hits, rival, shifted, passes 1 [5, 6] 0 [0 0] True
+  template ms, hits, rival, shifted, passes 4 [5, 6] 0 [0 0] True
+  continuous total groups, identified 2 [805, 806]
+  minute 1706_20170719_013446_862 clip samples 0
+ band (4000, 15000)
+  template ms, hits, rival, shifted, passes 2 [5, 1] 0 [0 0] False
+  continuous total groups, identified 1 [805]
+  minute 1706_20170719_013446_862 clip samples 0
+ band (2500, 15000)
+  continuous total groups, identified 2 [805, 806]
+SET (1314, 1315) [6, 4]
+  minute 1706_20170918_202420_615 clip samples 0
+ band (2000, 18000)
+  template ms, hits, rival, shifted, passes 2 [0, 0] 0 [0 0] False
+  template ms, hits, rival, shifted, passes 1 [1, 0] 0 [0 0] False
+  template ms, hits, rival, shifted, passes 4 [0, 0] 0 [0 0] False
+  continuous total groups, identified 0 []
+  minute 1706_20170918_202420_615 clip samples 0
+ band (4000, 15000)
+  template ms, hits, rival, shifted, passes 2 [1, 0] 0 [0 0] False
+  continuous total groups, identified 0 []
+  minute 1706_20170918_202420_615 clip samples 0
+ band (2500, 15000)
+  continuous total groups, identified 0 []

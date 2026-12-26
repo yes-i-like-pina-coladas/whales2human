@@ -1,0 +1,83 @@
+panel	test	reason	n
+core_wearer	entry	C status	171
+core_wearer	entry	no start through 2s	176
+core_wearer	entry	click number	29
+core_wearer	entry	no controls	1
+core_wearer	entry	matched	12
+core_wearer	entry	elapsed	6
+core_wearer	entry	B status or same role	4
+core_wearer	opening	C status	171
+core_wearer	opening	latest interior	162
+core_wearer	opening	eligible	11
+core_wearer	opening	no earlier other	47
+core_wearer	opening	no B history	2
+core_wearer	opening	lag	5
+core_wearer	opening	no C history	1
+core_both	entry	no start through 2s	269
+core_both	entry	B status or same role	13
+core_both	entry	click number	64
+core_both	entry	no controls	2
+core_both	entry	matched	38
+core_both	entry	elapsed	13
+core_both	opening	no earlier other	54
+core_both	opening	latest interior	317
+core_both	opening	eligible	16
+core_both	opening	no B history	2
+core_both	opening	lag	7
+core_both	opening	B2 too early	2
+core_both	opening	no C history	1
+core_no_roles	entry	no start through 2s	269
+core_no_roles	entry	click number	75
+core_no_roles	entry	matched	39
+core_no_roles	entry	elapsed	15
+core_no_roles	entry	no controls	1
+disputed_wearer	entry	C status	70
+disputed_wearer	entry	no start through 2s	31
+disputed_wearer	entry	click number	11
+disputed_wearer	entry	matched	3
+disputed_wearer	entry	B status or same role	1
+disputed_wearer	opening	C status	70
+disputed_wearer	opening	latest interior	39
+disputed_wearer	opening	eligible	4
+disputed_wearer	opening	no earlier other	2
+disputed_wearer	opening	lag	1
+disputed_both	entry	no start through 2s	76
+disputed_both	entry	B status or same role	15
+disputed_both	entry	matched	7
+disputed_both	entry	click number	16
+disputed_both	entry	elapsed	2
+disputed_both	opening	no earlier other	18
+disputed_both	opening	latest interior	89
+disputed_both	opening	eligible	8
+disputed_both	opening	lag	1
+disputed_no_roles	entry	no start through 2s	76
+disputed_no_roles	entry	click number	24
+disputed_no_roles	entry	elapsed	4
+disputed_no_roles	entry	matched	12
+unknown_no_roles	entry	click number	51
+unknown_no_roles	entry	elapsed	18
+unknown_no_roles	entry	matched	22
+unknown_no_roles	entry	no start through 2s	150
+unknown_no_roles	entry	no controls	2
+remote_no_roles	entry	no start through 2s	633
+remote_no_roles	entry	matched	74
+remote_no_roles	entry	click number	234
+remote_no_roles	entry	elapsed	61
+remote_no_roles	entry	C tie	166
+remote_no_roles	entry	entry tie	5
+remote_no_roles	entry	no controls	11
+birth_layer	entry	matched	705
+birth_layer	entry	no controls	48
+birth_layer	entry	elapsed	264
+birth_layer	entry	click number	1221
+birth_layer	entry	no start through 2s	1947
+birth_layer	entry	B status or same role	1314
+birth_layer	entry	C tie	188
+birth_layer	entry	entry tie	44
+birth_no_roles	entry	matched	759
+birth_no_roles	entry	no controls	35
+birth_no_roles	entry	elapsed	324
+birth_no_roles	entry	click number	2434
+birth_no_roles	entry	no start through 2s	1947
+birth_no_roles	entry	C tie	188
+birth_no_roles	entry	entry tie	44

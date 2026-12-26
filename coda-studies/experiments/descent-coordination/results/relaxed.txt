@@ -1,0 +1,91 @@
+S07 93 92 4 4 parent ms before mark 10.28333
+    parent us [ 2.0833 -1.0417  0.9922  0.    ] probe us [[-25.     -22.9167   0.9371   0.    ]
+ [ -9.375  -10.4167   0.9498   0.    ]
+ [-23.9583 -21.875    0.9599   0.    ]]
+    spatial scan offsets ms [-3.3    -5.1    -3.3083] scores [0.6986 0.6015 0.6482]
+  shift ms 0 fit 0.01042 local peak rel ms -0.10833
+    filtered [-25.     -24.4792   0.9537   0.    ] residual [-25.     -24.4792   0.9529   0.    ] peak [-25.     -24.4792   0.9572   0.    ]
+    nearby maxima offset ms [-0.3333  0.125  -0.1417] scores [0.3782 0.1499 0.3359]
+   0 parent signed,abs,1.25%,4%,factor at best 4% [0.3611 0.4075 0.4118 0.4131] 0.96
+   0 other signed,abs,1.25%,4%,factor at best 4% [0.3623 0.3623 0.3798 0.3798] 0.9955
+   1 parent signed,abs,1.25%,4%,factor at best 4% [0.3083 0.3343 0.346  0.356 ] 0.96
+   1 other signed,abs,1.25%,4%,factor at best 4% [0.3232 0.3232 0.3348 0.3393] 0.96
+    starts ms apart 45.6 all near 116 pair rank (#better, choices, top) [(17, 192, True)] all top down,other 4 9
+  shift ms -3.2969 fit -0.00472 local peak rel ms -0.00833
+    filtered [-25.     -23.9583   0.9803   0.    ] residual [-25.5208 -24.4792   0.9828   0.    ] peak [-25.5208 -24.4792   0.9826   0.    ]
+    nearby maxima offset ms [-3.3    -3.1333 -3.3083] scores [0.6986 0.1269 0.6482]
+   0 parent signed,abs,1.25%,4%,factor at best 4% [0.6028 0.6028 0.6158 0.6192] 1.015
+   0 other signed,abs,1.25%,4%,factor at best 4% [0.6626 0.6626 0.6728 0.6728] 0.997
+   1 parent signed,abs,1.25%,4%,factor at best 4% [0.5684 0.5684 0.5953 0.5967] 1.0145
+   1 other signed,abs,1.25%,4%,factor at best 4% [0.6243 0.6243 0.6496 0.6496] 0.9975
+    starts ms apart 45.6 all near 116 pair rank (#better, choices, top) [(17, 192, True)] all top down,other 4 9
+S07 140 141 4 1 parent ms before mark 9.475
+    parent us [1.5625 1.5625 0.9984 0.    ] probe us [[-4.6875 -4.6875  0.9551  0.    ]
+ [-5.2083 -4.1667  0.9371  0.    ]]
+    spatial scan offsets ms [2.25   2.4333] scores [0.7044 0.7134]
+  shift ms 0 fit 0.89406 local peak rel ms 0.15
+    filtered [1.0417 0.5208 0.9882 0.    ] residual [-3.125  -1.0417  0.9387  0.    ] peak [-5.7292 -5.2083  0.9401  0.    ]
+    nearby maxima offset ms [ 0.3    -0.3083] scores [0.2537 0.1495]
+   0 parent signed,abs,1.25%,4%,factor at best 4% [0.2722 0.2722 0.3034 0.3339] 1.0215
+   0 other signed,abs,1.25%,4%,factor at best 4% [0.2245 0.241  0.26   0.2808] 1.0355
+   1 parent signed,abs,1.25%,4%,factor at best 4% [0.2574 0.2574 0.3103 0.3284] 1.021
+   1 other signed,abs,1.25%,4%,factor at best 4% [0.2114 0.2368 0.2537 0.3132] 1.04
+    starts ms apart 257.6 all near 116 pair rank (#better, choices, top) [] all top down,other 4 9
+  shift ms 2.43333 fit 0.36881 local peak rel ms -0.18333
+    filtered [-4.1667 -4.6875  0.9122  0.    ] residual [-5.2083 -5.2083  0.9059  0.    ] peak [-5.2083 -5.2083  0.9452  0.    ]
+    nearby maxima offset ms [2.25   2.4333] scores [0.7044 0.7134]
+   0 parent signed,abs,1.25%,4%,factor at best 4% [0.2553 0.2593 0.4033 0.4721] 0.968
+   0 other signed,abs,1.25%,4%,factor at best 4% [0.7904 0.7904 0.7974 0.7974] 1.001
+   1 parent signed,abs,1.25%,4%,factor at best 4% [0.2777 0.2877 0.448  0.5277] 1.019
+   1 other signed,abs,1.25%,4%,factor at best 4% [0.7169 0.7169 0.7179 0.7179] 0.9995
+    starts ms apart 260.0333 all near 116 pair rank (#better, choices, top) [] all top down,other 4 9
+S07 190 189 3 3 parent ms before mark 6.39167
+    parent us [8.3333 7.2917 0.9981 0.    ] probe us [[ 0.5208 -3.125   0.9838  0.    ]
+ [ 0.5208 -0.5208  0.9637  0.    ]
+ [ 0.5208 -1.0417  0.9768  0.    ]
+ [ 3.6458  4.6875  0.9838  0.    ]]
+    spatial scan offsets ms [13.7833 13.775  15.2    13.8417] scores [0.6274 0.6488 0.8074 0.5356]
+  shift ms 0 fit 0.98092 local peak rel ms -0.10833
+    filtered [8.8542 7.2917 0.9937 0.    ] residual [7.2917 6.25   0.9822 0.    ] peak [7.2917 6.25   0.9804 0.    ]
+    nearby maxima offset ms [-0.1833 -0.1833 -0.1667 -0.2417] scores [0.1644 0.2034 0.3339 0.161 ]
+   0 parent signed,abs,1.25%,4%,factor at best 4% [0.7729 0.7847 0.7847 0.7847] 1.0
+   0 other signed,abs,1.25%,4%,factor at best 4% [0.3563 0.3563 0.4663 0.4663] 1.01
+   1 parent signed,abs,1.25%,4%,factor at best 4% [0.8077 0.8077 0.8077 0.8077] 1.0
+   1 other signed,abs,1.25%,4%,factor at best 4% [0.3555 0.3589 0.4926 0.4926] 1.0115
+    starts ms apart 27.1 all near 116 pair rank (#better, choices, top) [(100, 176, False)] all top down,other 4 9
+  shift ms 13.78397 fit 0.06326 local peak rel ms -0.00833
+    filtered [-1.5625 -0.5208  0.9412  0.    ] residual [-1.5625 -0.5208  0.9381  0.    ] peak [-1.5625 -0.5208  0.9391  0.    ]
+    nearby maxima offset ms [13.7833 13.775  14.025  13.8417] scores [0.6274 0.6488 0.2882 0.5356]
+   0 parent signed,abs,1.25%,4%,factor at best 4% [0.3849 0.3964 0.4451 0.4467] 0.986
+   0 other signed,abs,1.25%,4%,factor at best 4% [0.7127 0.7127 0.7185 0.7185] 1.0015
+   1 parent signed,abs,1.25%,4%,factor at best 4% [0.357  0.3803 0.4367 0.4403] 0.9855
+   1 other signed,abs,1.25%,4%,factor at best 4% [0.6995 0.6995 0.7101 0.7101] 1.002
+    starts ms apart 27.1 all near 116 pair rank (#better, choices, top) [(100, 176, False)] all top down,other 4 9
+  shift ms 15.1923 fit 0.16223 local peak rel ms 0.00833
+    filtered [3.6458 4.1667 0.9851 0.    ] residual [2.0833 2.6042 0.9876 0.    ] peak [2.0833 2.6042 0.9874 0.    ]
+    nearby maxima offset ms [15.4083 15.0583 15.2    14.875 ] scores [0.3274 0.3469 0.8074 0.2931]
+   0 parent signed,abs,1.25%,4%,factor at best 4% [0.6009 0.6009 0.6029 0.6029] 0.999
+   0 other signed,abs,1.25%,4%,factor at best 4% [0.8727 0.8727 0.8744 0.8744] 1.0005
+   1 parent signed,abs,1.25%,4%,factor at best 4% [0.6449 0.6449 0.6471 0.6471] 0.999
+   1 other signed,abs,1.25%,4%,factor at best 4% [0.8742 0.8742 0.8746 0.8746] 1.0005
+    starts ms apart 27.1 all near 116 pair rank (#better, choices, top) [(100, 178, False)] all top down,other 4 9
+S07 137 136 4 3 parent ms before mark 9.43333
+    parent us [1.0417 2.0833 0.9982 0.    ] probe us [[-13.5417 -17.7083   0.9575   0.    ]
+ [-11.4583 -16.6667   0.9692   0.    ]]
+    spatial scan offsets ms [4.375  4.4667] scores [0.7397 0.8782]
+  shift ms 0 fit 0.95844 local peak rel ms -0.16667
+    filtered [0.     0.5208 0.9932 0.    ] residual [1.0417 1.0417 0.9719 0.    ] peak [1.0417 1.0417 0.9716 0.    ]
+    nearby maxima offset ms [-0.0583 -0.2583] scores [0.1151 0.1333]
+   0 parent signed,abs,1.25%,4%,factor at best 4% [0.1929 0.1929 0.1929 0.1929] 1.0
+   0 other signed,abs,1.25%,4%,factor at best 4% [0.1138 0.1138 0.1319 0.1769] 0.978
+   1 parent signed,abs,1.25%,4%,factor at best 4% [0.2022 0.2022 0.2022 0.2022] 1.0
+   1 other signed,abs,1.25%,4%,factor at best 4% [0.0927 0.1038 0.1323 0.1795] 0.9785
+    starts ms apart 28.9 all near 116 pair rank (#better, choices, top) [(130, 160, False)] all top down,other 4 9
+  shift ms 4.46687 fit 0.01637 local peak rel ms 0.0
+    filtered [-10.4167 -15.1042   0.9737   0.    ] residual [-10.4167 -15.1042   0.9755   0.    ] peak [-10.4167 -15.1042   0.9755   0.    ]
+    nearby maxima offset ms [4.375  4.4667] scores [0.7397 0.8782]
+   0 parent signed,abs,1.25%,4%,factor at best 4% [0.4674 0.5028 0.6423 0.8767] 1.0215
+   0 other signed,abs,1.25%,4%,factor at best 4% [0.9457 0.9457 0.956  0.956 ] 1.001
+   1 parent signed,abs,1.25%,4%,factor at best 4% [0.4561 0.4787 0.6569 0.8698] 1.022
+   1 other signed,abs,1.25%,4%,factor at best 4% [0.9423 0.9423 0.9468 0.9468] 1.001
+    starts ms apart 28.9 all near 116 pair rank (#better, choices, top) [(112, 160, False)] all top down,other 4 9

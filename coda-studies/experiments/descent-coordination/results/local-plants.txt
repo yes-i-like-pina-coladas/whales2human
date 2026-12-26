@@ -1,0 +1,42 @@
+Donor pairs 94 clear 39 distinct inputs 50
+  sw061b001_3872 6 clear 4
+  sw061b001_4333 4 clear 4
+  sw061b001_513 36 clear 11
+  sw061b001_7071 19 clear 13
+  sw061b001_7223 29 clear 7
+two native all n valid shape lag agree+pass correct both 1000 927 912 782 512 512 512
+two native gate n valid shape lag agree+pass correct both 426 380 365 380 347 347 347
+two native sw061b001_3872 n valid shape lag agree+pass correct both 48 48 48 48 47 47 47
+two native sw061b001_4333 n valid shape lag agree+pass correct both 53 50 35 50 32 32 32
+two native sw061b001_513 n valid shape lag agree+pass correct both 113 70 70 70 65 65 65
+two native sw061b001_7071 n valid shape lag agree+pass correct both 141 141 141 141 133 133 133
+two native sw061b001_7223 n valid shape lag agree+pass correct both 71 71 71 71 70 70 70
+gate 347 426 0.8146 conditional MC 95% 0.7743 0.8503 pass
+equal recording 0.8175 range [0.5752 0.9859]
+two equal all n valid shape lag agree+pass correct both 1000 898 881 754 490 490 488
+two equal gate n valid shape lag agree+pass correct both 426 356 339 356 328 328 326
+two equal sw061b001_3872 n valid shape lag agree+pass correct both 48 48 48 48 48 48 48
+two equal sw061b001_4333 n valid shape lag agree+pass correct both 53 45 28 45 27 27 25
+two equal sw061b001_513 n valid shape lag agree+pass correct both 113 51 51 51 49 49 49
+two equal sw061b001_7071 n valid shape lag agree+pass correct both 141 141 141 141 133 133 133
+two equal sw061b001_7223 n valid shape lag agree+pass correct both 71 71 71 71 71 71 71
+gate 328 426 0.77 conditional MC 95% 0.727 0.8091 miss
+equal recording 0.7773 range [0.4336 1.    ]
+single native all n valid shape lag agree+pass correct both 1000 963 0 0 9 0 8
+single native gate n valid shape lag agree+pass correct both 1000 963 0 0 9 0 8
+gate 9 1000 0.009 conditional MC 95% 0.0041 0.017 pass
+single equal all n valid shape lag agree+pass correct both 1000 959 0 0 3 0 2
+single equal gate n valid shape lag agree+pass correct both 1000 959 0 0 3 0 2
+gate 3 1000 0.003 conditional MC 95% 0.0006 0.0087 pass
+echo native all n valid shape lag agree+pass correct both 1000 868 0 0 0 0 0
+echo native gate n valid shape lag agree+pass correct both 1000 868 0 0 0 0 0
+gate 0 1000 0.0 conditional MC 95% 0.0 0.0037 pass
+echo equal all n valid shape lag agree+pass correct both 1000 892 0 0 0 0 0
+echo equal gate n valid shape lag agree+pass correct both 1000 892 0 0 0 0 0
+gate 0 1000 0.0 conditional MC 95% 0.0 0.0037 pass
+partial native all n valid shape lag agree+pass correct both 1000 889 0 0 0 0 0
+partial native gate n valid shape lag agree+pass correct both 1000 889 0 0 0 0 0
+gate 0 1000 0.0 conditional MC 95% 0.0 0.0037 pass
+partial equal all n valid shape lag agree+pass correct both 1000 905 0 0 0 0 0
+partial equal gate n valid shape lag agree+pass correct both 1000 905 0 0 0 0 0
+gate 0 1000 0.0 conditional MC 95% 0.0 0.0037 pass

@@ -1,0 +1,46 @@
+sw05_199a 1539 baseline 1539 flags available 1055
+sw05_199b 799 baseline 799 flags available 799
+sw05_199c 772 baseline 772 flags available 772
+sw19_255b 1059 baseline 854 flags available 854
+sw19_255c 492 baseline 473 flags available 473
+sw19_255d 260 baseline 235 flags available 235
+sw05_199a 30 0 {'C edge/mask/missing': 489, 'donor edge/mask/missing': 388, 'kept': 662}
+sw05_199b 30 0 {'C edge/mask/missing': 6, 'donor edge/mask/missing': 134, 'kept': 659}
+sw05_199c 30 0 {'C edge/mask/missing': 6, 'kept': 662, 'donor edge/mask/missing': 104}
+sw19_255b 30 0 {'C edge/mask/missing': 229, 'donor edge/mask/missing': 598, 'kept': 232}
+sw19_255c 30 0 {'C edge/mask/missing': 25, 'donor edge/mask/missing': 235, 'kept': 232}
+minute endpoints and fits passed 1983 464
+sw19_255b 30 60 {'C edge/mask/missing': 229, 'donor edge/mask/missing': 658, 'kept': 172}
+sw19_255c 30 60 {'C edge/mask/missing': 25, 'donor edge/mask/missing': 295, 'kept': 172}
+minute endpoints and fits passed 1983 344
+sw05_199a 90 0 {'C edge/mask/missing': 489, 'donor edge/mask/missing': 388, 'kept': 662}
+sw05_199b 90 0 {'C edge/mask/missing': 6, 'donor edge/mask/missing': 135, 'kept': 658}
+sw05_199c 90 0 {'C edge/mask/missing': 6, 'kept': 663, 'donor edge/mask/missing': 103}
+sw19_255b 90 0 {'C edge/mask/missing': 229, 'donor edge/mask/missing': 598, 'kept': 232}
+sw19_255c 90 0 {'C edge/mask/missing': 25, 'donor edge/mask/missing': 235, 'kept': 232}
+minute endpoints and fits passed 1983 464
+sw19_255b 90 60 {'C edge/mask/missing': 229, 'donor edge/mask/missing': 658, 'kept': 172}
+sw19_255c 90 60 {'C edge/mask/missing': 25, 'donor edge/mask/missing': 295, 'kept': 172}
+minute endpoints and fits passed 1983 344
+minute mismatch sw05_199a flag 1 nearest onset seconds relative to bin 64.7
+minute mismatch sw05_199a flag 1 nearest onset seconds relative to bin -28.1
+horizon 15 symmetric exclusion False overlap,near n,pre,post [[25, 2, 2], [24, 2, 1]] different post onsets 3 change gap pp 4.166667
+horizon 15 symmetric exclusion True overlap,near n,pre,post [[22, 0, 2], [22, 0, 1]] different post onsets 3 change gap pp 4.545455
+horizon 30 symmetric exclusion False overlap,near n,pre,post [[25, 3, 4], [24, 2, 1]] different post onsets 5 change gap pp 8.166667
+horizon 30 symmetric exclusion True overlap,near n,pre,post [[22, 1, 4], [22, 0, 1]] different post onsets 5 change gap pp 9.090909
+horizon 60 symmetric exclusion False overlap,near n,pre,post [[25, 5, 7], [24, 3, 3]] different post onsets 9 change gap pp 8.0
+horizon 60 symmetric exclusion True overlap,near n,pre,post [[22, 3, 7], [22, 1, 2]] different post onsets 8 change gap pp 13.636364
+motion guard,offset 2 0 {'candidate': 242, 'fast': 22, 'fast C': 15, 'kept': 80, 'short': 121, 'collision': 18, 'tied': 1}
+SYNTHETIC +5 m
+panel 106a n,overlap,fit 73 44 43
+overlap False n 29 total,mean [69.46877, 2.395475] before,mean_abs_before,mean_abs_after [2.15018, 2.966456, 3.395455]
+overlap True n 44 total,mean [330.711928, 7.51618] before,mean_abs_before,mean_abs_after [2.188205, 3.601859, 7.656753]
+dates 5 loss [2.373488, 1.584632, 1.615238] gain [33.236143, -1.931408]
+omit range [27.379555, -2.421348] [36.052506, -0.410671]
+fit only 5 [1.527197, 1.657286, 1.692597] gain -2.130616
+panel 091a n,overlap,fit 7 4 4
+overlap False n 3 total,mean [29.093184, 9.697728] before,mean_abs_before,mean_abs_after [8.280361, 8.280361, 9.697728]
+overlap True n 4 total,mean [60.099088, 15.024772] before,mean_abs_before,mean_abs_after [10.493558, 10.493558, 15.024772]
+dates 3 loss [1.164854, 0.988232, 1.029294] gain [15.162543, -4.155035]
+omit range [-10.524602, -6.61485] [24.069528, -3.044863]
+fit only 3 [0.965631, 0.72387, 0.77106] gain -6.519068

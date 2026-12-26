@@ -1,0 +1,21 @@
+tag	line	rule	marks	metadata	indices	agree	status	label
+061b	182	raw	5	1	5	1	count	count
+061b	411	raw	6	1	6	1	linked	linked
+085a	1695	raw	6	1	5	0	indices	indices
+085a	1699	raw	6	1	5	0	indices	indices
+090a	2197	raw	6	1	5	0	indices	indices
+090a	2254	raw	6	1	5	0	indices	indices
+091a	2605	raw	15	0	0	0	no metadata	no metadata
+103a	3137	raw	10	1	9	0	name	name
+106b	3367	raw	6	1	5	0	indices	indices
+114b	3415	raw	6	1	5	0	indices	indices
+061b	182	interval	3	1	5	0	count	count
+061b	411	interval	6	1	6	1	linked	linked
+085a	1695	interval	5	1	5	1	linked	linked
+085a	1699	interval	5	1	5	1	linked	linked
+090a	2197	interval	5	1	5	1	linked	linked
+090a	2254	interval	5	1	5	1	linked	linked
+091a	2605	interval	14	0	0	0	no metadata	no metadata
+103a	3137	interval	9	1	9	1	name	name
+106b	3367	interval	5	1	5	1	linked	linked
+114b	3415	interval	5	1	5	1	linked	linked

@@ -1,0 +1,58 @@
+input exceptions {'S19A incomplete': 19, 'S19A unknown': 157, 'S04 unknown sheets': 8, 'S04 unknown rows': 243}
+conflict rows all views {'090a': 8, '090b': 8, '091a': 8, '091b': 11, '119a': 37, '119b': 37, '140a': 9, '140b': 9}
+view 061b end 26800.0 n 1263 outside 0 disputed 0
+view 078a end 35570.0 n 182 outside 0 disputed 0
+view 085a end 34230.0 n 422 outside 0 disputed 0
+view 090b end 32455.0 n 295 outside 0 disputed 8
+view 091a end 40304.1 n 119 outside 0 disputed 8
+view 097a end 26573.7 n 43 outside 0 disputed 0
+view 100a end 21049.4 n 47 outside 0 disputed 0
+view 103a end 44695.2 n 132 outside 0 disputed 0
+view 106a end 30625.0 n 104 outside 58 disputed 0
+view 114b end 23360.0 n 50 outside 0 disputed 0
+view 115b end 9494.8 n 44 outside 0 disputed 0
+view 119a end 33440.0 n 95 outside 0 disputed 37
+view 134a end 26174.96 n 42 outside 0 disputed 0
+view sw140a_Coda_15 end 169.061 n 17 outside 0 disputed 3
+view sw140a_Coda_16 end 142.541 n 23 outside 0 disputed 6
+view sw140a_Coda_2 end 138.122 n 32 outside 0 disputed 0
+view sw140a_Coda_3 end 55.691 n 16 outside 0 disputed 0
+view sw140b_Coda_11 end 128.177 n 34 outside 0 disputed 0
+view sw140b_Coda_12 end 117.845 n 28 outside 0 disputed 0
+view sw140b_Coda_13 end 68.508 n 20 outside 0 disputed 0
+view sw140b_Coda_14 end 66.133 n 10 outside 0 disputed 0
+view sw140b_Coda_25 end 160.221 n 79 outside 0 disputed 0
+view sw143a_Coda_1 end 29.967 n 8 outside 0 disputed 0
+view sw143a_Coda_2 end 201.105 n 18 outside 0 disputed 0
+view sw143a_Coda_3 end 121.326 n 25 outside 0 disputed 0
+view sw143a_Coda_4 end 44.199 n 6 outside 0 disputed 0
+view sw143a_Coda_5 end 70.773 n 15 outside 0 disputed 0
+view sw143a_Coda_6 end 110.718 n 9 outside 0 disputed 0
+view sw143a_Coda_7 end 209.945 n 54 outside 0 disputed 0
+view sw143a_Coda_9 end 162.431 n 5 outside 0 disputed 0
+guard 2000 106 wearer, selected, unknown [781, 313, 1]
+guard 2000 091 wearer, selected, unknown [158, 55, 1]
+guard 2000 140 wearer, selected, unknown [219, 57, 0]
+panel 091 observed,flat,gain % [0.066699, 0.067645, 1.398002]
+also A position False rotate False movable 49 of 54 median,tail 0.067175 0.0515
+also A position False rotate True movable 49 of 54 median,tail 0.067207 0.0808
+also A position True rotate False movable 39 of 54 median,tail 0.066747 0.3529
+also A position True rotate True movable 39 of 54 median,tail 0.066752 0.329
+panel 140 observed,flat,gain % [0.091516, 0.092178, 0.718232]
+also A position False rotate False movable 56 of 57 median,tail 0.092068 0.0715
+also A position False rotate True movable 56 of 57 median,tail 0.092045 0.0565
+also A position True rotate False movable 54 of 57 median,tail 0.091804 0.2265
+also A position True rotate True movable 54 of 57 median,tail 0.091801 0.2254
+guard 10000 106 wearer, selected, unknown [781, 311, 1]
+guard 10000 091 wearer, selected, unknown [158, 52, 1]
+guard 10000 140 wearer, selected, unknown [219, 56, 0]
+panel 091 observed,flat,gain % [0.067272, 0.068844, 2.283822]
+also A position False rotate False movable 46 of 51 median,tail 0.067665 0.1228
+also A position False rotate True movable 46 of 51 median,tail 0.067672 0.1179
+also A position True rotate False movable 36 of 51 median,tail 0.067391 0.189
+also A position True rotate True movable 36 of 51 median,tail 0.067393 0.2057
+panel 140 observed,flat,gain % [0.084656, 0.08569, 1.206655]
+also A position False rotate False movable 55 of 56 median,tail 0.085369 0.0376
+also A position False rotate True movable 55 of 56 median,tail 0.085369 0.0241
+also A position True rotate False movable 53 of 56 median,tail 0.085043 0.159
+also A position True rotate True movable 53 of 56 median,tail 0.08505 0.1601

@@ -1,0 +1,33 @@
+view	role	arm	prefix	rival	eligible	cases	groups	mean	pooled	lower	upper	omit_min	omit_max	tail	verdict
+primary	wearer	near	2-4	one	0	0	0								unsupported
+primary	wearer	near	2-4	none	0	0	0								unsupported
+primary	wearer	near	1	one	0	0	0								unsupported
+primary	wearer	near	1	none	0	0	0								unsupported
+primary	all	near	2-4	one	5	0	0								unsupported
+primary	all	near	2-4	none	5	5	2	0.15704750	1.65089600	-31.47819398	31.79228898	-2.33270000	2.64679500	1.00000000	unsupported
+primary	all	near	1	one	2	1	1	-74.06910000	-74.06910000					1.00000000	unsupported
+primary	all	near	1	none	2	2	1	-16.10362000	-16.10362000					1.00000000	unsupported
+primary	wearer	offset	2-4	one	3	0	0								unsupported
+primary	wearer	offset	2-4	none	3	2	2	-1.13751000	-1.13751000	-15.59094495	13.31592495	-2.27502000	0.00000000	1.00000000	unsupported
+primary	wearer	offset	1	one	1	0	0								unsupported
+primary	wearer	offset	1	none	1	1	1	-20.97166000	-20.97166000					1.00000000	unsupported
+primary	all	offset	2-4	one	14	1	1	10.41890000	10.41890000					1.00000000	unsupported
+primary	all	offset	2-4	none	14	10	2	-6.13136778	-11.03646200	-84.03778208	71.77504652	-12.26273556	0.00000000	1.00000000	unsupported
+primary	all	offset	1	one	2	0	0								unsupported
+primary	all	offset	1	none	2	2	2	-10.48583000	-10.48583000	-143.72093281	122.74927281	-20.97166000	0.00000000	1.00000000	unsupported
+alternate	wearer	near	2-4	one	0	0	0								unsupported
+alternate	wearer	near	2-4	none	0	0	0								unsupported
+alternate	wearer	near	1	one	0	0	0								unsupported
+alternate	wearer	near	1	none	0	0	0								unsupported
+alternate	all	near	2-4	one	0	0	0								unsupported
+alternate	all	near	2-4	none	0	0	0								unsupported
+alternate	all	near	1	one	0	0	0								unsupported
+alternate	all	near	1	none	0	0	0								unsupported
+alternate	wearer	offset	2-4	one	0	0	0								unsupported
+alternate	wearer	offset	2-4	none	0	0	0								unsupported
+alternate	wearer	offset	1	one	0	0	0								unsupported
+alternate	wearer	offset	1	none	0	0	0								unsupported
+alternate	all	offset	2-4	one	1	0	0								unsupported
+alternate	all	offset	2-4	none	1	1	1	0.00000000	0.00000000					1.00000000	unsupported
+alternate	all	offset	1	one	0	0	0								unsupported
+alternate	all	offset	1	none	0	0	0								unsupported

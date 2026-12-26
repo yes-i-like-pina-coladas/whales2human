@@ -1,0 +1,26 @@
+same role only False screened library 2823
+all distinct calls, omitted marks, coverage 2583 7875 7875
+  longest within 2/10/20 ms [ 710 2890 4104]
+  nearest within 2/10/20 ms [1128 4475 6437]
+  one of 5 or 25 within 10ms [6944 7555]
+down distinct calls, omitted marks, coverage 508 1650 1650
+  longest within 2/10/20 ms [ 345 1269 1540]
+  nearest within 2/10/20 ms [ 443 1374 1572]
+  one of 5 or 25 within 10ms [1569 1603]
+available proposals per role min max [25 25] [25 25]
+optimistic top 1 5 25 including original [ 7 12 20]
+among original failures successful / all choices [ 3 13 90] [  76  380 1900]
+uniform conditional expected hits, or retain original wins 4.36 5.8
+same role only True screened library 2823
+all distinct calls, omitted marks, coverage 2583 7875 7875
+  longest within 2/10/20 ms [ 710 2890 4104]
+  nearest within 2/10/20 ms [1148 4377 6326]
+  one of 5 or 25 within 10ms [6786 7469]
+down distinct calls, omitted marks, coverage 508 1650 1650
+  longest within 2/10/20 ms [ 345 1269 1540]
+  nearest within 2/10/20 ms [ 447 1317 1523]
+  one of 5 or 25 within 10ms [1535 1576]
+available proposals per role min max [14 17] [25 25]
+optimistic top 1 5 25 including original [ 7 12 21]
+among original failures successful / all choices [ 3 17 85] [  76  380 1838]
+uniform conditional expected hits, or retain original wins 4.005447 5.761161

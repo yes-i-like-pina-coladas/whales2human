@@ -1,0 +1,5 @@
+role	kind	prior	A	B	C	exposure_gap_s	history_plus_gap_s
+prior	near	171	172	173	175	3.040808	21.831983
+prior	stagger	172	178	179	NA	3.215642	20.097458
+prior	near	181	183	184	NA	4.450692	16.175749
+prior	offset	183	186	187	NA	8.262348	20.719947

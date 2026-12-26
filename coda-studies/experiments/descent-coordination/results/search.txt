@@ -1,0 +1,54 @@
+control windows and calls 150 30 same recording 35 7
+all 1 ms after start [298.525 298.525 298.525] scores [0.7397  0.83253 0.76768] limits [0.30289 0.48576 0.51593] scan, scalar, filter [ True  True  True]
+all 2 ms after start [298.61667 298.625   298.625  ] scores [0.87816 0.87587 0.84707] limits [0.29694 0.52759 0.54728] scan, scalar, filter [ True  True  True]
+other recording 1 ms after start [298.525 298.525 298.525] scores [0.7397  0.83253 0.76768] limits [0.3083  0.49857 0.5213 ] scan, scalar, filter [ True  True  True]
+other recording 2 ms after start [298.61667 298.625   298.625  ] scores [0.87816 0.87587 0.84707] limits [0.30247 0.53301 0.54896] scan, scalar, filter [ True  True  True]
+columns none, stretch, colored stretch (any call), genuine (all positions within 0.35 ms)
+probe pair 136
+  scan all 300 [  2  56  66 130]
+  scan down 130 [ 0 24 27 57]
+  scan other 170 [ 2 32 39 73]
+  scan same rec 70 [ 0 21 27 34]
+  trains 30 [ 1 24 21 30] both targets False
+  scalar all 300 [  0   0   3 112]
+  scalar down 130 [ 0  0  3 43]
+  scalar other 170 [ 0  0  0 69]
+  scalar same rec 70 [ 0  0  3 24]
+  trains 30 [ 0  0  2 30] both targets False
+  filter all 300 [  0   1   5 113]
+  filter down 130 [ 0  1  5 45]
+  filter other 170 [ 0  0  0 68]
+  filter same rec 70 [ 0  1  5 24]
+  trains 30 [ 0  1  3 30] both targets False
+probe pair 134
+  scan all 300 [  2  77  82 159]
+  scan down 130 [ 1 31 34 75]
+  scan other 170 [ 1 46 48 84]
+  scan same rec 70 [ 0 18 17 48]
+  trains 30 [ 2 21 22 30] both targets False
+  scalar all 300 [  0   1   2 116]
+  scalar down 130 [ 0  1  2 53]
+  scalar other 170 [ 0  0  0 63]
+  scalar same rec 70 [ 0  1  2 35]
+  trains 30 [ 0  1  2 29] both targets False
+  filter all 300 [  0   1   1 122]
+  filter down 130 [ 0  1  1 53]
+  filter other 170 [ 0  0  0 69]
+  filter same rec 70 [ 0  1  1 38]
+  trains 30 [ 0  1  1 29] both targets False
+probe pair 138
+  scan all 300 [  0  19   9 107]
+  scan down 130 [ 0 10  5 29]
+  scan other 170 [ 0  9  4 78]
+  scan same rec 70 [ 0  5  2 20]
+  trains 30 [ 0 10  8 26] both targets False
+  scalar all 300 [  0   1   0 103]
+  scalar down 130 [ 0  0  0 26]
+  scalar other 170 [ 0  1  0 77]
+  scalar same rec 70 [ 0  0  0 19]
+  trains 30 [ 0  1  0 25] both targets False
+  filter all 300 [ 0  0  0 99]
+  filter down 130 [ 0  0  0 26]
+  filter other 170 [ 0  0  0 73]
+  filter same rec 70 [ 0  0  0 19]
+  trains 30 [ 0  0  0 25] both targets False

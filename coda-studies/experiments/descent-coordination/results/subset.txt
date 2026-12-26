@@ -1,0 +1,79 @@
+ms 0 at most 4 minimum removals 35
+required subset, N, possible, certified outside, most favorable larger fraction, majority open
+  stereo 3 0 3 4/7 True
+  reciprocal 2 0 2 4/6 True
+  either 5 0 5 4/9 False
+  raw gap 24 2 22 4/26 False
+  raw union 25 2 23 4/27 False
+  audio gap 23 2 21 4/25 False
+  audio union 24 2 22 4/26 False
+  tight gap 19 1 18 4/22 False
+  tight union 20 1 19 4/23 False
+  flag gap 19 1 18 4/22 False
+  flag union 20 1 19 4/23 False
+  both gap 18 1 17 4/21 False
+  both union 19 1 18 4/22 False
+ms 1 at most 9 minimum removals 25
+required subset, N, possible, certified outside, most favorable larger fraction, majority open
+  stereo 3 0 3 9/12 True
+  reciprocal 2 0 2 9/11 True
+  either 5 0 5 9/14 True
+  raw gap 24 5 19 9/28 False
+  raw union 25 5 20 9/29 False
+  raw stable gap 22 5 17 9/26 False
+  audio gap 23 5 18 9/27 False
+  audio union 24 5 19 9/28 False
+  audio stable gap 21 5 16 9/25 False
+  tight gap 19 4 15 9/24 False
+  tight union 20 4 16 9/25 False
+  tight stable gap 15 4 11 9/20 False
+  flag gap 19 4 15 9/24 False
+  flag union 20 4 16 9/25 False
+  flag stable gap 15 4 11 9/20 False
+  both gap 18 4 14 9/23 False
+  both union 19 4 15 9/24 False
+  both stable gap 14 4 10 9/19 False
+   1864 corner signed bin (1, 2) to (1, 2) change False
+   2270 whole signed bin (1, 2) to (1, 2) change False
+   2276 no witness found
+   2839 unchanged signed bin (-1, 1) to (-1, 1) change False
+   2841 unchanged signed bin (-1, 1) to (-1, 1) change False
+   2935 unchanged signed bin (-1, 1) to (-1, 1) change False
+   3088 whole signed bin (1, 1) to (1, 0) change True
+   3465 unchanged signed bin (-1, 2) to (-1, 2) change False
+   3714 whole signed bin (1, 1) to (1, 1) change False
+individual then simultaneous 8 8 of 9
+ms 2 at most 13 minimum removals 17
+required subset, N, possible, certified outside, most favorable larger fraction, majority open
+  stereo 3 1 2 13/15 True
+  reciprocal 2 0 2 13/15 True
+  either 5 1 4 13/17 True
+  raw gap 24 7 17 13/30 False
+  raw union 25 8 17 13/30 False
+  raw stable gap 18 5 13 13/26 False
+  audio gap 23 7 16 13/29 False
+  audio union 24 8 16 13/29 False
+  audio stable gap 17 5 12 13/25 True
+  tight gap 19 6 13 13/26 False
+  tight union 20 7 13 13/26 False
+  tight stable gap 13 5 8 13/21 True
+  flag gap 19 6 13 13/26 False
+  flag union 20 7 13 13/26 False
+  flag stable gap 13 5 8 13/21 True
+  both gap 18 6 12 13/25 True
+  both union 19 7 12 13/25 True
+  both stable gap 12 5 7 13/20 True
+   143 whole signed bin (-1, 2) to (-1, 2) change False
+   246 whole signed bin (1, 1) to (1, 0) change True
+   1855 no witness found
+   1864 corner signed bin (1, 2) to (1, 2) change False
+   2270 whole signed bin (1, 2) to (1, 2) change False
+   2276 corner signed bin (1, 1) to (1, 1) change False
+   2839 unchanged signed bin (-1, 1) to (-1, 1) change False
+   2841 unchanged signed bin (-1, 1) to (-1, 1) change False
+   2935 unchanged signed bin (-1, 1) to (-1, 1) change False
+   3088 whole signed bin (1, 1) to (1, 0) change True
+   3189 no witness found
+   3465 unchanged signed bin (-1, 2) to (-1, 2) change False
+   3714 whole signed bin (1, 1) to (1, 1) change False
+individual then simultaneous 11 11 of 13

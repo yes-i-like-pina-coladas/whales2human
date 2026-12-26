@@ -1,0 +1,53 @@
+S07 72 71
+  wear short exclusion False threshold 0.64182
+   helpful True positions, above and unmasked 0 0 none
+   helpful False positions, above and unmasked 159 0 none
+   recover hidden internal marks 2 of 3
+  wear short exclusion True threshold 0.64182
+   helpful True positions, above and unmasked 0 0 none
+   helpful False positions, above and unmasked 159 0 none
+   recover hidden internal marks 3 of 3
+  other short exclusion False threshold 0.0554
+   helpful True positions, above and unmasked 0 0 none
+   helpful False positions, above and unmasked 650 0 none
+   recover hidden internal marks 2 of 2
+  other short exclusion True threshold 0.0554
+   helpful True positions, above and unmasked 0 0 none
+   helpful False positions, above and unmasked 650 54 22 peaks over 1ms apart, 0 within 4us of both median delays (corr>=.7, no boundary)
+   recover hidden internal marks 2 of 2
+S07 137 136
+  wear short exclusion False threshold 0.49937
+   helpful True positions, above and unmasked 0 0 none
+   helpful False positions, above and unmasked 161 0 none
+   recover hidden internal marks 2 of 3
+  wear short exclusion True threshold 0.49937
+   helpful True positions, above and unmasked 0 0 none
+   helpful False positions, above and unmasked 161 0 none
+   recover hidden internal marks 3 of 3
+  other short exclusion False threshold 0.03317
+   helpful True positions, above and unmasked 1 0 none
+   helpful False positions, above and unmasked 206 0 none
+   recover hidden internal marks 1 of 1
+   136 after hiding last. threshold, all, unmasked, unmasked within 1 ms 0.03317 23 1 0 1 peaks over 1ms apart, 1 within 4us of both median delays (corr>=.7, no boundary)
+  other short exclusion True threshold 0.03317
+   helpful True positions, above and unmasked 1 0 none
+   helpful False positions, above and unmasked 206 38 16 peaks over 1ms apart, 0 within 4us of both median delays (corr>=.7, no boundary)
+   recover hidden internal marks 1 of 1
+   136 after hiding last. threshold, all, unmasked, unmasked within 1 ms 0.03317 23 19 1 19 peaks over 1ms apart, 3 within 4us of both median delays (corr>=.7, no boundary)
+S07 143 142
+  wear short exclusion False threshold 0.63408
+   helpful True positions, above and unmasked 9 0 none
+   helpful False positions, above and unmasked 174 0 none
+   recover hidden internal marks 3 of 3
+  wear short exclusion True threshold 0.63408
+   helpful True positions, above and unmasked 9 0 none
+   helpful False positions, above and unmasked 174 0 none
+   recover hidden internal marks 3 of 3
+  other short exclusion False threshold 0.02722
+   helpful True positions, above and unmasked 25 0 none
+   helpful False positions, above and unmasked 179 0 none
+   recover hidden internal marks 1 of 1
+  other short exclusion True threshold 0.02722
+   helpful True positions, above and unmasked 25 4 2 peaks over 1ms apart, 0 within 4us of both median delays (corr>=.7, no boundary)
+   helpful False positions, above and unmasked 179 24 10 peaks over 1ms apart, 0 within 4us of both median delays (corr>=.7, no boundary)
+   recover hidden internal marks 1 of 1

@@ -1,0 +1,127 @@
+106a 106b no links
+114b 114a no links
+119a 119b near candidates 2 links, modal offset, votes 75 -1870 73 unique 71 both, decoys ±30s 0 0 0
+078a 078b no links
+078a 078c near candidates 4 links, modal offset, votes 9 -2467 9 unique 9 both, decoys ±30s 0 0 0
+090a 090b near candidates 11 links, modal offset, votes 179 -1450 176 unique 173 both, decoys ±30s 3 0 0
+091a 091b near candidates 4 links, modal offset, votes 88 -2000 60 unique 40 both, decoys ±30s 2 0 0
+100b 100a near candidates 7 links, modal offset, votes 2 10105 1 no clock
+line 2276 max choices 152
+  left slope bounds per ms -0.016876504 -0.005919851
+  right slope bounds per ms 0.000851091 0.015121417
+  boxes 7 unresolved 0 min proven gain over certified boxes 0.0008972808
+  boxes 7 unresolved 0 min proven gain over certified boxes 0.0029378422
+3189 collision center ms 35.7501 max available 184 better by rational check 19 excluded True
+1855 slope sign at 0/2 ms 0.00052485 -0.00010119
+  exact fractional clock. better, choices, strictly better, tied 0 181 0 95
+  bound ms 2.0 needed change to interval ms -3.8589241901
+  microsecond offset 0 within 2 ms True better, choices, strictly better ignoring tolerance, tied 0 181 20 95
+  microsecond offset -1 within 2 ms True better, choices, strictly better ignoring tolerance, tied 74 181 74 1
+  microsecond offset 1 within 2 ms True better, choices, strictly better ignoring tolerance, tied 20 181 20 1
+  exact fractional clock. better, choices, strictly better, tied 0 166 0 108
+  bound ms 1.6802905467 needed change to interval ms 3.3605810931
+  microsecond offset 0 within 2 ms True better, choices, strictly better ignoring tolerance, tied 0 166 72 108
+  microsecond offset -1 within 2 ms True better, choices, strictly better ignoring tolerance, tied 72 166 72 1
+  microsecond offset 1 within 2 ms True better, choices, strictly better ignoring tolerance, tied 35 166 35 1
+1 ms simultaneous numerical witnesses 8 [1864, 2270, 2839, 2841, 2935, 3088, 3465, 3714]
+2 ms simultaneous numerical witnesses 12 [143, 246, 1855, 1864, 2270, 2276, 2839, 2841, 2935, 3088, 3465, 3714]
+all simultaneously scorable 42 ms 0 maximum 4 minimum removals 35
+  required stereo 3 possible 0 largest fraction 4/7
+  required reciprocal 2 possible 0 largest fraction 4/6
+  required either 5 possible 0 largest fraction 4/9
+  required raw gap 24 possible 2 largest fraction 4/26
+  required raw union 25 possible 2 largest fraction 4/27
+  required audio gap 23 possible 2 largest fraction 4/25
+  required audio union 24 possible 2 largest fraction 4/26
+  required tight gap 19 possible 1 largest fraction 4/22
+  required tight union 20 possible 1 largest fraction 4/23
+  required flag gap 19 possible 1 largest fraction 4/22
+  required flag union 20 possible 1 largest fraction 4/23
+  required both gap 18 possible 1 largest fraction 4/21
+  required both union 19 possible 1 largest fraction 4/22
+all simultaneously scorable 42 ms 1 maximum 8 minimum removals 27
+  required stereo 3 possible 0 largest fraction 8/11
+  required reciprocal 2 possible 0 largest fraction 8/10
+  required either 5 possible 0 largest fraction 8/13
+  required raw gap 24 possible 4 largest fraction 8/28
+  required raw union 25 possible 4 largest fraction 8/29
+  required raw stable gap 22 possible 4 largest fraction 8/26
+  required audio gap 23 possible 4 largest fraction 8/27
+  required audio union 24 possible 4 largest fraction 8/28
+  required audio stable gap 21 possible 4 largest fraction 8/25
+  required tight gap 19 possible 3 largest fraction 8/24
+  required tight union 20 possible 3 largest fraction 8/25
+  required tight stable gap 15 possible 3 largest fraction 8/20
+  required flag gap 19 possible 3 largest fraction 8/24
+  required flag union 20 possible 3 largest fraction 8/25
+  required flag stable gap 15 possible 3 largest fraction 8/20
+  required both gap 18 possible 3 largest fraction 8/23
+  required both union 19 possible 3 largest fraction 8/24
+  required both stable gap 14 possible 3 largest fraction 8/19
+all simultaneously scorable 42 ms 2 maximum 12 minimum removals 19
+  required stereo 3 possible 1 largest fraction 12/14
+  required reciprocal 2 possible 0 largest fraction 12/14
+  required either 5 possible 1 largest fraction 12/16
+  required raw gap 24 possible 6 largest fraction 12/30
+  required raw union 25 possible 7 largest fraction 12/30
+  required raw stable gap 18 possible 4 largest fraction 12/26
+  required audio gap 23 possible 6 largest fraction 12/29
+  required audio union 24 possible 7 largest fraction 12/29
+  required audio stable gap 17 possible 4 largest fraction 12/25
+  required tight gap 19 possible 5 largest fraction 12/26
+  required tight union 20 possible 6 largest fraction 12/26
+  required tight stable gap 13 possible 4 largest fraction 12/21
+  required flag gap 19 possible 5 largest fraction 12/26
+  required flag union 20 possible 6 largest fraction 12/26
+  required flag stable gap 13 possible 4 largest fraction 12/21
+  required both gap 18 possible 5 largest fraction 12/25
+  required both union 19 possible 6 largest fraction 12/25
+  required both stable gap 12 possible 4 largest fraction 12/20
+Scores of the original successes, full signed range, minimum separation and cross-view coverage
+097a 2015-04-07 0 2839 2838 5 6 0.55977 False 3.024 stereo False both on another tag False
+097a 2015-04-07 0 2841 2840 6 5 0.25889 False 22.938 stereo False both on another tag False
+100b 2015-04-07 0 2935 2934 5 5 0.42831 False 15.452 stereo False both on another tag False
+115b 2016-04-24 0 3465 3464 3 5 0.20493 False 22.845 stereo False both on another tag False
+tag group w o choices better score gain possible0 possible1 possible2 better1 choices1 better2 choices2
+061b 2015-03-02 72 71 191 151 0.413140 -0.132418 0 0 0 151 191 151 191
+061b 2015-03-02 137 136 160 130 0.367538 -0.068844 0 0 0 130 160 130 160
+061b 2015-03-02 143 142 200 36 0.799947 0.125402 0 0 1 36 200 16 200
+061b 2015-03-02 238 237 184 157 0.531441 -0.050727 0 0 0 157 184 157 184
+061b 2015-03-02 241 242 200 77 0.475668 0.038183 0 0 0 77 200 77 200
+061b 2015-03-02 246 247 200 190 0.392850 -0.153822 0 0 1 190 200 6 176
+061b 2015-03-02 1184 1185 194 57 0.690444 0.054307 0 0 0 57 194 57 194
+061b 2015-03-02 1191 1190 175 83 0.503991 0.006079 0 0 0 83 175 83 175
+061b 2015-03-02 1192 1193 200 121 0.598890 -0.025114 0 0 0 121 200 121 200
+085a 2015-03-26 1855 1856 173 79 0.504601 0.008954 0 0 1 79 173 0 166
+085a 2015-03-26 1864 1865 167 99 0.529523 -0.001525 0 1 1 12 167 4 167
+090a 2015-03-31 2269 2268 168 122 0.511108 -0.022576 0 0 0 122 168 122 168
+090a 2015-03-31 2270 2271 184 20 0.619987 0.028855 0 1 1 18 184 18 184
+090a 2015-03-31 2273 2272 170 136 0.506408 -0.053921 0 0 0 136 170 136 170
+090a 2015-03-31 2275 2274 184 116 0.602209 -0.014590 0 0 0 116 184 116 184
+090a 2015-03-31 2276 2277 152 40 0.499761 0.065520 0 0 1 40 152 12 152
+090a 2015-03-31 2278 2279 200 50 0.635866 0.036570 0 0 0 50 200 50 200
+091a 2015-03-31 2675 2676 144 103 0.289546 -0.155061 0 0 0 103 144 103 144
+091a 2015-03-31 2684 2685 141 58 0.571686 0.074698 0 0 0 58 141 58 141
+097a 2015-04-07 2839 2838 151 11 0.549070 0.162074 1 1 1 11 151 11 151
+097a 2015-04-07 2841 2840 140 9 0.791040 0.346141 1 1 1 9 140 9 140
+100b 2015-04-07 2935 2934 178 2 0.537096 0.070374 1 1 1 2 178 2 178
+100b 2015-04-07 2939 2938 200 161 0.442140 -0.151864 0 0 0 161 200 161 200
+100b 2015-04-07 2953 2952 175 60 0.551961 0.022155 0 0 0 60 175 60 175
+100b 2015-04-07 3085 3084 200 76 0.765458 0.093907 0 0 0 76 200 76 200
+100b 2015-04-07 3088 3089 199 147 0.687966 -0.011108 0 1 1 7 192 15 192
+103a 2016-04-12 3123 3124 200 107 0.458837 -0.012717 0 0 0 107 200 107 200
+103a 2016-04-12 3125 3126 200 143 0.805472 -0.061181 0 0 0 143 200 143 200
+103a 2016-04-12 3129 3130 200 87 0.733827 0.020628 0 0 0 87 200 87 200
+103a 2016-04-12 3132 3131 184 105 0.212160 -0.022829 0 0 0 105 184 105 184
+103a 2016-04-12 3189 3190 160 35 0.252982 0.058821 0 0 0 35 160 35 160
+103a 2016-04-12 3200 3199 200 161 0.723057 -0.106094 0 0 0 161 200 161 200
+103a 2016-04-12 3216 3217 200 52 0.752554 0.084442 0 0 0 52 200 52 200
+115b 2016-04-24 3465 3464 168 9 0.586109 0.149168 1 1 1 9 168 9 168
+133a 2016-05-12 3705 3704 200 162 0.459811 -0.141396 0 0 0 162 200 162 200
+133a 2016-05-12 3706 3707 176 93 0.499189 -0.000738 0 0 0 93 176 93 176
+133a 2016-05-12 3711 3710 168 147 0.297527 -0.134733 0 0 0 147 168 147 168
+133a 2016-05-12 3714 3715 184 60 0.583915 0.078077 0 1 1 6 184 8 184
+133a 2016-05-12 3718 3717 176 126 0.371680 -0.056117 0 0 0 126 176 126 176
+133a 2016-05-12 3719 3720 184 51 0.663754 0.110915 0 0 0 51 184 51 184
+133a 2016-05-12 3730 3731 177 88 0.524165 0.000930 0 0 0 88 177 88 177
+134a 2016-05-12 3920 3921 176 137 0.392803 -0.132294 0 0 0 137 176 137 176

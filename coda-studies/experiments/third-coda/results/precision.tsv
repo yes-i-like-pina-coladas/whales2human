@@ -1,0 +1,5 @@
+role	control	lower	upper	changes_to_erase	changes_to_reverse	informative_signs	min_p
+wearer	stagger	-0.689474	0.797368	1	2	1	1
+wearer	offset	-0.764706	0.759358	1	1	1	1
+prior	stagger	-0.611111	0.644444	1	1	1	1
+prior	offset	-0.642857	0.523810	2	3	1	1

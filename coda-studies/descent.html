@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Do two whales fill each other’s gaps?</title>
+<meta name="description" content="Checking a precise prediction about overlapping sperm whale codas using 42 pairs from Dominica.">
+<style>*{box-sizing:border-box}
+:root{--ink:#112f37;--sea:#062e36;--paper:#f6f6f0;--faint:#52686a;--teal:#007569;--aqua:#8ce4cf;--gold:#ffbf69;--line:#d6dfd9;--serif:'Iowan Old Style','Palatino Linotype',Georgia,serif;--mono:'SFMono-Regular',Consolas,'Liberation Mono',monospace;}
+html{scroll-behavior:smooth;scroll-padding-top:22px}
+body{margin:0;color:var(--ink);font:17px/1.58 system-ui,-apple-system,'Segoe UI',sans-serif;background:var(--paper);font-variant-numeric:tabular-nums}
+.wrap{width:min(1040px,90%);margin:auto}
+header,.sea{background:var(--sea);color:#f1f8f6}
+header{border-bottom:1px solid #29515a}
+nav,.brand,.navlinks,.row,.fighead,.controls,.legend,footer,.bartext{display:flex;align-items:center}
+nav,.row,.fighead,footer,.bartext{justify-content:space-between}
+nav{min-height:72px;font-size:14px}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{color:var(--teal)}
+header a,.print{text-decoration:none;color:#d4ede6}
+header a:hover,.sea a:hover{color:var(--aqua)}
+.navlinks{gap:28px}
+.brand{font-weight:680;letter-spacing:-.4px;font-size:17px;gap:12px}
+.brand svg{height:22px;width:42px;stroke:var(--aqua);stroke-width:3px;stroke-linecap:round;fill:none}
+button,input{font:inherit;color:inherit}
+button{border:1px solid #b7cac4;border-radius:7px;min-height:40px;padding:8px 14px;background:white;cursor:pointer;font-size:14px;font-weight:600;line-height:1.28}
+button:hover{background:#e5efeb}
+button:focus-visible,summary:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #da6922;outline-offset:3px}
+.print{background:none;border-color:#416069;font-weight:500;min-height:36px}
+.print:hover{background:#184851}
+.intro{display:grid;grid-template-columns:1.6fr 1fr;gap:7%;align-items:center;padding:76px 0 74px}
+.eyebrow,.kicker,.index,footer{font-family:var(--mono);letter-spacing:1.5px;font-weight:600;font-size:12px;line-height:1.5}
+.eyebrow{margin:0 0 20px}
+.kicker,.index{color:var(--teal)}
+.seafoam,.sea .index,.sea .kicker{color:var(--aqua)}
+h1,h2,h3,p{margin:0}
+h1,h2,.next h3,.heroNum,.asidebox b{font-family:var(--serif);font-weight:400;letter-spacing:-.038em}
+h1{font-size:clamp(54px,6.45vw,80px);line-height:1.02;max-width:620px;text-wrap:balance}
+.lead{font-size:clamp(17px,1.65vw,20px);line-height:1.6;max-width:570px;color:#d3e6e2;margin:24px 0}
+.date{font-size:13px;color:#b1ccca;letter-spacing:.1px}
+.scorecard{border:1px solid #3c6063;border-radius:19px;padding:32px;background:#103b43}
+.heroNum{font-size:90px;line-height:1;color:var(--aqua);display:flex;align-items:baseline;gap:16px}
+.heroNum small{font-size:36px;color:#dae8e6;letter-spacing:-1px}
+.hlabel{font-size:17px;color:#def2eb}
+.dotted{display:grid;grid-template-columns:repeat(14,1fr);gap:10px 4%;margin:27px 0}
+.dotted i{display:block;width:100%;aspect-ratio:1;border-radius:50%;background:#386067}
+.dotted i.on{background:var(--aqua)}
+.bartext{border-top:1px solid #396068;padding:11px 0 5px;font-size:14px;gap:10px;color:#c0dbd9}
+.bartext b{font-weight:600;color:#f8fffc;text-align:right}
+.verdict,.columns,.rosterWrap,.asidebox,.sectIntro{display:grid;gap:32px}
+.verdict{grid-template-columns:150px 1fr;align-items:baseline;padding:45px 0 48px;border-bottom:1px solid #bfceca}
+.verdict p{font-size:21px;line-height:1.52}
+.verdict strong{font-weight:650}
+section{padding:68px 0;max-width:940px;margin:auto}
+section+section{border-top:1px solid var(--line)}
+.sectIntro{grid-template-columns:42px 1fr;align-items:start;gap:22px;max-width:875px;margin-bottom:32px}
+.index{border-top:2px solid currentColor;padding-top:7px;font-size:15px;margin-top:8px}
+h2{font-size:clamp(37px,4.2vw,52px);line-height:1.09;margin-bottom:16px;text-wrap:balance}
+section p{color:#375358}
+section>p{max-width:815px}
+section p+p,details p{margin-top:12px}
+.panel{padding:31px 35px;background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:0 3px 4px #0e292e03}
+h3{font-size:21px;line-height:1.3;font-weight:640;letter-spacing:-.48px}
+.kicker+h3{margin-top:7px}
+h3+p{margin-top:10px}
+.fighead{gap:16px}
+.valuebox{display:grid;text-align:right;white-space:nowrap;line-height:1.1;gap:5px}
+.valuebox strong{font-size:32px;letter-spacing:-1.6px;color:var(--teal);font-weight:610}
+.valuebox small{font-size:13px;color:var(--faint)}
+.graphic{width:100%;display:block;overflow:visible;margin:20px auto}
+.graphic text{font-family:var(--mono);font-size:12px}
+.controls{gap:8px;flex-wrap:wrap}
+.controls.tabs{margin-top:13px}
+button.primary,button[aria-pressed=true]:not(.pair){background:var(--teal);color:white;border-color:var(--teal)}
+button.primary:hover{background:#035e54}
+.gap{gap:14px;margin-top:13px}
+label{font-size:15px;color:var(--faint)}
+output{font-weight:680;color:var(--ink)}
+input[type=range]{width:100%;margin:12px 0 0;accent-color:var(--teal);height:34px}
+.faint,.caption,.legend{font-size:14px;line-height:1.5;color:var(--faint)}
+.faint{font-family:var(--mono);font-size:12px}
+.caption{margin-top:20px}
+.callout{font-size:16px;background:#ebf4ef;border-radius:7px;margin-top:18px;padding:14px 18px}
+details{border-top:1px solid var(--line);margin-top:27px;padding:16px 0 0;font-size:15px}
+summary{font-size:16px;cursor:pointer;font-weight:610}
+summary::marker{color:var(--teal)}
+.scale{border-radius:5px;background:#e4eae6;height:11px;position:relative;margin:35px auto 23px}
+#fill{height:100%;border-radius:5px;background:var(--teal)}
+.major{position:absolute;bottom:15px;left:52.38095%;font:13px var(--mono);transform:translateX(-50%);white-space:nowrap}
+.major:before{content:'Majority · '}
+.major:after{content:'';position:absolute;left:50%;top:19px;height:20px;border-left:2px solid var(--ink)}
+.legend{display:flex;gap:10px 24px;flex-wrap:wrap}
+.legend span{display:inline-flex;align-items:center;gap:8px}
+.sw,.pair{width:13px;height:13px;min-height:0;border:1px solid transparent;border-radius:4px;display:inline-grid;place-items:center}
+.original,.original:hover{background:var(--teal);color:white}
+.possible,.possible:hover{background:#ffe5b8;border-color:#c78728;color:#80500f}
+.miss,.miss:hover{background:#e7eeea;color:#445e60}
+.rosterWrap{grid-template-columns:minmax(0,1.5fr) minmax(225px,1fr);margin:23px 0 10px;align-items:start;gap:22px}
+.rosterRow{display:grid;grid-template-columns:103px repeat(9,minmax(0,1fr));align-items:center;margin-bottom:6px;gap:6px}
+.day{font:13px var(--mono);color:#486366;letter-spacing:-.4px}
+.pair{width:100%;max-width:35px;aspect-ratio:1;height:auto;padding:0;font:600 16px/1 var(--mono);border-radius:6px}
+.pair:hover{outline:1px solid #56746f;outline-offset:1px}
+.pair[aria-pressed=true]{outline:2px solid var(--ink);outline-offset:2px}
+.card{background:#edf3f0;border-radius:10px;padding:20px 21px;min-height:225px}
+.card .kicker{font-size:11px}
+.card h3{margin:8px 0 13px;font-size:22px}
+.card p,.card small{font-size:14px;line-height:1.55}
+.card b{color:var(--ink)}
+.card p+p{border-top:1px solid #c9d7d4;padding-top:12px}
+.columns{grid-template-columns:1fr 1fr;margin-top:32px}
+.columns p{font-size:16px}
+#ratios{margin:40px 0 12px}
+.ratio{display:grid;grid-template-columns:160px auto 44px;gap:12px;align-items:center;min-height:44px;font-size:14px;line-height:1.25}
+.ratio b{text-align:right;font-size:16px}
+.rail{position:relative;height:100%;display:flex;align-items:center}
+.rail:before,.rail:after{content:"";position:absolute;height:100%;left:33.333%;border-left:1.5px dashed var(--ink)}
+.rail:after{left:73.333%;border-color:#b14e23}
+.rail div{height:17px;background:#9ec1b9;border-radius:0 3px 3px 0}
+.ratio.current{font-weight:650;color:var(--teal)}
+.ratio.current .rail div{background:var(--teal)}
+.legend.align{justify-content:center;margin-top:20px}
+.keyline{height:15px;border-left:2px dashed var(--ink)}
+.keyline.goal{border-color:#b14e23}
+.asidebox{grid-template-columns:1fr 1fr 1fr;margin:32px 0;gap:16px}
+.asidebox p{font-size:14px;margin:0;padding:4px 10px 4px 19px;border-left:2px solid #b6d2c7}
+.asidebox b{font-size:38px;display:block;color:var(--ink);line-height:1.2}
+.sea section p{color:#cee1e0}
+.night{background:#103b43;border-color:#41666c}
+.night .valuebox strong,.sea summary::marker{color:var(--aqua)}
+.night .valuebox small,.sea .night .caption{color:#bed4d4}
+.night button{color:#deefef;background:#17454e;border-color:#507278}
+.night button[aria-pressed=true]{background:var(--aqua);border-color:var(--aqua);color:#123d3c}
+.sea details{border-color:#38646b}
+.line{width:20px;height:2px;display:inline-block}
+.observed{background:#f6f6ee}
+.residual{background:var(--aqua)}
+.predicted{background:var(--gold)}
+.legend.light{color:#e2eeed}
+#waveMsg{font-size:16px;margin-top:24px;min-height:3.2em}
+.hydros{display:grid;grid-template-columns:repeat(6,1fr);gap:9px;margin:26px 0}
+.hydro{display:grid;justify-items:center;gap:6px;padding:14px 0;border-radius:9px;font-size:13px;background:#eef0ec;color:#4b6061}
+.hydro b{font-size:29px;font-weight:600;letter-spacing:-1px;line-height:1.3}
+.hydro.good{background:#e0f3ea;color:#006c5f}
+.next{background:#e1eee7;border-radius:16px;padding:34px;margin-top:34px}
+.next h3{font-size:34px;line-height:1.14;margin-top:15px;margin-bottom:17px;max-width:670px}
+footer{padding:22px 0 50px;border-top:1px solid var(--line);font-size:11px;color:var(--faint);gap:8px}
+footer a{text-transform:uppercase}
+@media(max-width:850px){.intro{gap:32px;grid-template-columns:1.35fr 1fr;padding:52px 0}.scorecard{padding:26px}.bartext{font-size:12px}.verdict{grid-template-columns:110px 1fr}.panel{padding:27px}.rosterWrap{grid-template-columns:1fr}.rosterRow{grid-template-columns:110px repeat(9,minmax(0,38px))}.card{min-height:0}.heroNum{font-size:72px}.lead{font-size:17px}.asidebox b{font-size:33px}}
+@media(max-width:660px){nav{min-height:59px}.navlinks{display:none}.brand{font-size:15px}.intro{grid-template-columns:1fr;gap:24px;padding:43px 0 33px}.eyebrow,.kicker{font-size:11px}h1{font-size:clamp(44px,11vw,61px)}.lead{margin:18px 0}.scorecard{padding:22px}.heroNum{font-size:60px}.heroNum small{font-size:27px}.dotted{gap:8px 4.5%;margin:19px 0}.bartext{font-size:13px}.verdict,.columns{grid-template-columns:1fr;gap:18px}.verdict{padding:30px 0}.verdict p{font-size:18px}body{font-size:16px}section{padding:47px 0}.sectIntro{grid-template-columns:1fr;gap:13px;margin-bottom:22px}.index{width:32px;margin:0}.panel{padding:19px 15px;border-radius:12px}h3{font-size:19px}.valuebox{display:flex;gap:9px;white-space:normal;align-items:center;text-align:left}.valuebox strong{font-size:27px}.valuebox small{font-size:13px}.fighead{display:grid;gap:13px}.controls{gap:5px}button{font-size:13px;padding:8px 10px}.gap{display:grid;gap:8px}.graphic{margin:12px 0}input[type=range]{margin-top:10px}.legend{gap:7px 12px;font-size:12px}.rosterRow{grid-template-columns:78px repeat(9,minmax(0,1fr));gap:4px}.day{font-size:10.8px;letter-spacing:-.45px}.pair{font-size:13px;border-radius:4px;min-height:23px}.rosterWrap{gap:14px}.card{padding:16px}.caption,.card p,.callout{font-size:14px}.ratio{grid-template-columns:99px auto 37px;gap:6px;font-size:12px}.ratio b{font-size:14px}.asidebox{gap:8px}.asidebox p{font-size:13px;line-height:1.4;padding:0 0 0 9px}.asidebox b{font-size:26px;margin-bottom:5px}.hydros{grid-template-columns:repeat(3,1fr)}.next{padding:25px}.next h3{font-size:29px}footer{letter-spacing:.7px}#waveMsg{min-height:6.4em;font-size:15px}.date{line-height:1.5}}
+@media(max-width:365px){.rosterRow{grid-template-columns:67px repeat(9,minmax(0,1fr));gap:3px}.day{font-size:9.6px}.controls button{padding:8px;font-size:12px}.legend{gap:7px}.valuebox strong{font-size:25px}.asidebox b{font-size:23px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{body{background:white;font-size:13px;print-color-adjust:exact;-webkit-print-color-adjust:exact}.wrap{width:96%}header{display:none}.intro{padding:28px 0}.intro h1{font-size:40px}section{padding:26px 0}.heroNum{font-size:59px}.scorecard{padding:22px}h2{font-size:33px}.panel,.columns,.next,.sectIntro,.asidebox{break-inside:avoid}.panel{padding:16px}.valuebox strong{font-size:24px}.rosterRow{grid-template-columns:90px repeat(9,24px)}.rosterWrap{grid-template-columns:1.5fr 1fr}.pair{font-size:14px}.navlinks,footer,.print,input[type=range],.controls button[aria-pressed=false],.gap button{display:none}}
+.extend{margin-left:auto;display:inline-flex;align-items:center;gap:7px;cursor:pointer}
+.extend input{width:17px;height:17px;accent-color:var(--teal)}
+#delay .legend{margin-top:16px}
+#delay .graphic{margin:8px 0 18px}
+#arrival{accent-color:#b14e23}
+@media(max-width:660px){.extend{margin:6px 0 0}.extend input{margin:0}#delay .legend{font-size:13px}}
+</style>
+</head>
+<body>
+<header>
+<nav class="wrap"><a class="brand" href="#top"><svg viewBox="0 0 42 21" aria-hidden="true"><path d="M2 9v4m6-10v14m6-11v8m6-13v19m6-15v11m6-8v6m6-5v3"/></svg>whales2human</a><div class="navlinks"><a href="#pairs">42 cases</a><a href="#starts">Starts</a><a href="#sound">Stereo</a><a href="#listener">Listener</a></div><button id="print" class="print">Print</button></nav>
+</header>
+<main id="top">
+<div class="sea">
+<div class="wrap intro">
+<div><p class="eyebrow seafoam">FIELD NOTES &nbsp; / &nbsp; T02 &nbsp; · &nbsp; DOMINICA</p>
+<h1>Do two whales fill each other’s gaps?</h1>
+<p class="lead">Sperm whales sometimes start a series of clicks almost together. We tested whether each series fits the spaces in the other unusually well as a tagged whale descends.</p>
+<p class="date">25 December 2026 &nbsp; · &nbsp; Exploratory analysis of 2014–16 recordings</p></div>
+<div class="scorecard">
+<div class="heroNum"><span>4</span><small> of 42</small></div>
+<p class="hlabel">pairs ranked in the best tenth</p>
+<div id="heroGrid" class="dotted" aria-hidden="true"></div>
+<div class="bartext"><span>Random placement</span><b>4.27 expected</b></div>
+<div class="bartext"><span>Predicted majority</span><b>22 needed</b></div>
+</div></div></div>
+<div class="wrap">
+<div class="verdict"><span class="kicker">THE ANSWER</span><p><strong>The majority prediction fails for these marks.</strong> Even the most favorable 2&nbsp;ms timing errors allow only 12 wins. A shared pattern of another kind remains possible. We couldn’t verify what a third whale heard.</p></div>
+<noscript><p>Interactive figures use local JavaScript. The text below and the accompanying study report contain the decisions and limitations.</p></noscript>
+<section id="test">
+<div class="sectIntro"><span class="index">01</span><div><h2>Slide two rhythms past each other</h2><p>A coda is a short series of clicks. If both series fill each other’s gaps, their actual alignment should beat most small shifts that leave each individual rhythm intact.</p></div></div>
+<div class="panel">
+<div class="fighead"><div><div class="kicker">ILLUSTRATION &nbsp; / &nbsp; INVENTED CLICKS</div><h3>Move the second coda</h3></div><div class="valuebox"><strong id="demoValue">0.72</strong><small>midpoint score</small></div></div>
+<svg class="graphic" id="trains" role="img" aria-label="Two artificial trains of clicks and their combined timing"></svg>
+<div class="row gap"><label for="slider">Head start <output id="offset" for="slider">56 ms</output></label><div class="controls"><button id="restore">Reset</button><button id="mid" class="primary">Align midpoints</button></div></div>
+<input type="range" min="50" max="99.75" step=".25" value="56" id="slider">
+<div class="row faint"><span>50 ms</span><span>100 ms</span></div>
+<div class="callout" id="demoRank" aria-live="polite"></div>
+</div>
+<details><summary>How the score works</summary><p>A click midway between two partner clicks earns 1. At the edges it earns 0. Between them it changes linearly. We average internal clicks by direction, then average the directions equally. We keep the leader, a 50 ms head-start bin, at least 100 ms of shared time and both entire rhythms. We move one coda in 0.25 ms steps, rejecting near collisions and duplicates. A win requires fewer than 10% of admissible offsets to score higher. Ties favor a win. The illustration uses two deliberately simple rhythms.</p></details>
+</section>
+<section id="pairs">
+<div class="sectIntro"><span class="index">02</span><div><h2>Could timing errors rescue the idea?</h2><p>Let every click move independently in the direction that helps the prediction most. Each row below is one recording date. Select a pair for its exact rank.</p></div></div>
+<div class="panel">
+<div class="fighead"><div><div class="kicker">ALLOWABLE ERROR PER CLICK</div>
+<div class="controls tabs" id="allowances" role="group" aria-label="Allowable error per click">
+<button data-e="0" aria-pressed="true">As marked</button><button data-e="1" aria-pressed="false">±1 ms</button><button data-e="2" aria-pressed="false">±2 ms</button></div></div>
+<div class="valuebox" aria-live="polite"><strong id="nwin">4 / 42</strong><small id="winlabel">recorded winners</small></div></div>
+<div id="scale" class="scale"><div id="fill"></div><span class="major">22</span></div>
+<div class="legend"><span><i class="sw original"></i>Recorded win</span><span><i class="sw possible"></i>Possible with error</span><span><i class="sw miss"></i>Excluded</span></div>
+<div class="rosterWrap"><div id="roster" aria-label="42 individual pairs"></div><div class="card selected" id="example" aria-live="polite"></div></div>
+<p id="rosterMsg" class="caption"></p>
+</div>
+<div class="columns"><div><h3>What is certain</h3><p>Thirty pairs cannot reach the best tenth anywhere inside the ±2 ms limits. One set of allowed shifts makes all remaining 12 succeed simultaneously. This is a mathematical limit for the original 42 pairs.</p></div><div><h3>What could change it</h3><p>Missing or wrongly assigned clicks change the problem. Allow one deletion per pair plus ±2 ms of error per click and 22 wins are possible. Predicting a missing click from the closest other encounter, allowing either train to benefit, gives only seven wins.</p></div></div>
+<details><summary>Why a high score can still lose</summary><p>A regular pair may score well over almost the whole range of admissible shifts. Pair 143/142 scores 0.800, yet 36 of 200 placements beat it. All four recorded winners come from two groups of nearby dates. A wider control keeping just start order over 150 ms yields two wins, both on different pairs. The four recorded winners have no second tag confirming both assignments. In one of them, two marks on line 2838 are just 4.7 microseconds apart. They might be a split click.</p></details>
+</section>
+<section id="starts">
+<div class="sectIntro"><span class="index">03</span><div><h2>Close starts still stand out</h2><p>Across 14 dates, 116 pairs began less than 150 ms apart. A model that preserves the amount of calling in each second predicts 86.18. We then asked a different question. Is that excess greater during descent?</p></div></div>
+<div class="panel">
+<div class="kicker">DESCENT VS OTHER PHASES &nbsp; · &nbsp; SEVEN DATES</div><h3>How the comparison changes the estimate</h3>
+<div id="ratios" role="img" aria-label="Rate ratio 2.65 using 2 to 10 second shifts, 1.80 using 2 second blocks, 1.44 at 1 second, 1.24 at half a second and 1.32 under small whole shifts."></div>
+<div class="legend align"><span><i class="keyline"></i>Equal excess &nbsp; 1.00</span><span><i class="keyline goal"></i>Target &nbsp; 2.20</span></div>
+<p class="caption">Rates compare observed close starts to their opportunities within date. Shorter blocks preserve more of the activity surrounding the start. They can also remove real coordination.</p>
+</div>
+<div class="asidebox"><p><b>32</b> close starts in descent</p><p><b>27.07</b> expected given each day’s total</p><p><b>22–33</b> central 95% model range</p></div>
+<p>With one-second blocks and each day’s total fixed, the chance of at least 32 descent pairs is 0.062. It varies from 0.169 with half-second blocks to 0.009 with two-second blocks. Shared activity and recording differences are still plausible explanations.</p>
+</section>
+</div>
+<div class="sea" id="sound"><section class="wrap">
+<div class="sectIntro"><span class="index">04</span><div><h2>One quiet click may be 4.47 ms later</h2><p>Sometimes a single click contains several pulses. On 2 March 2015, the tail of a loud click predicts almost all the energy at a quiet click’s label. A different sequence of pulses follows.</p></div></div>
+<div class="panel night">
+<div class="fighead"><div><div class="kicker">STEREO &nbsp; / &nbsp; PAIR 137 AND 136</div>
+<div class="controls tabs" id="windows" role="group" aria-label="Select acoustic measurement window"><button data-window="0" aria-pressed="true">Listed mark</button><button data-window="1" aria-pressed="false">Later candidate</button></div></div>
+<div class="valuebox" aria-live="polite"><strong id="fraction">95.8%</strong><small>energy predicted in 1 ms</small></div></div>
+<svg class="graphic" id="wave" role="img" aria-label="Measured, predicted and residual relative root mean square pressure over 23 milliseconds."></svg>
+<div class="legend light"><span><i class="line observed"></i>Recorded</span><span><i class="line predicted"></i>Predicted loud tail</span><span><i class="line residual"></i>Residual</span></div>
+<p id="waveMsg" aria-live="polite"></p>
+<p class="caption">Actual stereo measurements. Each point summarizes 0.1 ms of filtered pressure across both channels, in dB relative to the largest displayed root mean square. The residual is computed on the samples before summarizing. Time is relative to the start of row 136.</p></div>
+<div class="columns"><div><h3>A candidate for review</h3><p>Both earlier quiet clicks lead to a sequence near 298.6 ms. The five pulses spaced about 3.16 ms apart could belong to one click. Moving the label there still leaves 112 of 160 placements better for gap filling.</p></div><div><h3>A detector with limits</h3><p>The search recovered 112 of 300 known insertions and misclassified 3 of 300 filtered echoes. The example guided the method. These repeated trials on one day cannot establish two different whales.</p></div></div>
+<details><summary>Source and processing</summary><p>DSWP audio, <a href="https://huggingface.co/datasets/orrp/DSWP/tree/a2e5d6dd02fc60343e1288c33314e14e8b7aa5be">Paradise et al. / WhAM</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Clips 1337 and 1349 are two crops of the same exchange. We filtered the waveform, aligned the other four loud clicks from their early impulses, averaged predictions, subtracted the prediction and plotted normalized energy summaries. This recording was selected before the diagnostic. No annotation was changed.</p></details>
+</section></div>
+<div class="wrap">
+<section id="listener">
+<div class="sectIntro"><span class="index">05</span><div><h2>Where was the listener?</h2><p>Arrival order depends on position. In a separate Hawaiian recording the same two marked trains pass the midpoint test on three hydrophones and fail it on the other three.</p></div></div>
+<div class="panel">
+<div class="kicker">HAWAIʻI &nbsp; / &nbsp; 19 JUL 2017 &nbsp; · &nbsp; ONE EVENT</div>
+<h3>How many placements beat this one?</h3>
+<div class="hydros" id="hydros"></div>
+<p class="caption">Out of 168 placements at each hydrophone, 16 or fewer better placements wins. About 7 ms of travel-time difference changes the verdict. Other species were detected. This illustrates geometry, with no verified recipient or dive phase.</p>
+</div>
+</section>
+<section id="delay">
+<div class="sectIntro"><span class="index">06</span><div><h2>Could one listening position make the pieces fit?</h2><p>In two short exchanges in Dominica, three tags were deployed at the same time. We know the click times on one recorder. Try changing the relative arrival times at a hypothetical listener, keeping the same delay for each pair in the exchange.</p></div></div>
+<div class="panel">
+<div class="fighead"><div><div class="kicker">DOMINICA &nbsp; / &nbsp; 2015 &nbsp; · &nbsp; MODEL</div>
+<div class="controls tabs" id="moments" role="group" aria-label="Select sequence"><button data-moment="0" aria-pressed="true">2 March</button><button data-moment="1" aria-pressed="false">31 March</button></div></div>
+<div class="valuebox" aria-live="polite"><strong id="scoreAt">0 / 2</strong><small>pairs in the best tenth</small></div></div>
+<svg class="graphic" id="ranges" role="img" aria-label="Winning arrival delay ranges across all pairs in the selected exchange"></svg>
+<div class="row gap"><label for="arrival">Delay change <output id="delayVal" for="arrival">0 ms</output></label><div class="controls"><button id="atTag">At tag</button><button id="exampleWin" class="primary">Show best fit</button></div></div>
+<input type="range" min="-50" max="50" step=".25" value="0" id="arrival">
+<div class="row faint"><span id="minDelay">−50 ms</span><span id="maxDelay">+50 ms</span></div>
+<div class="legend"><span><i class="sw original"></i>Winning range</span><span><i class="keyline goal"></i>Chosen change</span><label class="extend"><input type="checkbox" id="full"> Show ±300 ms</label></div>
+<div class="callout" id="delayNotice" aria-live="polite"></div>
+<p class="caption">Each row identifies a wearer coda by its S19A line. A negative change brings the other series earlier relative to the wearer’s. At zero you get the recorded times. The control moves in 0.25 ms steps. The analysis checks every real delay between the steps too. Very narrow ranges are drawn at least one pixel wide.</p>
+</div>
+<div class="columns"><div><h3>One delay per sequence</h3><p>There is no fixed change that makes both 2 March pairs pass or more than two of the six on 31 March. If sources or listener move, the delay can change. We have no measurement at a third animal.</p></div>
+<div><h3>A different delay for each pair</h3><p>Apply this freedom to all 42 pairs. With ±13.8 ms to choose from, 23 can pass. Giving randomly aligned calls the same choice produces 24.9 on average. Choosing a position after seeing the pattern can create the appearance of a majority.</p></div></div>
+<details><summary>What the geometry assumes</summary><p>The model holds the rhythm of each series fixed and assumes straight direct paths. With a sound speed of 1,450 m/s and up to 10 m between callers, the change in their relative delay between any two receivers cannot exceed about 13.8 ms. This is a generous bound. The slider allows mathematically possible settings far beyond it.</p><p>If the tag was within five meters of its caller, with no limit on distance between callers, making both March 2 pairs pass needs at least 8.90 ms of variation between them. To make four March 31 pairs pass takes more than 31.9 ms of variation. Changing the disputed mark on March 2 to the later candidate gives the same limits. Movement and uncertain marks can matter. No listener was located.</p></details>
+<div class="next"><span class="kicker">THE NEXT TEST</span><h3>Keep the two calls. Change how they arrive at C.</h3><p>Identify C before the exchange and verify both direct arrivals on its recorder. Match naturally overlapping and staggered calls by source rhythm, received level, C’s prior behavior, movement and surrounding activity. Compare with each caller alone.</p><p>Then ask whether C’s next coda has five clicks within ten seconds, holding the probability of calling fixed. Also check the period before the sounds. No verified observation here met these requirements.</p></div>
+<details><summary>Data, authors and reproduction</summary>
+<p>Analysis prepared by Codex for @yes-i-like-pina-coladas. The underlying recordings are credited to the Dominica Sperm Whale Project. Coda labels from <a href="https://doi.org/10.1080/09524622.2026.2684665">Assayag et al.</a>, dive data from <a href="https://doi.org/10.17632/msvscjgtfp.2">Jacobs et al.</a>, stereo excerpts from <a href="https://arxiv.org/abs/2512.02206">Paradise et al.</a> and array data from <a href="https://doi.org/10.25921/e12p-gj65">NOAA PIFSC HICEAS 2017</a>. Timing work follows <a href="https://github.com/DenisSergeevitch/whales2human/pull/2357">#2357</a> and <a href="https://github.com/DenisSergeevitch/whales2human/pull/2821">#2821</a>.</p>
+<p>The study package includes plans and data links, 69 reproducible outputs, 29 method tests and a two-CSV verifier. See the accompanying README and scientific report for scope, assumptions and checks. This page runs locally with no network calls. Citation links open external sources only when selected.</p>
+</details>
+</section>
+<footer><span>T02 &nbsp; / &nbsp; 25 DEC 2026</span><a href="#top">Back to the study</a></footer>
+</div></main>
+<script>const DATA = {"calls":[{"date":"2 Mar 2015","tag":"061b","w":72,"o":71,"score":0.41314,"gain":-0.132418,"p":[0,0,0],"rank":[151,191],"w1":[151,191],"w2":[151,191],"proof":[135,200]},{"date":"2 Mar 2015","tag":"061b","w":137,"o":136,"score":0.367538,"gain":-0.068844,"p":[0,0,0],"rank":[130,160],"w1":[130,160],"w2":[130,160],"proof":[51,184]},{"date":"2 Mar 2015","tag":"061b","w":143,"o":142,"score":0.799947,"gain":0.125402,"p":[0,0,1],"rank":[36,200],"w1":[36,200],"w2":[16,200],"proof":[15,200]},{"date":"2 Mar 2015","tag":"061b","w":238,"o":237,"score":0.531441,"gain":-0.050727,"p":[0,0,0],"rank":[157,184],"w1":[157,184],"w2":[157,184],"proof":[110,184]},{"date":"2 Mar 2015","tag":"061b","w":241,"o":242,"score":0.475668,"gain":0.038183,"p":[0,0,0],"rank":[77,200],"w1":[77,200],"w2":[77,200],"proof":[61,200]},{"date":"2 Mar 2015","tag":"061b","w":246,"o":247,"score":0.39285,"gain":-0.153822,"p":[0,0,1],"rank":[190,200],"w1":[190,200],"w2":[6,176],"proof":[0,184]},{"date":"2 Mar 2015","tag":"061b","w":1184,"o":1185,"score":0.690444,"gain":0.054307,"p":[0,0,0],"rank":[57,194],"w1":[57,194],"w2":[57,194],"proof":[35,200]},{"date":"2 Mar 2015","tag":"061b","w":1191,"o":1190,"score":0.503991,"gain":0.006079,"p":[0,0,0],"rank":[83,175],"w1":[83,175],"w2":[83,175],"proof":[67,184]},{"date":"2 Mar 2015","tag":"061b","w":1192,"o":1193,"score":0.59889,"gain":-0.025114,"p":[0,0,0],"rank":[121,200],"w1":[121,200],"w2":[121,200],"proof":[105,200]},{"date":"26 Mar 2015","tag":"085a","w":1855,"o":1856,"score":0.504601,"gain":0.008954,"p":[0,0,1],"rank":[79,173],"w1":[79,173],"w2":[0,166],"proof":[0,200]},{"date":"26 Mar 2015","tag":"085a","w":1864,"o":1865,"score":0.529523,"gain":-0.001525,"p":[0,1,1],"rank":[99,167],"w1":[12,167],"w2":[4,167],"proof":[2,184]},{"date":"31 Mar 2015","tag":"090a","w":2269,"o":2268,"score":0.511108,"gain":-0.022576,"p":[0,0,0],"rank":[122,168],"w1":[122,168],"w2":[122,168],"proof":[51,184]},{"date":"31 Mar 2015","tag":"090a","w":2270,"o":2271,"score":0.619987,"gain":0.028855,"p":[0,1,1],"rank":[20,184],"w1":[18,184],"w2":[18,184],"proof":[1,200]},{"date":"31 Mar 2015","tag":"090a","w":2273,"o":2272,"score":0.506408,"gain":-0.053921,"p":[0,0,0],"rank":[136,170],"w1":[136,170],"w2":[136,170],"proof":[37,184]},{"date":"31 Mar 2015","tag":"090a","w":2275,"o":2274,"score":0.602209,"gain":-0.01459,"p":[0,0,0],"rank":[116,184],"w1":[116,184],"w2":[116,184],"proof":[72,184]},{"date":"31 Mar 2015","tag":"090a","w":2276,"o":2277,"score":0.499761,"gain":0.06552,"p":[0,0,1],"rank":[40,152],"w1":[40,152],"w2":[12,152],"proof":[0,184]},{"date":"31 Mar 2015","tag":"090a","w":2278,"o":2279,"score":0.635866,"gain":0.03657,"p":[0,0,0],"rank":[50,200],"w1":[50,200],"w2":[50,200],"proof":[22,200]},{"date":"1 Apr 2015","tag":"091a","w":2675,"o":2676,"score":0.289546,"gain":-0.155061,"p":[0,0,0],"rank":[103,144],"w1":[103,144],"w2":[103,144],"proof":[72,184]},{"date":"1 Apr 2015","tag":"091a","w":2684,"o":2685,"score":0.571686,"gain":0.074698,"p":[0,0,0],"rank":[58,141],"w1":[58,141],"w2":[58,141],"proof":[42,184]},{"date":"7 Apr 2015","tag":"097a","w":2839,"o":2838,"score":0.54907,"gain":0.162074,"p":[1,1,1],"rank":[11,151],"w1":[11,151],"w2":[11,151],"proof":[0,200]},{"date":"7 Apr 2015","tag":"097a","w":2841,"o":2840,"score":0.79104,"gain":0.346141,"p":[1,1,1],"rank":[9,140],"w1":[9,140],"w2":[9,140],"proof":[0,184]},{"date":"10 Apr 2015","tag":"100b","w":2935,"o":2934,"score":0.537096,"gain":0.070374,"p":[1,1,1],"rank":[2,178],"w1":[2,178],"w2":[2,178],"proof":[0,200]},{"date":"10 Apr 2015","tag":"100b","w":2939,"o":2938,"score":0.44214,"gain":-0.151864,"p":[0,0,0],"rank":[161,200],"w1":[161,200],"w2":[161,200],"proof":[145,200]},{"date":"10 Apr 2015","tag":"100b","w":2953,"o":2952,"score":0.551961,"gain":0.022155,"p":[0,0,0],"rank":[60,175],"w1":[60,175],"w2":[60,175],"proof":[36,200]},{"date":"10 Apr 2015","tag":"100b","w":3085,"o":3084,"score":0.765458,"gain":0.093907,"p":[0,0,0],"rank":[76,200],"w1":[76,200],"w2":[76,200],"proof":[44,200]},{"date":"10 Apr 2015","tag":"100b","w":3088,"o":3089,"score":0.687966,"gain":-0.011108,"p":[0,1,1],"rank":[147,199],"w1":[7,192],"w2":[15,192],"proof":[0,200]},{"date":"12 Apr 2016","tag":"103a","w":3123,"o":3124,"score":0.458837,"gain":-0.012717,"p":[0,0,0],"rank":[107,200],"w1":[107,200],"w2":[107,200],"proof":[91,200]},{"date":"12 Apr 2016","tag":"103a","w":3125,"o":3126,"score":0.805472,"gain":-0.061181,"p":[0,0,0],"rank":[143,200],"w1":[143,200],"w2":[143,200],"proof":[127,200]},{"date":"12 Apr 2016","tag":"103a","w":3129,"o":3130,"score":0.733827,"gain":0.020628,"p":[0,0,0],"rank":[87,200],"w1":[87,200],"w2":[87,200],"proof":[71,200]},{"date":"12 Apr 2016","tag":"103a","w":3132,"o":3131,"score":0.21216,"gain":-0.022829,"p":[0,0,0],"rank":[105,184],"w1":[105,184],"w2":[105,184],"proof":[89,200]},{"date":"12 Apr 2016","tag":"103a","w":3189,"o":3190,"score":0.252982,"gain":0.058821,"p":[0,0,0],"rank":[35,160],"w1":[35,160],"w2":[35,160],"proof":[19,184]},{"date":"12 Apr 2016","tag":"103a","w":3200,"o":3199,"score":0.723057,"gain":-0.106094,"p":[0,0,0],"rank":[161,200],"w1":[161,200],"w2":[161,200],"proof":[145,200]},{"date":"12 Apr 2016","tag":"103a","w":3216,"o":3217,"score":0.752554,"gain":0.084442,"p":[0,0,0],"rank":[52,200],"w1":[52,200],"w2":[52,200],"proof":[36,200]},{"date":"24 Apr 2016","tag":"115b","w":3465,"o":3464,"score":0.586109,"gain":0.149168,"p":[1,1,1],"rank":[9,168],"w1":[9,168],"w2":[9,168],"proof":[0,184]},{"date":"12 May 2016","tag":"133a","w":3705,"o":3704,"score":0.459811,"gain":-0.141396,"p":[0,0,0],"rank":[162,200],"w1":[162,200],"w2":[162,200],"proof":[145,200]},{"date":"12 May 2016","tag":"133a","w":3706,"o":3707,"score":0.499189,"gain":-0.000738,"p":[0,0,0],"rank":[93,176],"w1":[93,176],"w2":[93,176],"proof":[23,184]},{"date":"12 May 2016","tag":"133a","w":3711,"o":3710,"score":0.297527,"gain":-0.134733,"p":[0,0,0],"rank":[147,168],"w1":[147,168],"w2":[147,168],"proof":[49,184]},{"date":"12 May 2016","tag":"133a","w":3714,"o":3715,"score":0.583915,"gain":0.078077,"p":[0,1,1],"rank":[60,184],"w1":[6,184],"w2":[8,184],"proof":[0,200]},{"date":"12 May 2016","tag":"133a","w":3718,"o":3717,"score":0.37168,"gain":-0.056117,"p":[0,0,0],"rank":[126,176],"w1":[126,176],"w2":[126,176],"proof":[37,184]},{"date":"12 May 2016","tag":"133a","w":3719,"o":3720,"score":0.663754,"gain":0.110915,"p":[0,0,0],"rank":[51,184],"w1":[51,184],"w2":[51,184],"proof":[24,184]},{"date":"12 May 2016","tag":"133a","w":3730,"o":3731,"score":0.524165,"gain":0.00093,"p":[0,0,0],"rank":[88,177],"w1":[88,177],"w2":[88,177],"proof":[36,200]},{"date":"13 May 2016","tag":"134a","w":3920,"o":3921,"score":0.392803,"gain":-0.132294,"p":[0,0,0],"rank":[137,176],"w1":[137,176],"w2":[137,176],"proof":[65,184]}],"audio":{"levels":[[-0.3,-4.8,-6.9,-12.3,-17.1,-21.5,-17.0,-21.3,-24.4,-25.2,-27.9,-27.5,-29.7,-30.5,-25.6,-28.3,-38.1,-27.9,-32.7,-32.6,-29.2,-30.7,-33.2,-33.6,-29.1,-26.9,-20.2,-15.8,-11.4,-3.6,-3.5,-6.9,-11.3,-13.9,-18.8,-24.0,-21.2,-20.4,-26.8,-31.3,-30.2,-32.0,-32.0,-35.3,-37.6,-35.5,-37.0,-36.7,-40.5,-35.6,-35.7,-31.2,-38.1,-38.2,-34.3,-32.2,-32.1,-22.6,-19.9,-14.6,-7.8,-9.7,-14.2,-17.9,-21.3,-25.1,-25.9,-26.6,-24.8,-31.9,-30.6,-30.9,-28.8,-31.5,-13.7,-9.4,-7.4,-9.0,-12.2,-17.8,-27.2,-28.2,-18.8,-21.1,-26.5,-25.6,-24.6,-27.2,-22.1,-20.9,-16.8,-12.0,-15.9,-20.0,-20.1,-24.7,-27.4,-28.0,-26.2,-24.6,-27.4,-27.8,-27.2,-27.6,-30.0,-25.1,-15.0,-11.8,-14.0,-15.4,-18.0,-24.7,-27.6,-27.6,-24.7,-25.9,-28.9,-29.8,-32.2,-30.4,-28.8,-21.5,-17.2,-23.3,-27.7,-28.0,-32.1,-32.8,-34.9,-30.6,-35.1,-38.1,-34.4,-41.0,-40.4,-40.7,-34.2,-22.5,-18.2,-16.8,-21.1,-21.4,-26.4,-24.5,-25.5,-28.2,-30.8,-32.9,-37.7,-40.7,-29.3,-30.3,-23.6,-20.6,-28.6,-33.3,-35.7,-39.4,-39.4,-33.9,-34.0,-39.9,-42.5,-38.2,-36.7,-42.3,-42.5,-42.0,-36.9,-25.3,-22.1,-24.8,-27.5,-28.8,-30.9,-34.7,-32.4,-36.4,-38.5,-35.2,-36.0,-33.5,-30.9,-25.7,-27.0,-32.7,-36.1,-40.4,-43.2,-38.1,-37.3,-44.6,-40.5,-46.3,-45.4,-44.5,-45.3,-42.1,-35.9,-42.2,-33.5,-25.2,-25.8,-32.4,-29.2,-30.2,-29.4,-36.2,-42.5,-44.1,-44.9,-39.4,-28.0,-32.7,-29.8,-33.5,-38.5,-39.8,-40.7,-43.5,-43.4,-36.1,-49.8,-43.1,-46.6,-44.6,-44.0,-45.0,-46.5,-51.7],[0.0,-3.5,-5.1,-10.5,-15.1,-23.9,-21.9,-23.3,-26.1,-32.3,-34.6,-32.6,-32.6,-32.0,-27.7,-28.1,-26.1,-25.8,-30.5,-30.9,-29.6,-29.3,-25.7,-23.8,-28.7,-32.3,-26.5,-19.3,-13.1,-4.9,-3.8,-6.6,-9.3,-11.1,-16.4,-19.7,-26.8,-24.1,-27.3,-30.4,-31.9,-34.8,-35.8,-44.4,-42.3,-38.6,-36.4,-34.4,-31.9,-33.2,-31.1,-27.8,-29.5,-29.8,-28.0,-29.6,-30.6,-25.8,-21.7,-15.7,-8.9,-9.4,-12.7,-14.5,-17.1,-21.5,-21.8,-30.0,-30.7,-32.8,-32.1,-31.1,-33.7,-33.2,-34.7,-34.4,-37.6,-38.0,-40.1,-43.6,-45.5,-44.6,-32.8,-38.3,-36.6,-33.1,-35.5,-31.9,-27.5,-23.9,-18.5,-12.7,-14.4,-18.2,-19.5,-22.9,-28.6,-29.0,-29.4,-37.8,-38.9,-35.2,-33.0,-33.1,-32.3,-32.5,-34.7,-35.8,-37.8,-38.8,-42.6,-38.9,-35.3,-33.3,-37.3,-38.0,-37.5,-39.2,-35.5,-32.1,-29.2,-21.4,-17.5,-21.1,-25.5,-25.7,-31.1,-32.0,-32.1,-31.4,-39.1,-42.0,-42.7,-35.4,-37.0,-37.8,-39.3,-42.1,-47.2,-46.9,-50.7,-46.4,-43.1,-39.4,-38.9,-46.4,-47.2,-46.8,-46.9,-39.0,-36.2,-33.9,-24.5,-21.8,-26.4,-30.7,-30.6,-39.2,-37.7,-34.8,-34.1,-44.3,-47.5,-45.0,-40.6,-42.0,-40.2,-39.8,-39.7,-39.3,-39.9,-39.5,-44.2,-39.6,-39.4,-42.5,-42.0,-42.4,-41.7,-41.1,-37.8,-39.0,-35.1,-27.2,-27.0,-32.9,-40.1,-39.3,-42.4,-38.8,-38.5,-42.4,-47.3,-46.0,-51.0,-46.7,-46.1,-49.0,-48.9,-51.4,-46.2,-44.4,-42.0,-43.9,-39.5,-38.9,-40.3,-40.4,-40.8,-40.4,-41.3,-40.1,-42.2,-38.0,-30.1,-33.2,-39.2,-47.4,-45.7,-40.9,-39.4,-39.6,-47.3,-46.7,-50.1,-46.7,-53.6,-51.5,-58.0,-50.9],[-26.3,-19.9,-19.3,-24.2,-23.9,-21.2,-22.0,-33.7,-31.3,-26.4,-26.3,-28.8,-30.5,-30.3,-25.4,-24.0,-25.5,-26.4,-29.0,-28.3,-25.5,-24.1,-24.5,-25.0,-24.4,-26.5,-24.9,-22.6,-22.8,-18.5,-27.8,-25.1,-21.2,-21.6,-26.3,-24.1,-22.7,-26.3,-35.8,-38.4,-38.5,-38.0,-39.2,-37.1,-34.7,-31.7,-31.9,-33.0,-33.1,-32.8,-35.6,-31.4,-31.2,-31.3,-31.6,-31.9,-36.4,-31.5,-29.7,-29.0,-22.8,-32.1,-26.8,-23.7,-24.9,-29.2,-26.0,-25.2,-28.8,-39.2,-39.8,-42.1,-32.6,-31.0,-13.2,-9.3,-7.6,-9.2,-12.2,-17.8,-27.1,-28.4,-20.4,-22.2,-24.4,-23.6,-26.2,-34.0,-28.7,-31.1,-30.1,-27.2,-27.7,-29.4,-31.6,-34.2,-40.3,-30.9,-25.7,-26.2,-28.7,-28.3,-30.2,-31.0,-35.5,-29.2,-15.7,-12.3,-14.5,-16.0,-18.3,-24.5,-25.7,-25.0,-24.7,-26.9,-30.9,-30.8,-32.2,-37.2,-42.1,-35.2,-29.3,-32.0,-34.4,-34.7,-34.0,-35.6,-32.6,-29.6,-37.8,-38.5,-35.1,-35.2,-37.4,-37.0,-32.7,-21.9,-18.0,-16.7,-21.1,-21.7,-27.3,-25.8,-26.5,-28.0,-31.0,-32.4,-36.0,-43.1,-34.0,-34.0,-31.0,-30.8,-37.7,-34.6,-34.6,-35.2,-37.6,-35.5,-32.9,-40.6,-41.3,-37.6,-42.5,-51.3,-42.1,-38.0,-38.4,-26.7,-22.3,-24.9,-27.6,-27.4,-28.8,-33.2,-34.9,-40.4,-42.9,-38.9,-42.5,-39.1,-37.2,-33.1,-38.0,-42.2,-39.5,-46.9,-49.0,-50.7,-43.8,-44.1,-40.8,-42.6,-47.3,-52.5,-46.5,-42.8,-37.6,-44.0,-33.2,-25.5,-26.7,-34.5,-32.1,-33.0,-29.1,-33.4,-41.0,-42.4,-43.9,-44.2,-29.0,-34.1,-33.0,-41.9,-45.2,-41.1,-38.9,-38.5,-40.2,-38.3,-49.0,-47.1,-52.7,-44.5,-45.9,-47.6,-47.6,-49.8]],"fraction":[95.84,1.64]},"sequences":[[{"w":137,"o":136,"elapsed":0.0,"ranges":[[-121.1,-116.6],[-33.872858255303235,-28.872858226966528],[-21.1,-17.1],[37.79552774542385,38.5919],[38.698432277211936,38.795527773760554],[56.0919,59.69843239045259],[112.89792648016821,117.14792649112104],[169.01384961442895,173.7638496236056]],"hits":[-484,-483,-482,-481,-480,-479,-478,-477,-476,-475,-474,-473,-472,-471,-470,-469,-468,-467,-135,-134,-133,-132,-131,-130,-129,-128,-127,-126,-125,-124,-123,-122,-121,-120,-119,-118,-117,-116,-84,-83,-82,-81,-80,-79,-78,-77,-76,-75,-74,-73,-72,-71,-70,-69,152,153,154,155,225,226,227,228,229,230,231,232,233,234,235,236,237,238,452,453,454,455,456,457,458,459,460,461,462,463,464,465,466,467,468,677,678,679,680,681,682,683,684,685,686,687,688,689,690,691,692,693,694,695]},{"w":143,"o":142,"elapsed":14.9016,"ranges":[[-8.198051115029655,-3.1980510928182753],[76.85,81.1],[93.46760701744861,97.96760705076568],[175.5186038375714,180.01860386658888],[181.1,184.3718],[192.1218,192.85],[260.63704063344545,265.63704064893545]],"hits":[-32,-31,-30,-29,-28,-27,-26,-25,-24,-23,-22,-21,-20,-19,-18,-17,-16,-15,-14,-13,308,309,310,311,312,313,314,315,316,317,318,319,320,321,322,323,324,374,375,376,377,378,379,380,381,382,383,384,385,386,387,388,389,390,391,703,704,705,706,707,708,709,710,711,712,713,714,715,716,717,718,719,720,725,726,727,728,729,730,731,732,733,734,735,736,737,769,770,771,1043,1044,1045,1046,1047,1048,1049,1050,1051,1052,1053,1054,1055,1056,1057,1058,1059,1060,1061,1062]}],[{"w":2269,"o":2268,"elapsed":0.0,"ranges":[[13.8496,13.8496],[13.8604,16.8496],[20.8496,22.1104],[70.76057885747916,75.01057887612805],[91.01713624898295,95.01713626911699],[182.19114417036533,186.6911441876859],[188.5,192.5],[279.18278796482747,284.18278799914435]],"hits":[56,57,58,59,60,61,62,63,64,65,66,67,84,85,86,87,88,284,285,286,287,288,289,290,291,292,293,294,295,296,297,298,299,300,365,366,367,368,369,370,371,372,373,374,375,376,377,378,379,380,729,730,731,732,733,734,735,736,737,738,739,740,741,742,743,744,745,746,754,755,756,757,758,759,760,761,762,763,764,765,766,767,768,769,1117,1118,1119,1120,1121,1122,1123,1124,1125,1126,1127,1128,1129,1130,1131,1132,1133,1134,1135,1136]},{"w":2270,"o":2271,"elapsed":3.9492,"ranges":[[-232.35,-223.6],[-142.2918922047994,-138.29189219028467],[-85.41862114242707,-80.91862111464302],[-78.1,-74.1],[0.4197590268884422,5.169759062986362]],"hits":[-929,-928,-927,-926,-925,-924,-923,-922,-921,-920,-919,-918,-917,-916,-915,-914,-913,-912,-911,-910,-909,-908,-907,-906,-905,-904,-903,-902,-901,-900,-899,-898,-897,-896,-895,-569,-568,-567,-566,-565,-564,-563,-562,-561,-560,-559,-558,-557,-556,-555,-554,-341,-340,-339,-338,-337,-336,-335,-334,-333,-332,-331,-330,-329,-328,-327,-326,-325,-324,-312,-311,-310,-309,-308,-307,-306,-305,-304,-303,-302,-301,-300,-299,-298,-297,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20]},{"w":2273,"o":2272,"elapsed":8.1521,"ranges":[[-42.2,-38.1682],[-38.152562691045304,-33.90256266285238],[55.8,59.8],[102.40662578470452,106.90662580084722],[111.8,114.67465403290727],[160.6746540235156,161.8],[180.02556374112058,184.7755637773277]],"hits":[-168,-167,-166,-165,-164,-163,-162,-161,-160,-159,-158,-157,-156,-155,-154,-153,-152,-151,-150,-149,-148,-147,-146,-145,-144,-143,-142,-141,-140,-139,-138,-137,-136,224,225,226,227,228,229,230,231,232,233,234,235,236,237,238,239,410,411,412,413,414,415,416,417,418,419,420,421,422,423,424,425,426,427,448,449,450,451,452,453,454,455,456,457,458,643,644,645,646,647,721,722,723,724,725,726,727,728,729,730,731,732,733,734,735,736,737,738,739]},{"w":2275,"o":2274,"elapsed":11.7575,"ranges":[[-37.2,-33.7],[-18.399746604754192,-13.649746576348901],[16.3,20.3],[91.96055941493535,95.96055944334064],[116.3,120.55],[196.62550268079866,201.37550271567142]],"hits":[-148,-147,-146,-145,-144,-143,-142,-141,-140,-139,-138,-137,-136,-135,-73,-72,-71,-70,-69,-68,-67,-66,-65,-64,-63,-62,-61,-60,-59,-58,-57,-56,-55,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,368,369,370,371,372,373,374,375,376,377,378,379,380,381,382,383,466,467,468,469,470,471,472,473,474,475,476,477,478,479,480,481,482,787,788,789,790,791,792,793,794,795,796,797,798,799,800,801,802,803,804,805]},{"w":2276,"o":2277,"elapsed":15.617,"ranges":[[-202.67277409391087,-198.42277406569352],[-178.0388787192894,-173.7888786911158],[-103.8,-99.8],[-54.83842477236861,-50.33842474419504],[-47.8,-43.8],[44.39128923596719,49.141289271666054]],"hits":[-810,-809,-808,-807,-806,-805,-804,-803,-802,-801,-800,-799,-798,-797,-796,-795,-794,-712,-711,-710,-709,-708,-707,-706,-705,-704,-703,-702,-701,-700,-699,-698,-697,-696,-415,-414,-413,-412,-411,-410,-409,-408,-407,-406,-405,-404,-403,-402,-401,-400,-219,-218,-217,-216,-215,-214,-213,-212,-211,-210,-209,-208,-207,-206,-205,-204,-203,-202,-191,-190,-189,-188,-187,-186,-185,-184,-183,-182,-181,-180,-179,-178,-177,-176,178,179,180,181,182,183,184,185,186,187,188,189,190,191,192,193,194,195,196]},{"w":2278,"o":2279,"elapsed":19.7064,"ranges":[[-229.9,-221.15],[-131.65,-127.9],[-108.85876581247598,-104.35876578168029],[-75.9,-71.8863],[-71.8863,-71.8228],[-71.7858,-71.65],[5.274221233296054,10.274221271460794]],"hits":[-919,-918,-917,-916,-915,-914,-913,-912,-911,-910,-909,-908,-907,-906,-905,-904,-903,-902,-901,-900,-899,-898,-897,-896,-895,-894,-893,-892,-891,-890,-889,-888,-887,-886,-885,-526,-525,-524,-523,-522,-521,-520,-519,-518,-517,-516,-515,-514,-513,-512,-435,-434,-433,-432,-431,-430,-429,-428,-427,-426,-425,-424,-423,-422,-421,-420,-419,-418,-303,-302,-301,-300,-299,-298,-297,-296,-295,-294,-293,-292,-291,-290,-289,-288,-287,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39,40,41]}]]};
+"use strict";
+const $=id=>document.getElementById(id);
+const mk=(tag,cls)=>Object.assign(document.createElement(tag),{className:cls});
+const mean=arr=>arr.reduce((v,s)=>v+s,0)/arr.length;
+const pct=(k,n)=>(100*k/n).toFixed(1)+'%';
+const fillButtons=(name,key,v)=>$(name).querySelectorAll('button').forEach(el=>el.setAttribute('aria-pressed',el.dataset[key]==v));
+const clicks=DATA.calls;
+let pick=2,err=0,zone=0;
+$('print').onclick=()=>window.print();
+for(const q of clicks)$('heroGrid').append(mk('i',q.p[0]?'on':''));
+function svgbox(id,height){
+ const svg=$(id), w=Math.max(210,Math.round(svg.getBoundingClientRect().width));
+ svg.setAttribute('viewBox','0 0 '+w+' '+height);svg.style.height=height+'px';svg.replaceChildren();
+ function add(tag,attrs,label){
+  const n=document.createElementNS("http://www.w3.org/2000/svg",tag);
+  Object.entries(attrs).forEach(([k,v])=>n.setAttribute(k,v));if(label!=null)n.textContent=label;svg.append(n);return n;
+ }
+ function text(x,y,label,fill,anchor='start'){return add('text',{x,y,fill,'text-anchor':anchor},label)}
+ function line(x1,y1,x2,y2,stroke,width=1,extra={}){return add('line',{x1,y1,x2,y2,stroke,'stroke-width':width,...extra})}
+ return {svg,w,add,text,line};
+}
+const rhythm=[0,156,312,468,624], moved=d=>[d,d+156,d+312];
+function directional(nodes,query){
+ return mean(query.filter(t=>t>nodes[0] && t<nodes.at(-1)).map(t=>{
+  const i=nodes.findIndex(v=>v>t);
+  return 1-Math.abs(2*(t-nodes[i-1])/(nodes[i]-nodes[i-1])-1);
+ }));
+}
+const score=d=>mean([directional(rhythm,moved(d)),directional(moved(d),rhythm)]);
+const alts=Array.from({length:200},(_,i)=>score(50+i/4));
+function trains(){
+ const d=Number($('slider').value),v=score(d), better=alts.filter(q=>q>v+1e-10).length;
+ $('offset').textContent=d+' ms';$('demoValue').textContent=v.toFixed(2);
+ $('demoRank').innerHTML='<b>'+better+' of 200</b> placements score higher. '+(better<20?'This placement wins.':'This placement falls outside the best tenth.');
+ const {w,line,text,add}=svgbox('trains',201),small=w<490,L=small?47:95,R=w-10,x=t=>L+t/624*(R-L);
+ const colors=['#153d47','#007569'], ys=[31,91,151];
+ ys.forEach((y,i)=>{
+  line(L,y,R,y,'#bcd0cb');text(1,y+4,small?['A','B','A+B'][i]:['Coda A','Coda B','Together'][i],'#3d6061');
+ });
+ for(const a of rhythm.slice(0,-1)){
+  line(x(a+78),11,x(a+78),173,'#a6bab2',1,{'stroke-dasharray':'3 4'});
+ }
+ for(const [idx,arr] of [rhythm,moved(d)].entries()){
+  for(const t of arr){
+   for(const y of [ys[idx],ys[2]]){
+    const len=idx===1?11:16;
+    add('rect',{x:x(t)-(small?2:3),y:y-len,width:small?4:6,height:2*len,rx:2,fill:colors[idx]});
+   }
+  }
+ }
+ for(const t of (small?[0,312,624]:rhythm))text(x(t),195,t+(t===624?' ms':''),'#54746f',t===624?'end':t===0?'start':'middle');
+}
+$('slider').oninput=trains;
+$('mid').onclick=()=>{$('slider').value=78;trains()};
+$('restore').onclick=()=>{$('slider').value=56;trains()};
+function roster(){
+ const wrap=$('roster');
+ wrap.replaceChildren();
+ let row,day;
+ clicks.forEach((q,i)=>{
+  if(day!==q.date){
+   row=mk('div','rosterRow');day=q.date;let label=mk('span','day');label.textContent=q.date;row.append(label);wrap.append(row);
+  }
+  let b=mk('button','pair');b.id='case'+i;
+  b.onclick=()=>{pick=i;pairUpdate()};row.append(b);
+ });
+}
+function pairUpdate(){
+ fillButtons('allowances','e',err);
+ let n=0;
+ clicks.forEach((q,i)=>{
+   let b=$('case'+i),state=q.p[0]?'original':q.p[err]?'possible':'miss';
+   b.className='pair '+state;b.setAttribute('aria-pressed',i===pick);
+   b.setAttribute('aria-label',q.date+', pair '+q.w+' and '+q.o+', '+({original:'recorded win',possible:'can win with timing adjustment',miss:'cannot win'}[state]));
+   b.textContent={original:'✓',possible:'+',miss:'·'}[state];b.title=b.getAttribute('aria-label');n+=q.p[err];
+ });
+ $('nwin').textContent=n+' / 42';$('winlabel').textContent=err?'maximum possible':'recorded winners';
+ $('fill').style.width=pct(n,42);
+ $('fill').style.background=err?'linear-gradient(to right,#007569 '+pct(4,n)+',#e5a84e '+pct(4,n)+')':'#007569';
+ $('rosterMsg').textContent=[
+ 'Four recorded wins come from just two groups of nearby dates. A win at the marked time is also possible under any larger allowance.',
+ 'Allowing up to 1 ms of movement per mark permits four additional wins. The extra possibilities are mathematical examples, with no evidence those timing errors occurred.',
+ 'Even granting all eight extra wins leaves ten fewer than the majority target. One extra win relies on a 95-way tie. Counts, assignments and the original 42 opportunities stay fixed.'
+ ][err];
+ let q=clicks[pick],r=q.rank,win=q.p[err],a=err===1?q.w1:q.w2;
+ $('example').innerHTML='<div class="kicker">'+q.date+' &nbsp;·&nbsp; TAG '+q.tag+'</div><h3>Pair '+q.w+' / '+q.o+'</h3>'+
+ '<p>Recorded score <b>'+q.score.toFixed(3)+'</b><br><b>'+r[0]+' of '+r[1]+'</b> placements beat it ('+pct(r[0],r[1])+').</p>'+
+ '<p>'+(err===0?(win?'<b>Recorded win.</b> Fewer than one tenth score higher.':'<b>Outside the best tenth.</b> A high score can still lose if nearby placements are better.'):
+ win?'<b>Possible within ±'+err+' ms.</b> One allowed setting has '+a[0]+' better placements out of '+a[1]+'.':
+ '<b>Excluded within ±'+err+' ms.</b> '+(err===2?'In the most favorable bin, at least '+q.proof[0]+' shifts beat it in a grid of at most '+q.proof[1]+'.':'The best possible timing changes cannot yield a win.'))+
+ '</p><p><small>Numbers identify the two S19A table lines, counting the header.</small></p>';
+}
+$('allowances').querySelectorAll('button').forEach(b=>b.onclick=()=>{err=+b.dataset.e;pairUpdate()});
+for(const [name,n] of [['2–10 s shift',2.65],['2 s blocks',1.80],['1 s blocks',1.44],['0.5 s blocks',1.24],['±0.5 s shift',1.32]]){
+ const row=mk('div','ratio'+(n===1.44?' current':''));row.innerHTML='<span>'+name+'</span><div class="rail"><div style="width:'+pct(n,3)+'"></div></div><b>'+n.toFixed(2)+'</b>';$('ratios').append(row);
+}
+function wave(){
+ fillButtons('windows','window',zone);
+ const {w,add,text,line}=svgbox('wave',266),x=t=>42+(w-53)*(t-291)/23,y=v=>35+(210-35)*(-Math.max(-55,v))/55;
+ const t=[294.1498,298.61667][zone],grey='#b8d2d3';
+ add('rect',{x:x(t-.5),y:26,width:x(t+.5)-x(t-.5),height:189,fill:'#fff',opacity:.12,rx:3});
+ for(const v of [0,-15,-30,-45]){
+  text(31,y(v)+3,String(v),grey,'end');line(42,y(v),w-11,y(v),'#42636a');
+ }
+ text(30,14,'dB',grey,'end');
+ text(x(t),14,zone===0?'294.15':'298.62','#fff','middle');
+ for(const tick of (w<480?[291,297,303,309,314]:[291,294,297,300,303,306,309,312,314])){
+  text(x(tick),232,tick,grey,tick===314?'end':tick===291?'start':'middle');
+ }
+ text(w/2,258,'Time from row 136 (ms)',grey,'middle');
+ const hues=['#f6f6ee','#ffbf69','#82e8cd'];
+ DATA.audio.levels.forEach((a,i)=>{
+   const d=a.map((z,k)=>(k?'L':'M')+x(291.05+.1*k).toFixed(2)+' '+y(z).toFixed(2)).join(' ');
+   add('path',{d,fill:'none',stroke:hues[i],'stroke-width':w<500?1.35:1.9,'stroke-dasharray':i===1?'4 3':'none','stroke-linejoin':'round'});
+ });
+ if(zone===1)for(const z of [298.617,301.775,304.933,308.083,311.25]){
+  line(x(z),195,x(z),211,'#82e8cd',2);
+ }
+ $('fraction').textContent=DATA.audio.fraction[zone].toFixed(1)+'%';
+ $('waveMsg').innerHTML=zone===0?'<b>294.15 ms.</b> The predicted tail follows the recorded waveform closely in this window. A quieter source could still be buried under it.':'<b>298.62 ms.</b> The prediction misses most of this signal. The green trace shows what remains after subtraction. Five ticks mark the successive pulses.';
+}
+$('windows').querySelectorAll('button').forEach(b=>b.onclick=()=>{zone=+b.dataset.window;wave()});
+[32,31,31,3,3,2].forEach((n,i)=>{
+ const cell=mk('div','hydro'+(n<17?' good':''));cell.innerHTML='<span>H'+i+'</span><b>'+n+'</b><span>'+(n<17?'Win':'Miss')+'</span>';$('hydros').append(cell);
+});
+roster();pairUpdate();trains();wave();
+window.addEventListener('resize',()=>{trains();wave()});
+window.addEventListener('beforeprint',()=>{trains();wave()});
+let chosenDay=0;
+function arrivalPlot(){
+ const rows=DATA.sequences[chosenDay], input=$('arrival'), change=+input.value, bound=+input.max;
+ const n=rows.filter(q=>q.hits.includes(4*change)).length, high=chosenDay+1;
+ $('delayVal').textContent=(change>0?'+':'')+change+' ms';
+ $('scoreAt').textContent=n+' / '+rows.length;
+ $('delayNotice').innerHTML='<b>Best possible with one delay change &nbsp; '+high+' of '+rows.length+'.</b> '+
+ (chosenDay?'The six pairs cover 19.71 seconds. A majority would take four.':'The two pairs are 14.90 seconds apart. Their winning ranges never intersect.');
+ $('minDelay').textContent='−'+bound+' ms';$('maxDelay').textContent='+'+bound+' ms';
+ fillButtons('moments','moment',chosenDay);
+ const H=62+rows.length*39, {w,add,text,line}=svgbox('ranges',H), left=49,right=w-19,x=t=>left+(right-left)*(t+bound)/(2*bound);
+ const bottom=H-24, grey='#537175';
+ for(const k of [-1,-.5,0,.5,1]){
+    const t=k*bound;
+    text(x(t),17,(t>0?'+':'')+t,grey,'middle');line(x(t),26,x(t),bottom,'#d7e4e0',1,{'stroke-dasharray':'3 4'});
+ }
+ rows.forEach((q,i)=>{
+   const y=45+i*39,hit=q.hits.includes(4*change);
+   text(0,y+4,q.w,hit?'#007569':'#3e5b60');line(left,y,right,y,'#bfcfca',1);
+   for(const [a,b] of q.ranges){
+     if(a>bound||b< -bound)continue;
+     const l=x(Math.max(-bound,a)),r=x(Math.min(bound,b));
+     add('rect',{x:l,y:y-9,width:Math.max(1.3,r-l),height:18,rx:Math.min(3,(r-l)/3),fill:'#007569'});
+   }
+   if(hit){
+     add('circle',{cx:x(change),cy:y,r:6,fill:'#fff',stroke:'#b14e23','stroke-width':2.5});
+   }
+ });
+ line(x(change),26,x(change),bottom,'#b14e23',2.2,{'stroke-dasharray':'4 3'});
+}
+$('moments').querySelectorAll('button').forEach(b=>b.onclick=()=>{chosenDay=+b.dataset.moment;$('arrival').value=0;arrivalPlot()});
+$('full').onchange=()=>{
+ const bound=$('full').checked?300:50;
+ $('arrival').min=-bound;$('arrival').max=bound;arrivalPlot();
+};
+$('arrival').oninput=arrivalPlot;
+$('exampleWin').onclick=()=>{$('arrival').value=chosenDay?-35:-6;arrivalPlot()};
+$('atTag').onclick=()=>{$('arrival').value=0;arrivalPlot()};
+window.addEventListener('resize',arrivalPlot);window.addEventListener('beforeprint',arrivalPlot);arrivalPlot();
+</script>
+</body></html>

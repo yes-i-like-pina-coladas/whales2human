@@ -1,0 +1,68 @@
+eligibility 0.05 0.002 0 (('down', 'eligible'), 42) (('other', 'eligible'), 72) (('unknown', 'no stage'), 2)
+tag down n top with-2ms mean-gain other n top with-2ms mean-gain
+061b 9 0 0 -0.02299 42 6 6 0.00294
+078a 0 0 0 - 4 1 1 0.08047
+085a 2 0 0 0.00371 14 2 2 -0.009
+090a 6 0 1 0.00664 5 0 1 0.00938
+091a 2 0 0 -0.04018 2 0 1 0.02596
+097a 2 2 2 0.25411 0 0 0 -
+100b 5 1 1 0.00469 2 0 0 -0.04911
+103a 7 0 0 -0.00556 1 0 0 0.00442
+115b 1 1 1 0.14917 0 0 0 -
+119a 0 0 0 - 2 0 0 0.02962
+133a 7 0 1 -0.02044 0 0 0 -
+134a 1 0 0 -0.13229 0 0 0 -
+all dates
+down and other 42 72 down top tenth 4 ±2ms 6 expected 4.274
+down G=7 mean +0.02294 range [-0.03016,+0.07986] min omission +0.00190 sign tail 0.24219
+other G=7 mean +0.01100 range [-0.01495,+0.04019] min omission -0.00058 sign tail 0.26562
+contrast G=5 mean -0.00077 range [-0.02615,+0.02915] min omission -0.01441 sign tail 0.53125
+seven dates
+down and other 32 66 down top tenth 1 ±2ms 2 expected 3.253
+down G=6 mean -0.02820 range [-0.07199,-0.00092] min omission -0.03478 sign tail 0.93750
+other G=5 mean -0.00662 range [-0.02829,+0.00969] min omission -0.01269 sign tail 0.65625
+contrast G=5 mean -0.00077 range [-0.02615,+0.02915] min omission -0.01441 sign tail 0.53125
+without selected examples
+down and other 40 72 down top tenth 4 ±2ms 6 expected 4.074
+down G=7 mean +0.02085 range [-0.03385,+0.07976] min omission -0.00054 sign tail 0.26562
+other G=7 mean +0.01100 range [-0.01495,+0.04019] min omission -0.00058 sign tail 0.26562
+contrast G=5 mean -0.00370 range [-0.03201,+0.02794] min omission -0.01807 sign tail 0.56250
+without 2 March
+down and other 33 30 down top tenth 4 ±2ms 6 expected 3.36
+down G=6 mean +0.03060 range [-0.03135,+0.09409] min omission +0.00688 sign tail 0.23438
+other G=6 mean +0.01235 range [-0.01815,+0.04458] min omission -0.00128 sign tail 0.28125
+contrast G=4 mean +0.00552 range [-0.02265,+0.03786] min omission -0.01057 sign tail 0.37500
+selected examples and other stereo descent
+72 choices 191 actual 0.41314 mean 0.54556 at least as good 0.79581 top False
+137 choices 160 actual 0.36754 mean 0.43638 at least as good 0.81875 top False
+143 choices 200 actual 0.79995 mean 0.67454 at least as good 0.185 top False
+eligibility 0.15 0.002 0 (('down', 'eligible'), 42) (('other', 'eligible'), 72) (('unknown', 'no stage'), 2)
+down and other 42 72 down top tenth 2 ±2ms 2 expected 4.236
+down G=7 mean +0.00709 range [-0.03298,+0.04544] min omission -0.00507 sign tail 0.36719
+other G=7 mean +0.01533 range [-0.04175,+0.07412] min omission -0.00746 sign tail 0.32031
+contrast G=5 mean -0.00074 range [-0.07042,+0.08104] min omission -0.03926 sign tail 0.53125
+eligibility 0.05 0.01 0 (('down', 'collision'), 12) (('down', 'eligible'), 30) (('other', 'collision'), 9) (('other', 'eligible'), 62) (('other', 'under 25 choices'), 1) (('unknown', 'no stage'), 2)
+down and other 30 62 down top tenth 2 ±2ms 6 expected 3.092
+down G=7 mean -0.01340 range [-0.05286,+0.02676] min omission -0.02623 sign tail 0.73438
+other G=7 mean +0.01186 range [-0.00598,+0.03739] min omission +0.00021 sign tail 0.22656
+contrast G=5 mean -0.02857 range [-0.06396,-0.00104] min omission -0.03731 sign tail 0.93750
+eligibility 0.05 0.002 1 (('down', 'eligible'), 42) (('other', 'eligible'), 72) (('unknown', 'no stage'), 2)
+down and other 42 72 down top tenth 4 ±2ms 6 expected 4.274
+down G=7 mean +0.02294 range [-0.03016,+0.07986] min omission +0.00190 sign tail 0.24219
+other G=7 mean +0.01100 range [-0.01495,+0.04019] min omission -0.00058 sign tail 0.26562
+contrast G=5 mean -0.00077 range [-0.02615,+0.02915] min omission -0.01441 sign tail 0.53125
+within-train gap minimum 0.002
+down and other 41 70 down top tenth 3 ±2ms 5 expected 4.168
+down G=7 mean +0.02952 range [-0.03016,+0.09383] min omission +0.00520 sign tail 0.24219
+other G=7 mean +0.01053 range [-0.01533,+0.03943] min omission -0.00113 sign tail 0.28125
+contrast G=5 mean -0.00011 range [-0.02482,+0.02915] min omission -0.01358 sign tail 0.53125
+within-train gap minimum 0.02
+down and other 40 70 down top tenth 3 ±2ms 5 expected 4.068
+down G=7 mean +0.02980 range [-0.03016,+0.09489] min omission +0.00520 sign tail 0.24219
+other G=7 mean +0.01053 range [-0.01533,+0.03943] min omission -0.00113 sign tail 0.28125
+contrast G=5 mean +0.00068 range [-0.02482,+0.03073] min omission -0.01358 sign tail 0.46875
+planted 0 of 5000 down, difference, both 74 430 24
+planted 0.1 of 5000 down, difference, both 400 1004 199
+planted 0.25 of 5000 down, difference, both 1572 2178 986
+planted 0.5 of 5000 down, difference, both 3852 4008 3248
+planted 1.0 of 5000 down, difference, both 5000 5000 5000

@@ -1,0 +1,8 @@
+panel	tag	A	B	reason	first_score	second_score
+returns	061b	388	389	eligible	0.075785	0.080599
+returns	061b	1152	1153	old	NA	NA
+returns	085a	1785	1786	eligible	-0.062706	-0.077439
+returns	090a	2171	2172	eligible	-0.010669	0.033645
+returns	090a	2182	2183	eligible	0.024389	-0.002399
+older	061b	388	389	eligible	0.040366	0.034216
+older	061b	1152	1153	eligible	0.023960	0.018251

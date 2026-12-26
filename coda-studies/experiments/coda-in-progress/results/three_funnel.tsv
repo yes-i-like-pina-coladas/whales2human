@@ -1,0 +1,49 @@
+view	mode	reason	n
+alternate	all	C status	157
+alternate	all	no next two	128
+alternate	all	offset 2-4	1
+alternate	all	outside 2s	10
+alternate	all	roles	566
+alternate	update	C status	622
+alternate	update	no previous two	53
+alternate	update	outside 2s	4
+alternate	update	roles	183
+alternate	wearer	C status	622
+alternate	wearer	no next two	48
+alternate	wearer	outside 2s	3
+alternate	wearer	roles	189
+primary	all	near 1	2
+primary	all	near 2-4	5
+primary	all	near k>4	7
+primary	all	near u	2
+primary	all	no next two	364
+primary	all	offset 1	2
+primary	all	offset 2-4	14
+primary	all	offset k>4	11
+primary	all	offset u	4
+primary	all	outside 2s	203
+primary	all	over 500 ms	36
+primary	all	roles	2393
+primary	all	tie	28
+primary	update	C status	1888
+primary	update	near both	1
+primary	update	near both too early	2
+primary	update	near one	1
+primary	update	no previous two	150
+primary	update	offset both too early	5
+primary	update	offset one	2
+primary	update	outside 2s	57
+primary	update	over 500 ms	12
+primary	update	roles	941
+primary	update	tie	12
+primary	wearer	C status	1888
+primary	wearer	near k>4	1
+primary	wearer	no next two	161
+primary	wearer	offset 1	1
+primary	wearer	offset 2-4	3
+primary	wearer	offset k>4	2
+primary	wearer	offset u	3
+primary	wearer	outside 2s	52
+primary	wearer	over 500 ms	9
+primary	wearer	roles	940
+primary	wearer	tie	11

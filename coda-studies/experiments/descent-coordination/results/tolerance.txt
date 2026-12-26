@@ -1,0 +1,27 @@
+tag 061b changed annotation False exact point checks 44
+D r | stationary maximum, independent grid | span ms, half span ms, rate ms/s | span, rate attained
+10 None 1 1 infeasible
+10 0 1 1 infeasible
+20 None 1 1 8.9019489 4.4509744 0.5973821 True True
+20 0 1 1 8.9019489 4.4509744 0.5973821 True True
+None None 1 1 1.7547542 0.8773771 0.1177561 True True
+None 0 1 1 8.9019489 4.4509744 0.5973821 True True
+None 5 1 1 8.9019489 4.4509744 0.5973821 True True
+tag 090a changed annotation False exact point checks 117
+D r | stationary maximum, independent grid | span ms, half span ms, rate ms/s | span, rate attained
+10 None 1 1 infeasible
+10 0 1 1 infeasible
+20 None 2 2 11.1302409 5.5651205 2.1978732 False True
+20 0 1 1 infeasible
+None None 2 2 11.1302409 5.5651205 2.1978732 False True
+None 0 2 2 31.9000000 15.9500000 4.3339330 False False
+None 5 2 2 31.9000000 15.9500000 4.3339330 False False
+tag 061b changed annotation True exact point checks 38
+D r | stationary maximum, independent grid | span ms, half span ms, rate ms/s | span, rate attained
+10 None 1 1 infeasible
+10 0 1 1 infeasible
+20 None 1 1 8.9019489 4.4509744 0.5973821 True True
+20 0 1 1 8.9019489 4.4509744 0.5973821 True True
+None None 1 1 1.7547542 0.8773771 0.1177561 True True
+None 0 1 1 8.9019489 4.4509744 0.5973821 True True
+None 5 1 1 8.9019489 4.4509744 0.5973821 True True

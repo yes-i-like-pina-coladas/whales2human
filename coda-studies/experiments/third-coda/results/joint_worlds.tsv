@@ -1,0 +1,3 @@
+case	FFF	FFO	FOF	FOO	OFF	OFO	OOF	OOO	F_near	F_stagger	F_offset	vs_stagger	vs_offset	both
+different	2	2	2	0	0	0	0	4	6	4	4	2	2	0
+same	4	0	0	2	0	0	0	4	6	4	4	2	2	2

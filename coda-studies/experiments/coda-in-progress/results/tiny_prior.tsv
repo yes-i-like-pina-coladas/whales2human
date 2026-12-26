@@ -1,0 +1,9 @@
+rule	cases	earlier	same_length	similar	within10	within25
+raw	102	93	88	83	28	70
+first	103	94	91	86	30	73
+last	103	94	91	86	30	73
+interval	103	94	91	86	30	73
+omit	98	90	88	83	28	70
+first_0.1ms	103	94	91	86	30	73
+first_1ms	103	94	91	86	30	73
+just3415	102	93	89	84	28	71

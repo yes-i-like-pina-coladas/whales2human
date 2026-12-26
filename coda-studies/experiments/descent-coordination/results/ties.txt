@@ -1,0 +1,13 @@
+line, minimum, initial outcome, boxes 3123 20 ('uncertain', 1980) 7
+  eligible, better, tied, strictly greater at infinite resolution 184 18 146 91
+  changed by ±1 microsecond (better placements) 91 90
+  passing microsecond clocks in enclosing interval 0 of 4
+line, minimum, initial outcome, boxes 3189 80 ('uncertain', 2894) 86
+  eligible, better, tied, strictly greater at infinite resolution 160 0 55 35
+  changed by ±1 microsecond (better placements) 19 35
+  passing microsecond clocks in enclosing interval 0 of 9
+line, minimum, initial outcome, boxes 72 20 ('interior', 715) 1
+  eligible, better, tied, strictly greater at infinite resolution 175 17 1 17
+  changed by ±1 microsecond (better placements) 17 17
+72 off-grid witness. max peak / threshold 0.002925 passes False
+achievable upper counts for 20 ms, 80 ms with numerical tie allowance 36 22

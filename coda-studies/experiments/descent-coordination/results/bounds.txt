@@ -1,0 +1,19 @@
+Fixed 42. Every inconclusive case is allowed to be a success.
+independent error ms, certified outside, upper limit top tenth, groups with exclusions
+0 38 4 6
+0.25 36 6 6
+0.5 35 7 6
+1 33 9 6
+1.5 30 12 5
+2 29 13 5
+061b certified failures 7 of 9 strictly better lower bounds [0, 15, 35, 51, 61, 67, 105, 110, 135]
+085a certified failures 0 of 2 strictly better lower bounds [0, 2]
+090a certified failures 4 of 6 strictly better lower bounds [0, 1, 22, 37, 51, 72]
+091a certified failures 2 of 2 strictly better lower bounds [42, 72]
+097a certified failures 0 of 2 strictly better lower bounds [0, 0]
+100b certified failures 3 of 5 strictly better lower bounds [0, 0, 36, 44, 145]
+103a certified failures 6 of 7 strictly better lower bounds [19, 36, 71, 89, 91, 127, 145]
+115b certified failures 0 of 1 strictly better lower bounds [0]
+133a certified failures 6 of 7 strictly better lower bounds [0, 23, 24, 36, 37, 49, 145]
+134a certified failures 1 of 1 strictly better lower bounds [65]
+stereo descent [(72, 135), (137, 51), (143, 15)]

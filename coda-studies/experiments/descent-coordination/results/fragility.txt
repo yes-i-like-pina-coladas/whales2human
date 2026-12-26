@@ -1,0 +1,66 @@
+cohort by tag [('061b', 9, 4), ('085a', 2, 1), ('090a', 6, 1), ('091a', 2, 1), ('100b', 5, 2), ('103a', 7, 3), ('134a', 1, 1)]
+minimum deletions, one optimizing allocation by nonwearer line, ratio and reselected ratio
+count-only protected [] allow dropped dates False
+published 2.2 3 dates 7 ratio 2.18044 lines [71, 1856, 1865] rebuilt 7 2.25807
+published 1.0 13 dates 7 ratio 0.99667 lines [71, 136, 142, 237, 242, 247, 1185, 1190, 1193, 1856, 1865, 2268, 2271] rebuilt 7 1.14047
+block1 2.2 0 dates 7 ratio 1.44272 lines [] rebuilt 7 1.44272
+block1 1.0 6 dates 7 ratio 0.97095 lines [71, 136, 142, 237, 1856, 1865] rebuilt 7 1.12474
+column protected [] allow dropped dates False
+published 2.2 4 dates 7 ratio 2.12889 lines [247, 1185, 1193, 1865] rebuilt 7 2.12889
+published 1.0 15 dates 7 ratio 0.94618 lines [71, 136, 142, 237, 242, 247, 1185, 1190, 1193, 1856, 1865, 2268, 2274, 2277, 2279] rebuilt 7 0.94618
+block1 2.2 0 dates 7 ratio 1.44272 lines [] rebuilt 7 1.44272
+block1 1.0 9 dates 7 ratio 0.94378 lines [71, 142, 237, 242, 247, 1185, 1190, 1856, 1865] rebuilt 7 0.94378
+column protected [71, 142] allow dropped dates False
+published 2.2 4 dates 7 ratio 2.12889 lines [247, 1185, 1193, 1865] rebuilt 7 2.12889
+published 1.0 15 dates 7 ratio 0.96763 lines [136, 237, 242, 247, 1185, 1190, 1193, 1856, 1865, 2268, 2271, 2272, 2274, 2277, 2279] rebuilt 7 0.96763
+block1 2.2 0 dates 7 ratio 1.44272 lines [] rebuilt 7 1.44272
+block1 1.0 9 dates 7 ratio 0.94504 lines [136, 237, 242, 247, 1185, 1190, 1193, 1856, 1865] rebuilt 7 0.94504
+rebuild protected [] allow dropped dates False
+published 2.2 4 dates 7 ratio 2.12889 lines [247, 1185, 1193, 1865] rebuilt 7 2.12889
+published 1.0 15 dates 7 ratio 0.94618 lines [71, 136, 142, 237, 242, 247, 1185, 1190, 1193, 1856, 1865, 2268, 2274, 2277, 2279] rebuilt 7 0.94618
+block1 2.2 0 dates 7 ratio 1.44272 lines [] rebuilt 7 1.44272
+block1 1.0 9 dates 7 ratio 0.94378 lines [71, 142, 237, 242, 247, 1185, 1190, 1856, 1865] rebuilt 7 0.94378
+rebuild protected [] allow dropped dates True
+published 2.2 4 dates 7 ratio 2.12889 lines [247, 1185, 1193, 1865] rebuilt 7 2.12889
+published 1.0 15 dates 7 ratio 0.94618 lines [71, 136, 142, 237, 242, 247, 1185, 1190, 1193, 1856, 1865, 2268, 2274, 2277, 2279] rebuilt 7 0.94618
+block1 2.2 0 dates 7 ratio 1.44272 lines [] rebuilt 7 1.44272
+block1 1.0 9 dates 7 ratio 0.94378 lines [71, 142, 237, 242, 247, 1185, 1190, 1856, 1865] rebuilt 7 0.94378
+stretch protected [] allow dropped dates False
+published 2.2 6 dates 7 ratio 2.11442 lines [2268, 2271, 2272, 2274, 2277, 2279] whole stretches
+published 1.0 not reached
+block1 2.2 0 dates 7 ratio 1.44272 lines [] whole stretches
+block1 1.0 11 dates 7 ratio 0.94953 lines [136, 142, 1185, 1190, 1193, 2268, 2271, 2272, 2274, 2277, 2279] whole stretches
+stretch protected [] allow dropped dates True
+published 2.2 6 dates 7 ratio 2.11442 lines [2268, 2271, 2272, 2274, 2277, 2279] whole stretches
+published 1.0 19 dates 5 ratio 0.9948 lines [136, 142, 237, 242, 247, 1185, 1190, 1193, 1856, 1865, 2268, 2271, 2272, 2274, 2277, 2279, 2676, 2685, 3921] whole stretches
+block1 2.2 0 dates 7 ratio 1.44272 lines [] whole stretches
+block1 1.0 10 dates 6 ratio 0.98863 lines [1185, 1190, 1193, 2268, 2271, 2272, 2274, 2277, 2279, 3921] whole stretches
+uniformly chosen deletions, draws 20000 n 32
+3 published all dates 20000 ratio <= 2.2, <= 1 0 0
+3 block1 all dates 20000 ratio <= 2.2, <= 1 20000 0
+6 published all dates 20000 ratio <= 2.2, <= 1 7168 0
+6 block1 all dates 20000 ratio <= 2.2, <= 1 20000 0
+8 published all dates 20000 ratio <= 2.2, <= 1 16498 0
+8 block1 all dates 20000 ratio <= 2.2, <= 1 20000 0
+10 published all dates 20000 ratio <= 2.2, <= 1 19676 0
+10 block1 all dates 20000 ratio <= 2.2, <= 1 20000 148
+12 published all dates 20000 ratio <= 2.2, <= 1 19993 0
+12 block1 all dates 20000 ratio <= 2.2, <= 1 20000 2595
+16 published all dates 20000 ratio <= 2.2, <= 1 20000 0
+16 block1 all dates 20000 ratio <= 2.2, <= 1 20000 17836
+20 published all dates 20000 ratio <= 2.2, <= 1 20000 3876
+20 block1 all dates 20000 ratio <= 2.2, <= 1 20000 20000
+24 published all dates 20000 ratio <= 2.2, <= 1 20000 19963
+24 block1 all dates 20000 ratio <= 2.2, <= 1 20000 20000
+screen None published 7 [42.     87.      7.9577 39.4488] 2.39645
+screen None block1 7 [42.     87.     23.3711 70.9865] 1.45089
+screen 0.001 published 7 [32.     66.      6.6059 34.174 ] 2.65011
+screen 0.001 block1 7 [32.     66.     17.9455 54.5339] 1.44272
+screen 0.002 published 7 [32.     66.      6.6059 34.174 ] 2.65011
+screen 0.002 block1 7 [32.     66.     17.9455 54.5339] 1.44272
+screen 0.005 published 7 [30.     62.      6.3247 33.2358] 2.82578
+screen 0.005 block1 7 [30.     62.     16.5242 51.5767] 1.58535
+screen 0.01 published 7 [26.     58.      5.7716 32.1836] 2.5188
+screen 0.01 block1 7 [26.     58.     13.9676 47.7537] 1.48332
+screen 0.02 published 7 [15.     46.      4.8247 28.7249] 2.00537
+screen 0.02 block1 7 [15.     46.     10.0198 38.2594] 1.10199

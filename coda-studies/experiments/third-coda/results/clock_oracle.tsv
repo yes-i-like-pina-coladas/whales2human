@@ -1,0 +1,9 @@
+role	clock_s	ms	rows	any_nearby	complete
+wearer	30	2	1394	107	0
+wearer	30	10	1394	107	0
+wearer	150	2	1394	369	6
+wearer	150	10	1394	369	8
+other	30	2	2308	161	2
+other	30	10	2308	161	5
+other	150	2	2308	430	9
+other	150	10	2308	430	18

@@ -1,0 +1,20 @@
+original
+motion guard,offset 2 0 {'candidate': 242, 'fast': 22, 'fast C': 15, 'kept': 80, 'short': 121, 'collision': 18, 'tied': 1}
+IPI counts {(0, 'all'): 32, (0, 'two measurable'): 30, (0, 'ref'): 17, (0, 'triple'): 15, (0, 0.15): 5, (0, 0.3): 2, (1, 'all'): 48, (1, 'two measurable'): 48, (1, 'two separated'): 20, (1, 'ref'): 18, (1, 'triple'): 18, (1, 0.15): 7, (1, 0.3): 4, (0, 'two separated'): 15}
+alternate ['106b', '114a', '119b', '078c', '090a', '091b', '100b']
+calls guard,offset 2 0 {'candidate': 216, 'no unique C': 173, 'unknown': 2, 'collision': 9, 'tied': 5, 'short': 16, 'kept': 11}
+090a separate,overlap count and outcome sum [(1, 0.0), (3, 1.0)]
+100b separate,overlap count and outcome sum [(1, 0.0), (3, 0.0)]
+119b separate,overlap count and outcome sum [(1, 0.0), (2, 0.0)]
+total C turn counts Counter({(1, 0.0): 7, (0, 0.0): 3, (1, 1.0): 1})
+motion guard,offset 2 0 {'candidate': 49, 'fast': 1, 'kept': 11, 'collision': 6, 'short': 30, 'tied': 1}
+078c separate,overlap count and outcome sum [(0, 0.0), (2, -0.918895)]
+090a separate,overlap count and outcome sum [(0, 0.0), (1, 2.198107)]
+100b separate,overlap count and outcome sum [(4, 59.509978), (0, 0.0)]
+119b separate,overlap count and outcome sum [(1, 3.772639), (3, 12.163536)]
+IPI counts {(1, 'all'): 6, (1, 'two measurable'): 6, (1, 'ref'): 4, (1, 'triple'): 4, (1, 0.15): 2, (1, 0.3): 0, (0, 'all'): 5, (0, 'two measurable'): 5, (0, 'ref'): 1, (0, 'triple'): 1, (0, 0.15): 1, (0, 0.3): 0, (1, 'two separated'): 1}
+alternate ['078b']
+calls guard,offset 2 0 {}
+total C turn counts Counter()
+motion guard,offset 2 0 {}
+IPI counts {}

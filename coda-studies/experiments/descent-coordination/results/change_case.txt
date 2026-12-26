@@ -1,0 +1,29 @@
+last ms, gaps ms, better, choices, gain, top 294.1498 [199.6941  94.4557] 130 160 -0.068844 False
+  closest cross-ms 9.3748
+  relative label, joint, continuation, lag, shape L/R, local agreement, echo, strict 01101101 01101101 01111111 01001111 01101101 01101101 False False -
+  16ms eligibility False wearer=1 01101101 long all, past (out-of-rule diagnostic if false)
+  radius 240 01101111 01101111
+  radius 42 11111111 01111111
+last ms, gaps ms, better, choices, gain, top 298.61667 [199.6941   98.92257] 112 160 -0.031004 False
+  closest cross-ms 13.84167
+  relative label, joint, continuation, lag, shape L/R, local agreement, echo, strict 01101101 01101101 01111111 01001111 01101101 00111101 False False -
+  16ms eligibility False wearer=1 01101101 long all, past (out-of-rule diagnostic if false)
+  radius 240 01101101 01101111
+  radius 42 11111101 01111101
+  single alternate in whole sample
+down and other 42 72 down top tenth 4 ±2ms 6 expected 4.274
+down G=7 mean +0.02354 range [-0.02956,+0.07986] min omission +0.00260 sign tail 0.24219
+other G=7 mean +0.01100 range [-0.01495,+0.04019] min omission -0.00058 sign tail 0.26562
+contrast G=5 mean +0.00007 range [-0.02446,+0.02915] min omission -0.01336 sign tail 0.50000
+last ms, gaps ms, better, choices, gain, top 301.775 [199.6941 102.0809] 99 159 -0.008282 False
+  closest cross-ms 17.0
+  relative label, joint, continuation, lag, shape L/R, local agreement, echo, strict 01101101 - 01111111 - - - False False -
+  16ms eligibility True wearer=1 01101101 long all, past (out-of-rule diagnostic if false)
+  radius 240 01101111 01101111
+  radius 42 11111101 01111101
+last ms, gaps ms, better, choices, gain, top 304.93333 [199.6941  105.23923] 54 164 0.010934 False
+  closest cross-ms 17.2143
+  relative label, joint, continuation, lag, shape L/R, local agreement, echo, strict 01101101 - 01111111 - - - False False -
+  16ms eligibility True wearer=1 01101101 long all, past (out-of-rule diagnostic if false)
+  radius 240 01101101 01101101
+  radius 42 11111101 01111101

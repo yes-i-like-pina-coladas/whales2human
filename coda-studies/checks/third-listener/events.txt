@@ -1,0 +1,51 @@
+sw05_199a 1539 baseline 1539 flags available 1055
+sw05_199b 799 baseline 799 flags available 799
+sw05_199c 772 baseline 772 flags available 772
+minute mismatch sw05_199a flag 1 nearest onset seconds relative to bin 64.7
+minute mismatch sw05_199a flag 1 nearest onset seconds relative to bin -28.1
+primary excluded {('overlap', 'underway'): 1, ('near', 'underway'): 2}
+overlap n,post,pre 24 4 3
+sw05_199a 4 0 1
+sw05_199b 13 2 1
+sw05_199c 7 2 1
+near n,post,pre 22 1 0
+sw05_199a 8 0 0
+sw05_199b 8 0 0
+sw05_199c 6 1 0
+Independent event check passed
+trim excluded {('overlap', 'underway'): 1}
+overlap n,post,pre 16 1 1
+near n,post,pre 19 0 0
+disjoint excluded {('overlap', 'underway'): 1, ('near', 'underway'): 1}
+overlap n,post,pre 16 2 1
+near n,post,pre 17 0 0
+strict excluded {('overlap', 'underway'): 1, ('near', 'underway'): 2}
+overlap n,post,pre 24 4 3
+near n,post,pre 20 1 0
+strict clock (-2.0, -2.0) excluded {('overlap', 'underway'): 1, ('near', 'underway'): 2, ('overlap', 'guard'): 1}
+overlap n,post,pre 23 3 3
+near n,post,pre 20 1 0
+strict clock (-2.0, 0.0) excluded {('overlap', 'underway'): 1, ('near', 'underway'): 2}
+overlap n,post,pre 24 3 3
+near n,post,pre 20 1 0
+strict clock (-2.0, 2.0) excluded {('overlap', 'underway'): 2, ('near', 'underway'): 1, ('near', 'guard'): 1}
+overlap n,post,pre 23 3 3
+near n,post,pre 20 1 0
+strict clock (0.0, -2.0) excluded {('overlap', 'underway'): 1, ('near', 'underway'): 2, ('overlap', 'guard'): 1}
+overlap n,post,pre 23 3 3
+near n,post,pre 20 1 0
+strict clock (0.0, 0.0) excluded {('overlap', 'underway'): 1, ('near', 'underway'): 2}
+overlap n,post,pre 24 4 3
+near n,post,pre 20 1 0
+strict clock (0.0, 2.0) excluded {('overlap', 'underway'): 1, ('near', 'underway'): 1, ('near', 'guard'): 1}
+overlap n,post,pre 24 3 3
+near n,post,pre 20 1 0
+strict clock (2.0, -2.0) excluded {('near', 'underway'): 2, ('overlap', 'guard'): 1}
+overlap n,post,pre 24 3 3
+near n,post,pre 20 1 0
+strict clock (2.0, 0.0) excluded {('overlap', 'underway'): 1, ('near', 'underway'): 2}
+overlap n,post,pre 24 4 3
+near n,post,pre 20 1 0
+strict clock (2.0, 2.0) excluded {('overlap', 'underway'): 1, ('near', 'underway'): 1, ('near', 'guard'): 1}
+overlap n,post,pre 24 4 3
+near n,post,pre 20 1 0

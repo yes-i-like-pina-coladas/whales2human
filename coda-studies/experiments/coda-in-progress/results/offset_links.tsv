@@ -1,0 +1,41 @@
+a	A	alternatives	B	focal_a	focal_b
+sw140a_Coda_15	10002	1	90002	False	False
+sw140a_Coda_15	10003	1	90003	True	True
+sw140a_Coda_15	10004	1	90005	True	True
+sw140a_Coda_15	10005	1	90004	True	True
+sw140a_Coda_15	10006	1	90006	False	False
+sw140a_Coda_15	10007	1	90007	False	True
+sw140a_Coda_15	10008	0		False	""
+sw140a_Coda_15	10009	0		True	""
+sw140a_Coda_15	10010	1	90008	True	False
+sw140a_Coda_15	10011	0		False	""
+sw140a_Coda_15	10012	1	90011	True	False
+sw140a_Coda_15	10013	1	90010	False	True
+sw140a_Coda_15	10014	0		True	""
+sw140a_Coda_15	10015	0		False	""
+sw140a_Coda_15	10016	0		True	""
+sw140a_Coda_15	10017	1	90013	False	True
+sw140a_Coda_15	10018	1	90014	True	False
+sw140a_Coda_16	20002	0		False	""
+sw140a_Coda_16	20003	0		True	""
+sw140a_Coda_16	20004	0		False	""
+sw140a_Coda_16	20005	0		True	""
+sw140a_Coda_16	20006	0		False	""
+sw140a_Coda_16	20007	0		True	""
+sw140a_Coda_16	20008	0		False	""
+sw140a_Coda_16	20009	0		True	""
+sw140a_Coda_16	20010	0		True	""
+sw140a_Coda_16	20011	1	100007	False	True
+sw140a_Coda_16	20012	1	100008	False	True
+sw140a_Coda_16	20013	1	100010	True	True
+sw140a_Coda_16	20014	1	100009	True	True
+sw140a_Coda_16	20015	1	100012	True	True
+sw140a_Coda_16	20016	1	100011	True	True
+sw140a_Coda_16	20017	1	100013	True	True
+sw140a_Coda_16	20018	1	100014	True	True
+sw140a_Coda_16	20019	1	100015	True	False
+sw140a_Coda_16	20020	1	100016	False	True
+sw140a_Coda_16	20021	1	100017	True	False
+sw140a_Coda_16	20022	1	100018	False	True
+sw140a_Coda_16	20023	0		False	""
+sw140a_Coda_16	20024	1	100020	False	True

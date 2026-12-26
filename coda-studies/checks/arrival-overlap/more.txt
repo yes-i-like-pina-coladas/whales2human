@@ -1,0 +1,69 @@
+input exceptions {'S19A incomplete': 19, 'S19A unknown': 157, 'S04 unknown sheets': 8, 'S04 unknown rows': 243}
+conflict rows all views {'090a': 8, '090b': 8, '091a': 8, '091b': 11, '119a': 37, '119b': 37, '140a': 9, '140b': 9}
+view 061b end 26800.0 n 1263 outside 0 disputed 0
+view 078a end 35570.0 n 182 outside 0 disputed 0
+view 085a end 34230.0 n 422 outside 0 disputed 0
+view 090b end 32455.0 n 295 outside 0 disputed 8
+view 091a end 40304.1 n 119 outside 0 disputed 8
+view 097a end 26573.7 n 43 outside 0 disputed 0
+view 100a end 21049.4 n 47 outside 0 disputed 0
+view 103a end 44695.2 n 132 outside 0 disputed 0
+view 106a end 30625.0 n 104 outside 58 disputed 0
+view 114b end 23360.0 n 50 outside 0 disputed 0
+view 115b end 9494.8 n 44 outside 0 disputed 0
+view 119a end 33440.0 n 95 outside 0 disputed 37
+view 134a end 26174.96 n 42 outside 0 disputed 0
+view sw140a_Coda_15 end 169.061 n 17 outside 0 disputed 3
+view sw140a_Coda_16 end 142.541 n 23 outside 0 disputed 6
+view sw140a_Coda_2 end 138.122 n 32 outside 0 disputed 0
+view sw140a_Coda_3 end 55.691 n 16 outside 0 disputed 0
+view sw140b_Coda_11 end 128.177 n 34 outside 0 disputed 0
+view sw140b_Coda_12 end 117.845 n 28 outside 0 disputed 0
+view sw140b_Coda_13 end 68.508 n 20 outside 0 disputed 0
+view sw140b_Coda_14 end 66.133 n 10 outside 0 disputed 0
+view sw140b_Coda_25 end 160.221 n 79 outside 0 disputed 0
+view sw143a_Coda_1 end 29.967 n 8 outside 0 disputed 0
+view sw143a_Coda_2 end 201.105 n 18 outside 0 disputed 0
+view sw143a_Coda_3 end 121.326 n 25 outside 0 disputed 0
+view sw143a_Coda_4 end 44.199 n 6 outside 0 disputed 0
+view sw143a_Coda_5 end 70.773 n 15 outside 0 disputed 0
+view sw143a_Coda_6 end 110.718 n 9 outside 0 disputed 0
+view sw143a_Coda_7 end 209.945 n 54 outside 0 disputed 0
+view sw143a_Coda_9 end 162.431 n 5 outside 0 disputed 0
+pairs 100000 shared False N 441 omitted {'no eligible overlap': 625, 'collision only': 92, 'no marked return by 8s': 71, 'early return': 1}
+pair weighted 106 325 0.01055151362661889
+pair weighted 091 49 0.02675611676266535
+pair weighted 140 67 -0.0069227117043173655
+first gap 106 [0.110156, 0.1555, 0.158934] gain % -2.2085 date wins 4 of 7
+first gap 091 [0.069589, 0.130172, 0.124597] gain % 4.2826 date wins 4 of 6
+first gap 140 [0.058652, 0.136272, 0.12286] gain % 9.8418 date wins 2 of 2
+third party 106 flagged,targets,dates 185 3 3 [('106', 0, 0), ('114', 0, 0), ('119', 0, 0), ('061', 144, 3), ('078', 29, 0), ('085', 12, 0), ('090', 0, 0)]
+third party 091 flagged,targets,dates 0 0 0 [('091', 0, 0), ('097', 0, 0), ('100', 0, 0), ('103', 0, 0), ('115', 0, 0), ('134', 0, 0)]
+third party 140 flagged,targets,dates 12 0 1 [('140', 12, 0), ('143', 0, 0)]
+third party insufficient coverage. No fit.
+pairs 100000 shared False N 384 omitted {'no eligible overlap': 625, 'collision only': 146, 'no marked return by 8s': 63, 'under 25 positions': 3, 'early return': 1}
+fit 106 n 2 above 1 delta -3e-05
+fit 114 n 8 above 5 delta 0.00875
+fit 119 n 6 above 3 delta -0.0789
+fit 061 n 178 above 97 delta 0.00207
+fit 078 n 20 above 10 delta 0.01412
+fit 085 n 65 above 35 delta -0.0052
+fit 090 n 4 above 2 delta 0.05231
+gap fit 106 pairs 283 days 7 mean -0.000983 date tail 0.54688 bootstrap [-0.0312, 0.0237] omit [-0.00987, 0.012]
+fit 091 n 8 above 5 delta -0.02681
+fit 097 n 1 above 1 delta 0.09517
+fit 100 n 4 above 4 delta 0.03548
+fit 103 n 22 above 8 delta -0.01298
+fit 115 n 2 above 2 delta 0.10247
+fit 134 n 4 above 3 delta 0.03088
+gap fit 091 pairs 41 days 6 mean 0.037366 date tail 0.09375 bootstrap [-0.0019, 0.0773] omit [0.02435, 0.0502]
+fit 140 n 46 above 15 delta -0.03061
+fit 143 n 14 above 8 delta 0.01698
+gap fit 140 pairs 60 days 2 mean -0.006815 date tail 0.75 bootstrap - omit [-0.03061, 0.01698]
+timing 106 N 241 days 7 means [0.291151, 0.13167, 0.131687] gain % -0.0125 omit % [-0.2257, 0.1696] bootstrap difference [-0.0007, 0.0007]
+timing 091 N 31 days 5 means [0.220299, 0.159321, 0.160108] gain % -0.4943 omit % [-0.8416, 0.1768] bootstrap difference [-0.0028, 0.0006]
+timing 140 N 48 days 2 means [0.331624, 0.149961, 0.150286] gain % -0.2172 omit % [-0.7227, 0.2157] bootstrap difference -
+inputs verified: 220 files
+stereo Counter({'clicks': 1310, 'accepted': 1272, 'collision': 16, 'clipped': 13, 'low_corr': 8, 'weak': 1}) Counter({'two': 42, 'unresolved': 3, 'same': 3, 'unmeasured': 1})
+stereo subset 49 centred -0.004984
+stereo subset 42 centred 0.001823

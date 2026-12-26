@@ -1,0 +1,467 @@
+study	local_id	author_time	subject
+arrival-overlap	6c5066321311c6f62acda6f65afb33bd9cb1d525	2026-12-22T09:51:18Z	Plan fixed-time arrival and overlapping-rhythm tests on reused recordings
+arrival-overlap	c2edcce6276274fda9fff1566267e7816723a1c6	2026-12-22T09:52:36Z	Reconstruct reciprocal lag and lock the forecast features and overlap controls
+arrival-overlap	e39e1aae33251dec9ddc2137f86a324f93e5857f	2026-12-22T09:53:25Z	Score openings versus click history on fixed clocks with and without motion
+arrival-overlap	f1e97a8433c9deb5b41f572fe577c8f77da57bbf	2026-12-22T09:54:39Z	Score interleaving and predict returns with fixed within-overlap controls
+arrival-overlap	3707e986b8e4ab2ead36e1eb726406490fbeed9b	2026-12-22T09:56:00Z	Fix third-party, returning rhythm and measurement tests after primary scores
+arrival-overlap	10706e449c24853958f65069209264a683fc7ab8	2026-12-22T09:57:45Z	Challenge onset specificity, stereo directions and next-rhythm prediction
+arrival-overlap	4312112b7df5ad63dfee5a873cdac9255fc701a0	2026-12-22T09:58:06Z	Fix residual rhythm, alignment substitution and positive control diagnostics
+arrival-overlap	d9f3f020c3aa7be25e1c9bccfe6bb3fedd68cc7a	2026-12-22T09:59:07Z	Evaluate alignment substitutions, injected interlocking and label disagreements
+arrival-overlap	32d4d96da2da8ffe8b6e8a3bbcd6f26962aef9ea	2026-12-22T09:59:07Z	Plan a sample bound for strong midpoint alignment and an independent count
+arrival-overlap	ca4888bcc968b7868d5c3ccee069304e23ae30fa	2026-12-22T10:00:59Z	Recount all grids and overlaps via independent indexing and phase enumeration
+arrival-overlap	89332250c075632ce0f21b7784da2994f5b90b38	2026-12-22T10:00:59Z	Fix merged template and repeat tests before querying single-voice repertoires
+arrival-overlap	65f2179ecf952636bc688a3658a07cef6cde5515	2026-12-22T10:02:04Z	Compare merged click patterns with isolated examples and later coda shapes
+arrival-overlap	117ef30987618d110f3ec3a5498d970f027efbb2	2026-12-22T10:07:16Z	Check forecast endpoints, alignment and shapes and stabilize diagnostic order
+arrival-overlap	ec95ebfaaa861bf5ebb16353fa71a7e8a3e5697c	2026-12-22T10:07:16Z	Specify next-click forecast from two unfinished rhythms before fitting
+arrival-overlap	18cb32ecb932708cd18ca3586a77f6ffd1adc62b	2026-12-22T10:08:10Z	Forecast unfinished calls from past marks and check selection with a second index
+arrival-overlap	9b651a199fa4f2554be55b9968f4d2e1bf8c3a9b	2026-12-22T10:08:10Z	Specify robust phase check after the ridge model missed an injected signal
+arrival-overlap	c5867180c8e199f94790286fc2050617f21cc585	2026-12-22T10:08:46Z	Check phase correction against natural repetition and a known synthetic effect
+arrival-overlap	86f14625f1d6a4587a2b95737f57a5ca7cb88326	2026-12-22T10:08:46Z	Fix matched position and day controls for small phase gains
+arrival-overlap	cb52535258d21d8fe800eede051ef8706ef72404	2026-12-22T10:09:08Z	Test if correct next-click phase pairing beats shuffled and rotated controls
+arrival-overlap	902a517ca225b3e5f238658f4cf5221496c8dd75	2026-12-22T10:10:59Z	Report limits of the opening, interlocking and next-click predictions on reused dates
+third-listener	ac339fb5408da3733be31a9e39f0e1a8490daaae	2026-12-22T11:22:26Z	Record third-role, movement and three-tag predictions before scoring
+third-listener	6f3d6a7e8f44705be326f7374f0d7c9f215daa4f	2026-12-22T11:23:04Z	Fix forecast windows and baselines before event selection
+third-listener	4e7af8069c8a126866c82e5f6d2576f2781f7258	2026-12-22T11:25:39Z	Test an identified local third role and the separate motion of a presumed wearer
+third-listener	bfc2e5685e5e707c2594d9fa7bae352831e58bc1	2026-12-22T11:26:24Z	Check simultaneous tag coverage and transfer a two-donor model between Norway trios
+third-listener	a451d7fdf74edabcb23b41fc42d7c4f1e8cf2d4f	2026-12-22T11:26:24Z	Specify short-latency, prior movement, and precise trio checks
+third-listener	9ef4edc4e1931d457fa7d880854ee948029c3f27	2026-12-22T11:28:29Z	Recount selected roles and buzz responses and test behavior before and after the cue
+third-listener	588f513f23dfffb410dec8c1878c480590ae9aee	2026-12-22T11:29:02Z	Plan checks on additional receivers, source separation and individual feeding clicks
+third-listener	ec46c64bcbee75b05dd802198799c5b7bb3606c9	2026-12-22T11:30:48Z	Check alternate views, pulse separation and fine-scale source activation on individual detections
+third-listener	44cd83b0d1db5a6d74686e1bd4f50356a003dca2	2026-12-22T11:31:04Z	Record symmetric time and synthetic sensitivity checks
+third-listener	9e872de9a1689fa40efde35ea3c5a6c79a8ec9bf	2026-12-22T11:32:21Z	Include final complete donor minute and verify joins and predictions with alternate solvers
+third-listener	b639d1826a092910d9b11106dca07456338226a2	2026-12-22T11:33:02Z	Check sensitivity to edge rules and add reproducible replay with synthetic tests
+third-listener	70cfa8e1a4acde6d7425f4567d8e4f47d1e31429	2026-12-22T11:36:46Z	Document third-listener experiments, attribution constraints and archive leads
+descent-coordination	6e0244e52b8fe429b865f72c06239b28115e681b	2026-12-25T09:34:24Z	Plan a test of two-source support and fine placement during descent
+descent-coordination	52111239b4a823bfa8e85a2c61863c13e728834e	2026-12-25T09:36:19Z	Reconstruct the 116 annotated pairs and audit stage and recording coverage
+descent-coordination	5ff536adde69b792c6bfa3b3f4a3f6ca6592c2b5	2026-12-25T09:37:29Z	Specify blinded acoustic assignment and continuation tests with planted copies
+descent-coordination	024448f72a5ca3f8bcdd16cce0ecf145646181ab	2026-12-25T09:40:12Z	Freeze waveform and lag partition rules, continuation forecasts and echo controls
+descent-coordination	c915feb524e06dd6271260d86aef94a4863e5dc5	2026-12-25T09:40:45Z	Specify clock origins, eligibility and grouped uncertainty before local timing scores
+descent-coordination	a6774eed8c3b2a82ec087c00e5dabea66e940313	2026-12-25T09:41:32Z	Record conservative continuation method missing the planted recovery threshold
+descent-coordination	a8ee0270b41f7156580ea4886e2f3d8b242fedd0	2026-12-25T09:42:07Z	Specify separate local waveform and direction votes after continuation failed in controls
+descent-coordination	a28d06d7f98a5b19b34db4857cf6ae3b363ee46e	2026-12-25T09:42:37Z	Freeze local feature votes and record diagnostics separately from the prior rule
+descent-coordination	c083a3cb4c333c74b9294688573d83d4483dbb71	2026-12-25T09:43:20Z	Implement exact wrapped and local onset exposures with group uncertainty
+descent-coordination	a1cd93b142f295cbfded37a04aac23ce2afde642	2026-12-25T09:43:40Z	Reproduce 2.65-fold contrast, report its attenuation under short clock controls
+descent-coordination	67097a1851c84361463f3d0980cdd20a8ddd1c60	2026-12-25T09:44:25Z	Specify cross-encounter recurrence and midpoint controls before examining merged contours
+descent-coordination	5f9f7a14721ecdf189596490ab4c9fb9bfc9d35a	2026-12-25T09:44:50Z	Keep split and continuation disagreements and sensitivity to level equalization
+descent-coordination	70f4d3cb5da26ba7761d5c8b568131d89c37dfb3	2026-12-25T09:45:49Z	Implement constrained midpoint placement, fixed eligibility and planted tests
+descent-coordination	9ae20548c172364257e4a6b5a01093a308e59167	2026-12-25T09:46:45Z	Record descent midpoint results and freeze whole-corpus contour randomization
+descent-coordination	e96323f0ccb8a8eb7b764c4156652d6d0f34cedc	2026-12-25T09:50:10Z	Report small contour gain and specify exploratory rivals and fragility checks
+descent-coordination	46f357811eb4aa9310dc1e8c1ebb9673a9b99755	2026-12-25T09:50:47Z	Implement role-preserving count rotations and interior matching checks
+descent-coordination	dba47ad87ca489b6859e32b2427006aeb37ed055	2026-12-25T09:51:51Z	Keep count and alignment controls and state a conservative timestamp bound
+descent-coordination	780c0a5ae86929a6c6e71236aec9cf14332d9bd7	2026-12-25T09:52:22Z	Implement interval rank certificates for timing errors of each mark
+descent-coordination	24386413db590f8641e4af47969a1e0e60df83c6	2026-12-25T09:52:37Z	Abstain on possible within-train order reversals including line 2838
+descent-coordination	480656a8a51f13179a5e25e0bb17bdf19d6ee0c7	2026-12-25T09:53:07Z	Report timing bounds, show short-gap exclusions and interpolate the bootstrap percentile
+descent-coordination	12558f19f967e5ce41184ae53cb796477f9270b4	2026-12-25T09:53:49Z	Optimize deletion sensitivity over all within-date subsets, preserving exposure changes
+descent-coordination	1c66a0f8ebe5efdbd60760e532ef688bb8a635bc	2026-12-25T09:55:13Z	Report adversarial deletion costs and specify a withheld-tail multipulse check
+descent-coordination	1170203774f22d2f6b2edbe73898f4d10e5f5e5f	2026-12-25T09:56:12Z	Test for an internal pulse using leave-one-click-out waveform and direction prediction
+descent-coordination	1954b1bf284f44b254660aa7d62cb54b0da1c41d	2026-12-25T09:56:26Z	Pad leading context for ±0.35 ms checks near a 2 ms peak shift
+descent-coordination	aacfa4616875d35e1eb68972eb621ab47124d5b9	2026-12-25T09:57:36Z	Record the repeated pulse and specify earlier-signal and masking checks
+descent-coordination	e9643ec3fff45c473b2aed507a45f68652066f44	2026-12-25T09:58:38Z	Challenge the tail reconstruction with earlier calls, shifted implants and a wider search
+descent-coordination	088d96e54b46a1b6585479d91cf52bee108b623a	2026-12-25T09:59:39Z	Document the earlier-pulse replication, unmarked search and acquisition controls
+descent-coordination	683b68ca66f29b031ca851e2dcb0f70f26088669	2026-12-25T10:00:27Z	Stress acquisition and path switching on continuous known windows
+descent-coordination	65ccff125ea205d25bbe92a7334588507c4fe402	2026-12-25T10:01:08Z	Separate start contamination from contamination of later marks
+descent-coordination	73c25813cf54b4249e99acd5f04182984ebb6432	2026-12-25T10:02:07Z	Specify separate audio check on unscored calls and the two May dates
+descent-coordination	c5e943253c5cf533308181e37d558aed20ee69eb	2026-12-25T10:03:07Z	Apply loud-click prediction outside the 17 examples and keep May separate
+descent-coordination	95ee4970e690be8f07281db98737496723987665	2026-12-25T10:03:26Z	Report continuous scenes and let the prediction metric accept mono audio
+descent-coordination	d9b89ade993f68dfd8485f70f50bd78ae919bd00	2026-12-25T10:04:22Z	Keep the May case and set out support checks on the depth and activity controls
+descent-coordination	ac1672e28a1eb8360f6112d6102da07a73878b18	2026-12-25T10:05:20Z	Measure shared support in pressure and coda context and bound simple surface returns
+descent-coordination	091cebfbefe988e66a0521ca3d8040f40f14047d	2026-12-25T10:06:57Z	Report limited common support and define a mark-level stress of short-gap witnesses
+descent-coordination	d4078391d7e57cc9704a63b7327dcd78e50754bf	2026-12-25T10:07:29Z	Recompute gap, direction and minimum-ratio sensitivity by individual mark
+descent-coordination	84c3578db3088a26d81ffbde922228bdffdae20a	2026-12-25T10:08:45Z	Record effects of pulse masking and design a recipient audit and planning benchmark
+descent-coordination	4efcaa1f2ff8b004b5ec6bddd45a1eea10e77b77	2026-12-25T10:09:20Z	Audit three paths to a third recipient without inferring silence or identity
+descent-coordination	d07ead3826791bb95f2c8a9d5e867382988ecdce	2026-12-25T10:09:50Z	Keep recipient eligibility separate from a simulated matched-choice decision
+descent-coordination	1275060e2c01ec12a5105ba59cff64b855eecb4d	2026-12-25T10:11:13Z	Specify history-weighted onset opportunity and a between-coda coordination test
+descent-coordination	f323c815aa28fe234922ded776373473ee8d7644	2026-12-25T10:11:50Z	Test predictions of past clocks with date-group holdouts and a phase placebo
+descent-coordination	1df568ee970d38d76c766d963412369538d61ca4	2026-12-25T10:13:33Z	Report cadence forecasts and simulated power, rebuild clocks and grid independently
+descent-coordination	9be13c6142f132b5b41615f7f358350423f196eb	2026-12-25T10:14:29Z	Keep the weaker independent bound and check linked errors at exact rational polygon vertices
+descent-coordination	225c7079b33472d8e6918672b64328b61563d00a	2026-12-25T10:16:15Z	Confirm fixed-role timing rank failures and state a separate cross-tag geometry check
+descent-coordination	9496bbfc82e7ad1d08c5c71cb758258d51748c43	2026-12-25T10:17:04Z	Bound receiver offsets on reciprocal pairs and recalculate smooth-path incompatibility
+descent-coordination	2570719122b2b5e664d862f8b7538e20df13e2aa	2026-12-25T10:18:24Z	Report both wearer clocks and set an exact activity-conditioned reference calculation
+descent-coordination	75641aabd6ca23351d511292bb072c98e6582474	2026-12-25T10:19:05Z	Integrate random clock phases in fixed time units and condition on date totals
+descent-coordination	8e8ac2d401420a97d563ccdb8ebe73603fa00391	2026-12-25T10:19:34Z	Specify coherent-timing, eligibility-preserving and masked onset controls
+descent-coordination	b561826a4914f0f7fefbb0c3548f5eddea063c20	2026-12-25T10:20:16Z	Preserve cadence in complete stretches and integrate only screen-compatible clock rotations
+descent-coordination	3d14ff5f2104e5f44a4f7611f2b87cc19bb7769d	2026-12-25T10:20:36Z	Record timing stresses and permit reading uncredited rows for corroboration only
+descent-coordination	50bbd733b9e8b934a2e28411fbdc180774aa345a	2026-12-25T10:21:00Z	Include unlabeled alternate recordings and test the longest pooled gap
+descent-coordination	1246e5dd4abeeabb841e9d8eea4599a447f56e1b	2026-12-25T10:22:00Z	Report intact-gap controls and specify a whole-pulse continuation challenge
+descent-coordination	9e58bfebba5bf1081e30f2861b511074e8ecd5ad	2026-12-25T10:22:58Z	Compare longer amplitude-free pulse profiles against earlier sounds and single-source variations
+descent-coordination	ef2507b856cf1e47b163f3f73505d18a360bc966	2026-12-25T10:23:29Z	Restore the original three-usable-mark reference rule for isolated donors
+descent-coordination	3a6e7c9374651a1f34ad0c5165dadceded72a24b	2026-12-25T10:27:03Z	Report the longer-profile miss and freeze a separate audiovisual sparring comparison
+descent-coordination	c2db9ef152cec1e66b1769da6e8770289a780481	2026-12-25T10:29:59Z	Pin both unscored sparring array waveforms and the calibration dictionary
+descent-coordination	e29993ba4aadb93a5f11fdf55a61c065b61da712	2026-12-25T10:30:42Z	Specify clock bins and intact rhythm comparisons on the linked encounter
+descent-coordination	e6e56265c56acf6316a0b81a4d2963930d42d556	2026-12-25T10:30:56Z	Keep one-encounter results and origin sensitivity for both focal and secondary scenes
+descent-coordination	998225833ea544c0cfbf07b7150b90fa4d1855d6	2026-12-25T10:31:23Z	Specify raw sensor comparison of peak times and relative delays
+descent-coordination	1c2f808ff9cba19eed0c2c171fad33aa99329977	2026-12-25T10:31:40Z	Report poor delay agreement and unchanged placement counts at all three sensors
+descent-coordination	f44207dc596d9c4a8c0f5d8b1ce0f3ff71803fae	2026-12-25T10:31:56Z	Specify a ceiling and shared-motif controls for contour repeatability
+descent-coordination	1176539ed36dd737981ccc36d7c2ef6c20552004	2026-12-25T10:32:39Z	Bound nearest-three sensitivity and test two artificial target contours
+descent-coordination	66bb86fbf1c32d5d840ef0376fd538258ca99246	2026-12-25T10:33:14Z	Specify timestamp reconciliation and an exact split for larger array windows
+descent-coordination	4a03b97cbc3d21e736af9d64fef0bd30382794b8	2026-12-25T10:33:57Z	Reconstruct the optically linked delays and extend exact two-path tests
+descent-coordination	777196eb8a9889d0c5a5aac6bcbe0d6417904c68	2026-12-25T10:34:20Z	Keep planted-pattern misses and array reconstruction discrepancies
+descent-coordination	3125996d3abba02039cfcb1b315bad189e254a2d	2026-12-25T10:36:47Z	Specify complementary-channel checks on four new Hawaiian examples
+descent-coordination	912d2afe99b87f6c612584bdd14f7c950924f6a4	2026-12-25T10:37:45Z	Rebuild Hawaiian panels in integer microseconds and score only eligible near starts
+descent-coordination	348e3028d0bab9d2b87ae68f5a0f9d4360c9ae59	2026-12-25T10:37:51Z	Reproduce 428 and 335 starts and keep the near pair with a favorable rank
+descent-coordination	d2cfdf9a06aa5e220495f5ee46ff40bb830d22ad	2026-12-25T10:38:26Z	Test unrestricted delay matching on the remaining three NOAA channels
+descent-coordination	c3702a159780eff04ae43553e46cc9df6612d507	2026-12-25T10:38:42Z	Document a corroborated three-delay event and one corroborated pair
+descent-coordination	52b9c8170ad0978308c4a1c7c1030fabfd2fc335	2026-12-25T10:39:47Z	Specify continuous timelock-free detection and receiver-position checks for all four NOAA windows
+descent-coordination	85b3baf5e742469a2ab44dae943b22ec225beff7	2026-12-25T10:40:22Z	Search the reserved channels without individual timing labels, including a drifting echo test
+descent-coordination	e8ca3f3503cc84490806e43a2dfce27ce5b73857	2026-12-25T10:40:57Z	Check interleaving across six hydrophones and pulse-spacing alternatives
+descent-coordination	1e386b67279f1539ec2cc2a838de6b5f704729b8	2026-12-25T10:41:14Z	Keep missing onsets, the fourth cluster, and hydrophone-dependent ranking
+descent-coordination	a904dea754493cc524baa2eb0c80b7de1146d1f4	2026-12-25T10:41:53Z	Specify annotation-error sensitivity after the continuous detector misses
+descent-coordination	b77cbd08001bd7067b51ca600ae54034a164a1da	2026-12-25T10:42:31Z	Vary one structural annotation error, including arbitrary deletions, on the full cohort
+descent-coordination	109218c731b50019f3e0ffe4a90e7f5fe375461d	2026-12-25T10:42:56Z	Keep results where a favorable omitted click could reverse the pattern
+descent-coordination	89b622a0989ca2ce8bbd505a9bb36128c7998353	2026-12-25T10:43:46Z	Specify raw-channel transfer and an acoustic check on possible missed marks
+descent-coordination	40812e8f8ffe232141fee7edcc173905b3b7198c	2026-12-25T10:44:18Z	Specify raw left-to-right transfer in samples and an alternate 2018 check
+descent-coordination	044666b53ec69d32a6d84ec19e4b2b28bc9d6e98	2026-12-25T10:44:48Z	Keep cross-channel predictions and check sound at favorable insertion sites
+descent-coordination	76acda386be70319113644f2166022177577a952	2026-12-25T10:45:03Z	Preserve missing-event query, one candidate outside original mark and sensitivity losses
+descent-coordination	5dc036bf16b8e2abc84da5920bfb88457c3a874e	2026-12-25T10:45:56Z	Specify the alternate-pulse test after the mask revealed a second direction
+descent-coordination	c7ba06fade2e947537e7489e6d6e18adfe1925bb	2026-12-25T10:46:44Z	Compare selected late signal with channel transfer and 150 local control windows
+descent-coordination	018777621ff2d8bb1ec4923debaf2d3742f0c502	2026-12-25T10:47:06Z	Keep alternate failure and the higher 298.6 ms projection with its trailing pulses
+descent-coordination	348699283579df7874b8ff67acd69e2cac00af92	2026-12-25T10:48:13Z	Specify encounter-specific whole-transient challenge, simple copy rivals and planted failures
+descent-coordination	da07aa37afe80721d79b16448d68e2ace8f09197	2026-12-25T10:48:59Z	Test the full pulse series, alternate channel transfer and no-prior scans
+descent-coordination	e5c27476b681c02d05546fe84f195b927c082641	2026-12-25T10:49:20Z	Document five residual pulses, a matching delay and full-waveform transfer
+descent-coordination	b388b5ccd3383f5a2674512c9987e88839b75f3a	2026-12-25T10:49:38Z	Give the echo rival level, polarity, lag and time-scaling freedom
+descent-coordination	af771a1336bfdc6f170ae3e3e8dde82647267f88	2026-12-25T10:50:06Z	Plant neighboring pulses and shifted echoes with coda-specific left-out thresholds
+descent-coordination	4ec21a0355ef850f6610238cccbc972317788cba	2026-12-25T10:50:38Z	Keep donor dependence and evaluate alternate label times without changing any input
+descent-coordination	9a4a03e379ebba95c470860551610fcfec654593	2026-12-25T10:50:51Z	Moving the last label fails to rescue the placement and two-source gates
+descent-coordination	fe4ce49ba91f7a0dd9e8ddc0081d46165b24a032	2026-12-25T10:51:31Z	Specify raw-channel reproduction and transfer of the late mark review to all close annotations
+descent-coordination	78401fd9b0a440b4c5cc69f68758118d4f85275f	2026-12-25T10:51:43Z	Clarify template isolation that excludes the motivating example
+descent-coordination	955c4d6328fbe8fe4c1c476f3ff590a1be83cab1	2026-12-25T10:52:27Z	Estimate location, transfer and sample-window sensitivity independently of the discovery filter
+descent-coordination	09d97b6d7632f44b9c2d7543cc4d2e44b7df7822	2026-12-25T10:52:53Z	Keep radius-dependent split and specify within-coda transfer controls
+descent-coordination	4801a23c1859f3b29cdc33cabad9c5491982da52	2026-12-25T10:53:37Z	Specify a native-rate complementary mono scan on both Dominica seasons
+descent-coordination	de2995f8c8f9ef81eed6d0b0fc83765631190c7d	2026-12-25T10:54:05Z	Respect partial timing on row 110 and preserve stretched echo false positives
+descent-coordination	dffc9cd55375e03443fbe3c1606106931062d232	2026-12-25T10:54:40Z	Keep non-transfer and all three relaxed flags without promoting corrections
+descent-coordination	236680b2090068e13a903bd20aaa3701fda6e25a	2026-12-25T10:55:33Z	Specify continuous insertion bounds and joint timing and deletion witnesses
+descent-coordination	b65e707fe8fbeb1083b9a20be2bf8f8a8c4c8dae	2026-12-25T10:56:03Z	Seek explicit joint-error witnesses and re-evaluate them in fixed point
+descent-coordination	852a45cfe4a12dfb7585c41ad3e5e2b463cd44fb	2026-12-25T10:57:05Z	Bound continuous insertion scores and retain constructive joint counterexamples
+descent-coordination	833f85299adee012736f6c9068ab0e5340472444	2026-12-25T10:57:36Z	Keep one sub-millisecond witness and both unresolved continuous margins
+descent-coordination	07483e2e16849f80a4274aedf6559f9a4fd5ffa1	2026-12-25T10:58:34Z	Capture unresolved intervals and document a possible tie at the local slope reversal
+descent-coordination	6b9a1377bedea349afe7f4baf5a57c10e284af87	2026-12-25T10:58:58Z	Verify tuned placements by exact fractions and check off-grid audio
+descent-coordination	8a1cd67df53e8d7bab95ebddbcbc6dd6cf35c76a	2026-12-25T10:59:54Z	Keep tie-only cases and specify frequency and receiver tests after PR 2940
+descent-coordination	ae73a882f1990287fd3aafa643d3e0138bf73504	2026-12-25T11:00:33Z	Repeat other-receiver checks and enumerate rankings at each independently selected peak
+descent-coordination	33ef5f049c8737bd06c2a6135b2822bb7c19288b	2026-12-25T11:01:06Z	Rebuild all rotation laws at direct midpoints and compare Fourier convolutions
+descent-coordination	99adec1c8b559883656aa6669e739e1eaf2630d7	2026-12-25T11:01:31Z	Reproduce 11 to 6 marks and the location effect, and independently match every onset distribution
+descent-coordination	19b9fdb931f9728c7a43ffbc8e381f6a49bdc0db	2026-12-25T11:06:09Z	Fix a prefix-only test of correction toward a projected gap
+descent-coordination	f6147bfd13672634733be74dbb57fd32b91ac25f	2026-12-25T11:06:44Z	Forecast the fourth mark from three own clicks and the phase of a second train
+descent-coordination	150cc863f6a890853862c8c236695e8ae0c70fca	2026-12-25T11:06:50Z	Find the model loses all six contributing groups and misses an unreachable margin
+descent-coordination	49aa530bdb57e0353836400223cb79c406afb2ef	2026-12-25T11:07:20Z	Fix checks of the three exploratory low-correlation alerts
+descent-coordination	6e5d1b70c19f98b5963060189ea6d435e178c821	2026-12-25T11:07:43Z	Measure direction and waveform rivals at fixed alternative marks
+descent-coordination	270fd6ebb7e30bd29cd9dd5ac858bf7449a1ba23	2026-12-25T11:07:59Z	Find a different angle on 189 but no change in near starts or top cases
+descent-coordination	c7d4b563a691fb8a98c3884a1fd8ea1d5577453f	2026-12-25T11:09:18Z	Fix a near and staggered two-source recovery stress test on original relative times
+descent-coordination	428ded27a2f2c9e437b4e99ad211ac3ded5ef630	2026-12-25T11:10:06Z	Replay two onset ratios after stereo recovery gates on 257 event schedules
+descent-coordination	cfd93ff22598113f9e3db6fb70c9982765be1f2d	2026-12-25T11:13:02Z	Add 20 independent and adversarial checks, compute witness totals and shorten duplicate prints
+descent-coordination	49756c8ecde4714210ed60a013d8f7df3f620bee	2026-12-25T11:13:03Z	Format analysis programs and tests for review
+descent-coordination	090b720187a54e04b97b808ceb94dbda825c47d3	2026-12-25T11:13:42Z	Record compact, checked diagnostics at fixed thresholds
+descent-coordination	2d06be6b3233cd888cdd083286b2db80604c33e1	2026-12-25T11:13:48Z	Provide deterministic standalone replay for every captured result
+descent-coordination	0214622bb1b371891f9ce517f7f5a11b8218ea4c	2026-12-25T11:14:38Z	Document loss of both onsets and reversals under unequal simulated recovery
+descent-coordination	7dad8a78bb87ae542c5654d08fa5a5e2b064c4ed	2026-12-25T11:15:20Z	Fix a partial-identification check when only some pairs carry two voices
+descent-coordination	e3dfadd7560ec992c7c31de80e3e2081af7cf25d	2026-12-25T11:16:07Z	Compute exclusion minima, conditional subset bounds and explicit timing witnesses
+descent-coordination	8323c1f01827514f64ad2604dd6af492d9f18188	2026-12-25T11:16:32Z	At most four nominal successes even when trusted labels are a subset, with 11 jitter witnesses
+descent-coordination	431613bce0220fcbd3fb43bfff5128c11faad13a	2026-12-25T11:17:46Z	Fix exact rank checks for three unresolved timing limits
+descent-coordination	ef81282cc4b16594ab29e5c00138a48cde30328e	2026-12-25T11:18:02Z	Carry both onset and mark errors when bounding collision centers
+descent-coordination	ef0a80bbed9551ea0dffca3c9e89d42801bc6214	2026-12-25T11:18:33Z	Evaluate a missing denominator bound and counterexample with an exactly balanced gap
+descent-coordination	773fd13a21223e2f64883d09fd7dd87a79f67617	2026-12-25T11:19:16Z	Fix the last continuous comparison on an absolute-lag interval
+descent-coordination	9762f5ecaeea2fb5b8d4210f7b019f3a454d9c9a	2026-12-25T11:19:48Z	Certify possible ranks over a continuous box using rational derivative enclosures
+descent-coordination	c5e07f742858dc43ffe70c319bd2ab305251b088	2026-12-25T11:20:48Z	Document a counterexample to the auxiliary inequality and use both edges of the bin
+descent-coordination	a1f4239f35b11ef3d41e05f04d40befd3af56a20	2026-12-25T11:21:16Z	Use verified slope ranges and adaptive gradient boxes at 53 and 54 ms
+descent-coordination	0c4038933c347912af327ffb77d0f1cba27bad11	2026-12-25T11:21:33Z	Close row 2276 with fourteen terminal and internal boxes, check exact rational clocks
+descent-coordination	f9c217a4ed6b376c2a02528cc853f9ac615512bd	2026-12-25T11:22:26Z	Balance the plateau exactly and fix a simultaneous whole-roster audit
+descent-coordination	66a184895fe79cf90752627fbb2a402529326414	2026-12-25T11:23:00Z	Recheck the joint clocks of all pairs and recompute every rank as a fraction
+descent-coordination	bda4f10847999ba4aef3ce8d98a6d77fe84ebf2a	2026-12-25T11:23:51Z	Verify exact simultaneous maxima of four, eight and twelve across all 42 pairs
+descent-coordination	02104d54c1566b7485aa765258a4ce19b2183598	2026-12-25T11:24:26Z	Fix comparison with the real staggered stereo windows as suggested in T-2357
+descent-coordination	4725b582b38befa477875d0e16db8a0391ecbe8c	2026-12-25T11:25:04Z	Score close and staggered stereo starts while withholding both comparison sets
+descent-coordination	d690e3cc996eb565e8c399ba422de97715d7bfb7	2026-12-25T11:25:29Z	Find four versus two exact strict partitions on forty real stereo pairs
+descent-coordination	819fa9422f837d0b2a985fa6615a9e0694d982fe	2026-12-25T11:26:50Z	Pin the 310 external inputs and provide an opt-in fetcher with digest checks
+descent-coordination	43aa39e99dbca49c316f496cdd420e2b57fa2b35	2026-12-25T11:30:09Z	Fix a cross-convolution test for common pulses in the two-tag delay sequences
+descent-coordination	10cbb28395ab829eb012c31a93fe953f3e47abdf	2026-12-25T11:30:21Z	Fix pairing, noise and displacement controls before the pulse comparison
+descent-coordination	2f3f0197f35a9d6228918647086e41634ca780df	2026-12-25T11:31:23Z	Reconstruct both May delay chains and score true versus swapped cross-convolutions
+descent-coordination	87ec8fb789d6324ef2bac430f65d501a4ebef0d9	2026-12-25T11:32:39Z	Reproduce 96 links, report weak across-path identification and 48/48 early control
+descent-coordination	910db14e1f27b83f2fa321472a01f399a6d84283	2026-12-25T11:33:19Z	Fix a five-way waveform identification diagnostic and direct arithmetic check after the split result
+descent-coordination	52c442a2e9ffbb507403afda9eb0c14c7d6826e1	2026-12-25T11:34:01Z	Recount chain and paired margins, then test waveform identification among five neighbors
+descent-coordination	25d84b4e2a3d2551e8d20444f2787a495e7a5c5d	2026-12-25T11:34:27Z	Reproduce the margins directly and retain the weak late-channel controls
+descent-coordination	ad633f7e2a70cb836410df20f026a85e6072358d	2026-12-25T11:38:46Z	Specify a stand-alone check of the known two-millisecond limit
+descent-coordination	d473aae9680c311f379813c35cd42a23f761363e	2026-12-25T11:40:32Z	Reproduce 4 of 42 and the sharp upper limit with two CSVs and standard Python
+descent-coordination	022e6f0f785eb2e27cca758fe2fc9d13303b0597	2026-12-25T11:43:27Z	Fix a competing early-to-late pulse prediction against the stretched echo rival
+descent-coordination	5203cb5d487be9dcef3ce563caff1fdd22365d46	2026-12-25T11:44:22Z	Fit early pulses on each competing template and test withheld predictions with synthetic clock changes
+descent-coordination	7bde168f1f7fddf924e3c7d9ce992665bf0d7a5f	2026-12-25T11:45:01Z	Earlier quiet clicks better predict the late train but the known-time test accepts quiet backgrounds
+descent-coordination	905350dbafd6fd8a49c09767197c268ed76fedde	2026-12-25T11:45:15Z	Fix a final end-to-end search diagnostic including wrong-location and no-event errors
+descent-coordination	1b02461bed5f4b3a3c4e4d73458bb1702756ff49	2026-12-25T11:45:45Z	Score blind localization and prefix forecasts against no pulse and two echo variants
+descent-coordination	3d7dd30a152e36cce614e8ba36d0239e85a7652b	2026-12-25T11:46:26Z	Find the candidate by both weak probes without supplying placement and preserve 188 missed implants
+descent-coordination	d5916f0e813c98e10c63c6d83a8c8c4efcce74e2	2026-12-25T11:47:43Z	Fix a partner-blind missing-click sensitivity using other encounters and artificial omissions
+descent-coordination	239d88f77cddf8e1597cef78182ac6f9175be3a6	2026-12-25T11:48:33Z	Transfer omitted times from individual rhythms outside the date group
+descent-coordination	137723b3c9c26c8751d1043c7262177a08a15b21	2026-12-25T11:48:47Z	The best partner-blind proposal for either train permits only seven successes
+descent-coordination	67ac45b44ac70fdcb56b2016d5af482bde6ef121	2026-12-25T11:50:04Z	Retire the fixed majority gap-filling prediction and distinguish the remaining evidence
+descent-coordination	09494c255fc3f6386925cf2a80b829b7c650626e	2026-12-25T11:51:55Z	Document exact placement proof, rate contrasts and error boundaries
+descent-coordination	473aa68ad2ede558b2878a553010928f016fbc7b	2026-12-25T11:53:47Z	Document the 4.47 ms discrepancy, controls and failed attempts to separate sources
+descent-coordination	4580fa81d87978c43113444479e937521badace8	2026-12-25T11:55:20Z	Separate missing listener evidence from the two-tag and external array diagnostics
+descent-coordination	0902f84c945a606ac64b38ce307a32066bfc4282	2026-12-25T11:57:14Z	Record synchronized-release searches, outstanding recordings and failed catalogue access
+descent-coordination	988f604030de96c7245d0a75c7f7ba1f55528818	2026-12-25T11:58:48Z	Give the two-CSV verification route, full replay, recording credits and plans
+descent-coordination	3333ea21f6d3eea2faf731406b1e1cc4352dc7ab	2026-12-25T11:59:10Z	Connect the result, replay and limits to the joining guide
+descent-coordination	3c271580d052652dd2fcc9a8c30a9efbe276106b	2026-12-25T12:00:20Z	Keep the old joining anchor and update both page counts
+descent-coordination	2bbad77218f54dfaf1028a7b474a01f07fc5e4a1	2026-12-25T12:08:32Z	Identify the 4.7 microsecond interval on the other row in pair 2839/2838
+descent-coordination	a1cb3456004cebf792dd4b17ee1321308f72b748	2026-12-25T12:11:30Z	Plan a continuous receiver displacement test with equal freedom for controls
+descent-coordination	b62af720f6d025d0ebd8d03d9e286ed98a6f8554	2026-12-25T12:13:36Z	Solve for every winning arrival interval and check score and endpoint conventions
+descent-coordination	2f56788ff9592729e4fd4e016f23c4641a36c293	2026-12-25T12:14:36Z	Keep 226,221 checks and the position search on observations and controls
+descent-coordination	531f701db2c9e180bd937870f128c28624298e51	2026-12-25T12:15:05Z	Plan a common arrival delay check specifically on the two three-tag sequences
+descent-coordination	07e72c8064d5d872f5154e40ac136ef2b4373f8d	2026-12-25T12:16:28Z	Evaluate common lags against matched searches and check motion by enumeration
+descent-coordination	72947f3bb43006f115ffbbd5bc7dec3762123771	2026-12-25T12:16:51Z	Report stationary and rate-limited fits to the two candidate sequences
+descent-coordination	250a190089e492c71cbd197f0c663564aabec091	2026-12-25T12:17:24Z	Plan a sensitivity limit on relative propagation changes in the March sequences
+descent-coordination	db70325c87150919774516710fde057f6cbb02e7	2026-12-25T12:18:08Z	Bound variation over subsets and audit stationary fits by direct enumeration
+descent-coordination	1e2c6c8514bb16178998da484ba995231e7920c6	2026-12-25T12:18:36Z	Keep the exact displacement limits and register all three propagation checks
+descent-coordination	ab07ade7e6ed8ad6324da46e80bad8c1f1004aec	2026-12-25T12:21:35Z	Explain the limits at an unknown receiver and the effect of optimizing its location
+descent-coordination	404802173b5df37796580d49796b2a4c08a8ffb0	2026-12-25T12:26:15Z	Tie receiver-position limits to the study decision and receiver audit
+descent-coordination	c05a26e7904f00791d0475b95e3e35f3530fe96e	2026-12-25T12:28:18Z	Record the complete 69-file replay and 29 passing method tests
+third-coda	74b28192185fb32f1fa8cf69f9867a7f026dee29	2026-12-25T13:25:57Z	Plan a held-out test of a third voice’s next form after paired initiation
+third-coda	2fba1d2352c8d69e694629e4f645699368c2df73	2026-12-25T13:29:11Z	Fix eligibility, prediction, counterfactual checks and rapid-reply rules before scoring
+third-coda	659bfcc382afa75b04fdde97c70001a70aa9860c	2026-12-25T13:30:15Z	Fix source, timing and click-recovery challenges on the public tags
+third-coda	2c06cf6a9c1e8b53d646c606481ab0287b0fd789	2026-12-25T13:32:30Z	Connect dates by recurring wearers and check substitute tags
+third-coda	2cb9f5f7eb06259aa7be2a1822a75f3d4009f3f8	2026-12-25T13:33:25Z	Pin the clock and detection endpoints for search-click substitution
+third-coda	49dcab01dced34791736a79c930e50a55d58551d	2026-12-25T13:34:15Z	Challenge failed coda recovery with a per-train clock oracle
+third-coda	279bd29d03f5c488d4ee2775b24a158486b4421b	2026-12-25T13:34:55Z	Check if one tag clock can explain the relaxed detection matches
+third-coda	3994e34808b93d91ea93202828c0d07e46a63de5	2026-12-25T13:37:24Z	Pin the stereo check and a full substitution of alternate answer marks
+third-coda	1f94e392ad65bfd93b1744be120798facdcbe4a0	2026-12-25T13:40:11Z	Design a two-channel resolution test for a possible hidden first click
+third-coda	8bebaa574d2224ac57c66f040ec102d3ff378289	2026-12-25T13:45:20Z	Fix a separate eligibility and acoustic check for May 2018
+third-coda	b796dcd71ccd80f348f7017cc0125972dc6318f3	2026-12-25T13:46:55Z	Check both near nonwearer pairs excluded in the 2018 archive
+third-coda	7fc4ed2765cce004c48403f4ebb7ddd7b944817c	2026-12-25T13:51:43Z	Limit the Watkins feasibility test to the five development tapes
+third-coda	182c62fa9f2e69511a951a0b469110fbd7b565fd	2026-12-25T13:52:18Z	Name the direction, time and separation rules before counting
+third-coda	068c187d953ba8e1fb40e1e2ed0c27637ae61384	2026-12-25T13:53:52Z	Predefine cross-microphone and manual corroboration of apparent trios
+third-coda	bb9e85f73bc47dcb2f5cfafde984a6b666e77ff8	2026-12-25T13:55:47Z	Challenge missing matches without requiring the same track extraction
+third-coda	fa90d6ef2e411e3086bce938fc191432e48f3655	2026-12-25T13:57:57Z	Test the one relaxed 90040 match for shared detections and clock consistency
+third-coda	133bb91507eb1a05db078c91349d9ecf430d883a	2026-12-25T14:00:31Z	Test the 11 ms copy explanation on the exception and all development pairs
+third-coda	e86876c812385f94526b2ad17c311becf5ddbac5	2026-12-25T14:02:41Z	Pin partner-microphone checks before testing for reused arrivals
+third-coda	85e587457b54ea20a3df28c538e8f630ff12c8be	2026-12-25T14:04:50Z	Plan a calibrated microphone reuse and true-source challenge
+third-coda	328d26621a28cfe5a811080f165fe33905cbf3e8	2026-12-25T14:08:10Z	Compute third-label comparisons and check recordings for defensible third sources
+third-coda	c28aeb95d34a722589824d979b3ba70feb5ed8a6	2026-12-25T14:09:02Z	Distinguish a changed choice from selection of which opportunities have a coda
+third-coda	ad9681fadbdebf6db64c1a7e36ca1909028e69de	2026-12-25T14:11:25Z	Fix detection and equivalence criteria for full matched simulations
+third-coda	15470cbb543853fe9d700bb95c8b49da603b4686	2026-12-25T14:15:35Z	Fix cross-recorder tests of specific A, B and C marks
+third-coda	a1da51b9353bf8017698ab247517e8a0273417f4	2026-12-25T14:20:30Z	Implement matched simulations, independent reconstruction and recorder comparisons
+third-coda	d646ebb14d13082de1694f3b8a9564a331088bb7	2026-12-25T14:21:06Z	Distinguish a displaced first mark from a missing cross-tag train and delimit archival windows
+third-coda	14a87fd9ad8bd1abf3bf41f8f49301efc4feae4b	2026-12-25T14:22:15Z	Compare simultaneous recordings with first-mark jitter and total the retrieval time
+third-coda	8ae584385e2ae5408461bab282865709b3926d31	2026-12-25T14:24:07Z	Plan feasibility on independent dates using directional and pulse-interval proxies
+third-coda	eb8c03e3059c2613e4cd0ad03ff3a66f64e47647	2026-12-25T14:24:34Z	Pin array labels, remote audio and mark handling before comparison
+third-coda	8709a5c99a387bb83a34d2fa18e5b76f116d7bda	2026-12-25T14:26:19Z	Distinguish exclusion of a recorded difference from exclusion under known errors
+third-coda	496388a813ae059d60c62448b5190a19f1f46cf2	2026-12-25T14:27:31Z	Screen Hawaiian directions and two separate pulse instruments on the Dominica archives
+third-coda	2be2432878da8684e812f8f50acc2293efd24adf	2026-12-25T14:28:12Z	Ask whether the array-defined joint starts could be joint at the return group
+third-coda	66370245f3e36741ea3b98df7a61d27c587ded93	2026-12-25T14:31:00Z	Keep original scores, check masked clicks and test travel delays at the receiving group
+third-coda	2c4237bef265ad6e3ef20378798085874022f417	2026-12-25T14:31:49Z	Fix independent channel and angular travel checks before measuring the candidate pulses
+third-coda	e27457ecdaad033138bcef50680ec9a11a2701fd	2026-12-25T14:33:25Z	Bound a two-source response range and audit 100 clicks on unused hydrophones
+third-coda	78fe51e5e56ab93dc01058f9f4faa03c1f3d4285	2026-12-25T14:34:38Z	Challenge the path match and bound when joint emission and reception can coincide
+third-coda	d127b3f261b0fbc60dab8b63d65e80c6e4847642	2026-12-25T14:36:22Z	Separate whole-train directional matching from a bound on two coincidences
+third-coda	e119a7300c32d540b7512f6c1af6cd47a509b6e7	2026-12-25T14:37:00Z	Set the direct form, turnover and tempo checks before comparison
+third-coda	968afc3af69c8c49f2e89e3d07277bb5c03ca9d4	2026-12-25T14:39:00Z	Count exact type matches and full rhythmic changes, including failures of support
+third-coda	23532a3149019d9d42dd4b1894a641cc162fdaf4	2026-12-25T14:39:33Z	Try to falsify a cue-specific explanation of two immediate type changes
+third-coda	6cb8d537836470117b441b6b75a20dcf14594040	2026-12-25T14:40:36Z	Check nearby returns to the same common form on the two apparent immediate switches
+third-coda	84ea8b03ec2b8a699387b8d1f5fc3672ee300631	2026-12-25T14:41:09Z	Include the angular limits for cases with multiple directions in a single group
+third-coda	95dd5a09460e7730b44e30e0e714c39321d05bee	2026-12-25T14:42:22Z	Keep locations unassigned and test favorable offsets for same-group alternatives
+third-coda	26fffb1e23388d7af0579e724ecbc3f86ab468da	2026-12-25T14:44:49Z	Provide selective offline replay, verified input retrieval and deterministic table checks
+third-coda	f118a5bd5435a168153a8e693e2885bc8a15b521	2026-12-25T14:47:26Z	Test window boundaries, simulation arithmetic, propagation and held-out predictions
+third-coda	3e900f915e1f1778e73cbf5e1d764bfef47a3060	2026-12-25T14:48:16Z	Keep the 102 derived outcome, feasibility, source and power tables
+third-coda	3823968f7b56846ff2c64fe20d88be8a334c7fe8	2026-12-25T14:49:13Z	Reconstruct held-out inputs independently and verify the seven model fits by BFGS
+third-coda	27eae5ca239dab5720c5951363aa18e407c8d281	2026-12-25T14:55:06Z	Specify a selection-robust test of coda choice across multiple codes
+third-coda	2adafa21b219cda6a653ead0c180fc0877c22a42	2026-12-25T14:56:43Z	Bound exact type switches with missingness and test discrimination under arbitrary recruitment
+third-coda	f80f051b1af39d95c4232803b1b0ef1fec87c016	2026-12-25T14:57:08Z	Fix a shared-opportunity challenge beyond separate control comparisons
+third-coda	3ddd79332f7834e42d48f8874a3f2f2a58b3495d	2026-12-25T14:58:38Z	Test shared versus separate coda switches and cross-check by linear programming
+third-coda	3eb54b47e0e8daf20d2c5039b8a6d96d5569bd7a	2026-12-25T15:12:14Z	Specify a direction and sensitivity study on the newly released 32 deployments
+third-coda	b24a40470ceb2ae31250e705b971ca7bb51daf48	2026-12-25T15:13:16Z	Record shoulder, track, timing and injection details for the new archive
+third-coda	3bcd8c09f9ea3f41ed23f60705f397ccd41c260b	2026-12-25T15:16:22Z	Keep the original detector and specify a symmetric quiet-time challenge
+third-coda	711079a7d904fff03c5231c9086d3c41e9cfcc7e	2026-12-25T15:21:02Z	Plan a common-clock audit with C hidden before pairing the other voices
+third-coda	da3ebaf1994145b21fc7e8d7f1f79c46b125829e	2026-12-25T15:23:18Z	Rebuild hidden-wearer pairs on one clock and search calibrated bottom directions
+third-coda	be144c56cdff00803337a67c552c6154e6d8d951	2026-12-25T15:24:05Z	Keep all earlier answers and check what was audible on the recording by then
+third-coda	5259e236c95d79c2281fb7d6657c25938e95816f	2026-12-25T15:24:47Z	Trace all twenty early and late first returns to the available cue marks
+third-coda	e0cecf8482be1dbbf5230274787e5ddb2dbee651	2026-12-25T15:35:22Z	Challenge the directional candidates with local pace, track continuity and audio
+third-coda	c2900625fa73c9c298a431f763f42e42955da81c	2026-12-25T15:40:38Z	Check all 86 candidate returns for continuations and specify a four-channel audit
+third-coda	5482c6479164722f3ac28ad0be703ff7ebdbb977	2026-12-25T15:43:44Z	Verify bottom-array peaks, preserve reverse and symmetric controls, plan the intervening-click check
+third-coda	b9b489ec20d435e9360cbafc5be032466022cba9	2026-12-25T15:46:42Z	Trace interposed clicks on both detections and fix a bearing displacement challenge
+third-coda	267b4c32a3e571f46c757157817a580805fa2b4a	2026-12-25T15:49:22Z	Rebuild delayed component streams and compare optimizer to direct scoring
+third-coda	7212c9151d08f558ff389bf17d15548cb69b3ef7	2026-12-25T15:54:16Z	Specify range bounds and opposite emission histories on two tag clocks
+third-coda	a0bb073086e3115150852ad3799025a6cec5ec7d	2026-12-25T15:54:37Z	Pin both additional S06 depth files and specify the two location summaries
+third-coda	5022373aee1b6eaecb308f9db2182d62044dc525	2026-12-25T15:57:33Z	Construct opposite emission orders and challenge a specific assignment of the three tags
+third-coda	0933256caaf111cbe0a24ad6eee6cb5492c70ace	2026-12-25T16:00:44Z	Challenge the fully tagged trio with both assignments and retain all phase controls
+third-coda	b04714fae097cd361d02018a1c16d6dae38bcfc3	2026-12-25T16:06:19Z	Test the proposed senders using just the first marks and specify a camera clock challenge
+third-coda	d12bb275bda506348e7fc83efb288dd7aa87f2a5	2026-12-25T16:09:55Z	Compare independent photo and pressure clocks and check all 72 depth bounds
+third-coda	7f55dc8a56d9d3789801502074b51112f4092e80	2026-12-25T16:10:11Z	Allow reconstruction of the depth and clock tests with just seven public inputs
+third-coda	dba458789843247de471d8ab59dc24e7c3e8a747	2026-12-25T16:12:02Z	Specify an internal depth-clock consistency check for the deep tag
+third-coda	f8a216aa7b4d47e901d1922989c22e719a2f4def	2026-12-25T16:12:57Z	Check pressure clock agreement and retain holes in local coverage
+third-coda	99bdfd661ad2c93aa2139d6dd01937481b44fd1c	2026-12-25T16:25:30Z	Report the third-coda test and independent clock, acoustic and selection limits
+third-coda	486048985412f739a5a76aa461eabeb0b9fe5cf1	2026-12-25T16:26:40Z	Specify an overlapping-call motion test for a hidden wearer before scoring
+third-coda	4223af0aa9fb11591fb58491d297d7e3dd25388e	2026-12-25T16:27:02Z	Specify clock bracketing, date omissions and the older block sensitivity
+third-coda	569d6f36cbbfa7f0edf438fc2784720731c9c0c9	2026-12-25T16:28:46Z	Implement within-instrument motion templates and tests on overlapping trains
+third-coda	30288179e78643fcc0e1380437f95532468fea1c	2026-12-25T16:30:39Z	Specify a spectral and tempo check within repeated responses and pin both S58B tables
+third-coda	e2c2026c9a26cb66f7248f74773b53af7d1bd32e	2026-12-25T16:31:53Z	Trace the original wearer choices through linked spectral categories and within-type duration
+third-coda	446ca7df9dd47ca83c45da080f5ba26e1725293f	2026-12-25T16:34:10Z	Challenge the exploratory lengthening lead with every repeated call and alternative timing
+third-coda	730afb73252122ef536374d5986ed2577a576132	2026-12-25T16:35:09Z	Recount all 1,536 spectral cells from source coda numbers and case locators
+third-coda	55f6c0c9452b37c9d4ef12fc7c197956ab3c874e	2026-12-25T16:36:00Z	Check all repeated calls of one role with chronological and matched controls
+third-coda	32f1f8936483f3a25edd3b96fe628666d087ed61	2026-12-25T16:37:33Z	Specify the preceding-pace and pause challenges to the five lengthening examples
+third-coda	b3daad5fa2ba4bba62f49fc317b9af62adeffb28	2026-12-25T16:37:56Z	Specify direction thresholds and secondary instrument masks
+third-coda	0cf3fc5b386b0685ba589ca45f55fb73bb80804f	2026-12-25T16:39:03Z	Test earlier pace, matching pauses and secondary annotations without fitting the near cases
+third-coda	f6a4efc1519eb95b3e808a79fd9c45fccf3dfa7f	2026-12-25T16:40:50Z	Specify exact controls for the short–long sequence and uncertainty on each mark
+third-coda	49a92a18cbda3ec16bfab738b170f28d4d0abd0f	2026-12-25T16:41:25Z	Calculate possible timing locations and sign margins conditional on the five scenes
+third-coda	82c102eb460ca14b3a3f7c6b3e0b1d0d2afa01b8	2026-12-25T16:44:16Z	Independently recover 15 repeats and specify two-recorder and direct-path duration checks
+third-coda	ab434febef6913cb4701a653f1d39757739ef76d	2026-12-25T16:45:09Z	Hold the entire passage out of calibration and bound a local duration change
+third-coda	6ca1985702ba53ab0b92f45d39a4dd52566e8c92	2026-12-25T16:47:18Z	Challenge conditioning on the return by restricting earlier history alone
+third-coda	74119523efe7bef27324bff709310e872b8dc55b	2026-12-25T16:48:00Z	Restore the full risk set before predicting a repeated longer coda
+third-coda	6d6ee2985544a0e31a92232181fb915839758365	2026-12-25T16:52:23Z	Recount preselected histories independently and test duration and timing rules
+third-coda	5b5e864ad803d06d117f4f72d943bcbe54cabf0a	2026-12-25T16:52:32Z	Keep all motion, spectral, timing and preselected history counts
+third-coda	583589b1d12f4156e2e54d4aa07dc57670bd90d0	2026-12-25T16:59:12Z	Describe the longer repeats, selection limits and failed spectral comparison
+third-coda	bc9b88971ee18ea6629fa84249c690968bddcb87	2026-12-25T17:00:05Z	Specify how to challenge a third caller with complete arrival and pressure histories
+third-coda	2ace159f1af6c348c026c30f09d531cc0c252c41	2026-12-25T17:01:26Z	Construct identical paired records from moving sources and audit whole trajectories
+third-coda	61313b072945a6b8d997cb228df6b048b4beec8c	2026-12-25T17:03:32Z	Check all proposed arrivals by solving the moving-receiver equations independently
+third-coda	1348581358b527f08ef62b857566dcada2bb7cc6	2026-12-25T17:04:03Z	Specify exact onset and motion limits before testing tighter interpretations
+third-coda	c16330ca50d17ffee600c267cf44ce8a2a79b9f8	2026-12-25T17:04:52Z	Keep all twelve onset marks fixed or minimize the largest correction within each train
+third-coda	345e41ec83ffa145dfe5c5f3c9d0aa1e4d5fe19d	2026-12-25T17:08:04Z	Verify 2,520 paths and 180 gap bounds with numerical roots and linear programming
+third-coda	eeffc8a04da399dcc06661abb9da2c139f9baeb9	2026-12-25T17:08:32Z	Specify clock-free tests that could reject the competing caller assignments
+third-coda	d01ecb968f960fdb4eacc0eda8c2888b81e2ffec	2026-12-25T17:09:08Z	Calculate necessary arrival windows and let a reviewer test four recovered onsets
+third-coda	9d83459a7af7fbef2e147579b8810bc6c9f1f9de	2026-12-25T17:09:52Z	Verify gaps independently and test the unresolved and abstaining states
+third-coda	d8f7dd944aeacf47faf55336c3ee51ebb51d3bb9	2026-12-25T17:13:22Z	Report the timing counterexample, limits on attribution and a four-onset check
+third-coda	05ed3d22de016745ee43dd144b759263bdaec2c3	2026-12-25T17:20:35Z	Specify a masked pulse-spacing check of the two-caller rival and its false matches
+third-coda	75c846a48b9501eb4ff2b683982ad4ae0cb7fad1	2026-12-25T17:21:48Z	Test unique, ambiguous and false caller matches between flanking wearer calls
+third-coda	dfd9d4f18861af4471d02adfd0407fbe6fc6d1f7	2026-12-25T17:25:01Z	Specify when a third active voice is necessary and how to attack the train boundaries
+third-coda	77fe2ac748ef1e54bcf2ab09a7e098df2a53514d	2026-12-25T17:26:09Z	Challenge overlapping source counts by trim, repartition and direct reception timing
+third-coda	e198ebd29bfaea36617bdd165a8636263bac96d2	2026-12-25T17:31:50Z	Recount masked pairs and all three-way timings by independent enumeration
+third-coda	d70d303fb0ba0db25728ef62350e476644abfa49	2026-12-25T17:35:39Z	Keep source counterexamples and pulse and triple-overlap audits
+third-coda	f79c8f8411fd42d4a26dbaec48ccd52a5b98e424	2026-12-25T17:37:09Z	Report the three-way timing limit and predefine its extension to the full opportunity sets
+third-coda	1533db027e5ebb64ec46c6540a744c93f7f5c0f1	2026-12-25T17:37:54Z	Track uncertain reception of both starts, two intervals and complete rhythms across panels
+third-coda	af93e371049550d9e08a0015dbe0df3ed126fea2	2026-12-25T17:38:14Z	Preserve every labeled opportunity under the delivery and completion tests
+third-coda	95c2c2a8157df81bf7c65ef885b04bf4a72f1a00	2026-12-25T17:39:24Z	Check arrival order and retention at every uncertainty corner
+third-coda	cfbe22d7677c50c68c68fb2f3cbc08c692b9d395	2026-12-25T17:40:45Z	Separate openings from complete rhythms and track the loss of comparable returns
+third-coda	53adbf51d1eb859c77ba578881e0475e831cc524	2026-12-25T17:48:32Z	Provide a single-file, standard-library recount with all ten scored returns
+third-coda	3a004c05cba53c9a82d94a855c367154d4bee431	2026-12-25T17:54:33Z	Specify a single shared-click challenge to the first response and its timing
+third-coda	29895fea498b1be93291ed67fbfafa37d4105f5a	2026-12-25T17:55:40Z	Recompute both clocks and early timing after one disputed measurement changes credit
+third-coda	01df5f51d85cc59799e7e54957b6d780c7e2c72e	2026-12-25T17:57:08Z	Specify coherent edits and the effect on same-day and early comparisons
+third-coda	7e131a9c184e924636ba36438ccdf236f7b977ce	2026-12-25T17:58:16Z	Pool all coherent credit choices exactly by date and preserve first versus second click order
+third-coda	00a0fe97c922896ee0ae269503e234607ad1f90c	2026-12-25T18:10:52Z	Recount single assignments on integer clocks and derive joint frequencies from line changes
+third-coda	f6a9c7d1be68b4e66265a04367cdea9e989331b2	2026-12-25T18:13:28Z	Specify how to bound both onsets and each individual ending around the earliest C starts
+third-coda	0976fc2ee2f73923bd1f461aa3df3fbbea293822	2026-12-25T18:14:46Z	Save five exhaustive assignment comparisons verified against the integer enumeration
+third-coda	f9cdf77745252cc2c55cbaa0007b1816de7b238a	2026-12-25T18:15:51Z	Bound C's first emission relative to both starts and each ending under independent mark losses
+third-coda	aeba8e2249aaf8ae032399c47cc33432eb4837f0	2026-12-25T18:15:51Z	Separate the robust ordering in three early calls from the count sensitivity to one click
+third-coda	743866ecd2c1dce3fcf4ea960073c00d7a99a3df	2026-12-25T18:25:11Z	Specify a forecast during C's first interval and a timing check on partial rhythms
+third-coda	2c222e7740772775d02c88bde9b1e9642707b88a	2026-12-25T18:26:37Z	Evaluate two opening intervals and specify a bound for all fixed weights
+third-coda	fd26c12494ddb01a9d87aa4b179b181a23a3db7b	2026-12-25T18:29:11Z	Compute exact loss envelopes and specify how shared marks might change them
+third-coda	f0fcc4311f559a9063c743f7b3b80522d98a7884	2026-12-25T18:32:39Z	Challenge interval forecasts with mark removals and verify every retained combination
+third-coda	0dabad82f28dac75bd066df4add12f7d97ae8497	2026-12-25T18:32:39Z	Document when B's first gap can reach C and distinguish the weight bound from a response
+third-coda	63fe9a209e2aa1359c7328c2ad8eac1576071efe	2026-12-25T18:43:49Z	Specify a surface-path challenge and prospective second-tag timing check
+third-coda	2686ad9875889e347982ef01575aac082d0416e7	2026-12-25T18:48:41Z	Challenge overlapping entries with missing direct arrivals and predict second-tag delays
+third-coda	6bcc406903863d2790973fd30696dd4d41879867	2026-12-25T18:49:25Z	Specify a limit on reaction times at an unknown distance, in either starting order
+third-coda	ae4eec3685218cd80c3556861ff52fcfd0524499	2026-12-25T18:49:40Z	Specify denominators for early C and lag comparisons
+third-coda	0eed5df995daf5f17f0916fd2ab701f9dbfbb299	2026-12-25T18:52:21Z	Bound delays at any caller position and plan an echo challenge across all pairs
+third-coda	ac6bf1d12378903cc0d660aa2fcb341070ae617f	2026-12-25T18:57:11Z	Challenge both starter directions on all pairs and give two timing tests for the listener
+coda-in-progress	2a4bc75ae6431f6439ef22f5bc3beab31fe87ce5	2026-12-25T19:56:45Z	T02 Plan same-elapsed comparisons before examining next marks
+coda-in-progress	fd0866551631904897189a9f85f2763053149f9b	2026-12-25T19:57:29Z	Specify clustered artificial encounters and planted delays
+coda-in-progress	d233418e0529d02219013fa96597df00400dae40	2026-12-25T20:00:55Z	Calibrate the pending-click comparison on 30000 artificial panels before scoring
+coda-in-progress	1406825b5e4a4ee144c5445ec5deba395dede2d7	2026-12-25T20:02:25Z	Recount marked next waits independently and retain the missed predictions
+coda-in-progress	42cd0419b5f8c1c4843e3ca10c57e70b6129394f	2026-12-25T20:03:43Z	Ask what a newly revealed opening adds beyond both prior tempos
+coda-in-progress	9ec488b1fb398682236caefcf707dcf8dd0a6079	2026-12-25T20:04:16Z	Specify coverage for a third role and the temporal reassignment check
+coda-in-progress	2e09ca1dfdb7109b061fc0f1027ce7b41f2b388c	2026-12-25T20:07:04Z	Bound all fixed fractions of a partners newly observed timing
+coda-in-progress	8cc5162d81867aff9b87ba5225a2063c1cb30a6a	2026-12-25T20:08:17Z	Specify timing attribution motion and past-history checks
+coda-in-progress	0ef4f49664b44f758dc46bb4d4bca65c9e14cecc	2026-12-25T20:08:47Z	Specify shifts and selective loss when interruptions break short calls
+coda-in-progress	0a911365b3459dddb0897a83f268c589ab057ec8	2026-12-25T20:12:41Z	Check calibration on displaced scenes and re-enumerate with motion and attribution screens
+coda-in-progress	9f41d7b45288a516b0bac75cae6a0b5882411847	2026-12-25T20:13:05Z	Trace the assignment-dependent delay to particular editable pulses
+coda-in-progress	9c98f5cdd24f4771e4bb2eafdbe41326130442e9	2026-12-25T20:15:05Z	Localize credit-sensitive delays and bound all single-component changes
+coda-in-progress	8eac5966dd81fd0b800d9098138ea19ea1a9e888	2026-12-25T20:15:52Z	Specify time-of-arrival vetoes and tests of prior versus new information
+coda-in-progress	6f0d7644608b44a63333983b2220c38095145411	2026-12-25T20:17:28Z	Separate reaction time from elapsed information and test hard response laws
+coda-in-progress	44eda3a09608917d6d646e3043ab2e1816f05199	2026-12-25T20:17:28Z	Cover every latency in two declared intervals and allow different thresholds
+coda-in-progress	48831cdd2727a7ce3af47896524705c3a9133421	2026-12-25T20:18:54Z	Compute the hard-delay exclusion curve and verify by covering latency intervals
+coda-in-progress	a06a846e0dabeacb1037e6c083d5b5b303d7a8c4	2026-12-25T20:20:24Z	Predefine other recordings and separate tests without speaker labels
+coda-in-progress	86002ccfd92fe60fe85b097706a60f77028f87ab	2026-12-25T20:22:34Z	Check held timing rules on May tags and anonymous recordings without pooling encounters
+coda-in-progress	154ab537d2bf8e45e3d86153d2abd9dc03024843	2026-12-25T20:23:28Z	Specify the rhythm-choice follow-up to the May cases
+coda-in-progress	1c623ce50d8f6d270b35a02c1a0e078fcb194081	2026-12-25T20:25:05Z	Account for competing long and short second intervals in the May sample
+coda-in-progress	34ba6e44bb46313d6e408390057b05aca1ce7013	2026-12-25T20:25:31Z	Specify matched allocation and local timing rivals for the May pattern
+coda-in-progress	7ed68389f551f6eddb37af85950b1e84d2841c3c	2026-12-25T20:27:39Z	Condition the May contrast on nearby timing and rederive 19998 shifts
+coda-in-progress	b1b55eb247cbafce49119535570a7dfcb271281c	2026-12-25T20:28:28Z	Specify clipped peak, spectral, stereo and planted-click checks
+coda-in-progress	d42313358b8af318053c7abfaf392a1a0ac0b027	2026-12-25T20:32:42Z	Check waveform timing, stereo duplication, clipped clicks and a missing short beat
+coda-in-progress	d3dd0d88ae82abab2577630f32f675150d7f4784	2026-12-25T20:33:27Z	Specify exhaustive acoustic bounds for omitted two-click openings
+coda-in-progress	03fa3ddc5fc5ce878c3cc8259d0d18a1d9c17652	2026-12-25T20:36:26Z	Clarify raw peak recovery, eligibility and rounding before the scan
+coda-in-progress	42530ffcd4ea91fd169a5d1b7a95c3fbfa09769a	2026-12-25T20:39:08Z	Bound the loudness of possible missing openings and check every maximum independently
+coda-in-progress	4e66a11791ba0f1fe8feb8a5407de2ab718fbc32	2026-12-25T20:39:23Z	Specify band-limited tests for every possible loud pair
+coda-in-progress	e51b7974fae94c8fe9a5ec64f2e96b3621dcaca7	2026-12-25T20:40:21Z	Check weak alternatives against click frequencies and preserve every competing peak
+coda-in-progress	4a96129515579f02132f599c19f6fe2c30e335db	2026-12-25T20:40:57Z	Specify when even joint omission would require weak or coincident peaks
+coda-in-progress	2a93cff5bdeeaff6ee52be449ef2c2e5a14d0356	2026-12-25T20:42:10Z	Search whole files even when neither opening is listed
+coda-in-progress	9c701d314a6665598f5ad51ead70baafed0d85e8	2026-12-25T20:42:57Z	Specify two-microphone checks without selecting links on the third click
+coda-in-progress	0a74b48bee0ffc59a086305ff717a01fbc85d5df	2026-12-25T20:44:42Z	Cross-check third marks on a second recorder and locate unlisted peak trains
+coda-in-progress	6350cc89b2f1a2184d55eb8d24700e90fba7e98c	2026-12-25T20:45:47Z	Specify the timing and added value of a second caller while a third is already clicking
+coda-in-progress	0351d9507c968098b205dba4bc59dc19f53db5ac	2026-12-25T20:46:08Z	Clarify multiple forecasts and eligibility for source labels
+coda-in-progress	c9a9e54ebba4b93cb5749fab18a32e617ee84793	2026-12-25T20:48:01Z	Measure how often two voices enter an unfinished third and what reaches an update
+coda-in-progress	15592935a3914195dd431029a6049176caeeea58	2026-12-25T20:48:39Z	Specify when joint information could first be used inside any third coda
+coda-in-progress	1a9bc1dc3c60eef605113061e170c4d04b177060	2026-12-25T20:50:16Z	Bound new joint timing inside every recorded gap allowing near-mark deletions
+coda-in-progress	bde1da51b6f15a5a4985d7778d5a737d8b474dbb	2026-12-25T20:51:38Z	Specify alternate clock joins and physical reaction bounds after observing seven cases
+coda-in-progress	9db3972ce08414375bb3cfa727ada588a6e11731	2026-12-25T20:53:13Z	Verify time budgets with earlier roles, depth sensitivity and a separate decimal reconstruction
+coda-in-progress	d2a1d8d03db0c79d7c8f8899088b1f939c7b1c60	2026-12-25T20:54:26Z	Specify a past-only acoustic comparison for long versus short second gaps
+coda-in-progress	00e9c3da05d0c75bac2c429e3bba688a9582796d	2026-12-25T20:55:49Z	Forecast an unobserved third beat from earlier same-file openings using only pre-entry audio
+coda-in-progress	59df326efd6dbc48b7f6510d186308696425e2c7	2026-12-25T20:57:21Z	Specify the trajectory distance, later-click calibration and three omission rivals
+coda-in-progress	59f2b01754ea7c310628ff21d912e5787632bd13	2026-12-25T20:59:27Z	Test complete paths through one second and align the apparent missed beat in May
+coda-in-progress	7c9e4a5b858101e797485751c2e2d98e83607649	2026-12-25T21:00:13Z	Specify center bias, prior-only controls and local shifts after the opposite sign appeared
+coda-in-progress	fbc93fbdfecefa998a89f982a4d2c9e87b5a8f18	2026-12-25T21:02:56Z	Check the reverse pattern against matched shams and 5997 displaced scenes
+coda-in-progress	7a95729d8c4f61792b2b68cc008b84d551c2b31a	2026-12-25T21:03:24Z	Specify withheld bearing checks on decisive marks and shared audio
+coda-in-progress	e943b629be934b7dec5e3753bd8db23724ee6d3d	2026-12-25T21:05:09Z	Identify stereo support for timing marks without using them as bearing references
+coda-in-progress	848844bc561fb8aa00f22c1dece5d0ca68019472	2026-12-25T21:05:35Z	Specify earlier direction controls and alternative ownership of a known contested click
+coda-in-progress	667675741d6007a89f970a91274f3a93dac8ee23	2026-12-25T21:07:58Z	Compare both decisive examples to earlier bearings and remeasure samples in the time domain
+coda-in-progress	a76b240719e833f558153ae9b1310361c5121319	2026-12-25T21:10:08Z	Specify changes in individual click spectra and codes across an arriving voice
+coda-in-progress	26e40e41deb363c49ec0d90c1aecd83b37a98e85	2026-12-25T21:16:48Z	Measure spectral steps and coded changes with archived spectra and two waveform checks
+coda-in-progress	eb8f14e2235c60797ec910e872e8e8a1791296ea	2026-12-25T21:19:52Z	Specify interior forecasts conditioned on an intervening click and leave-group-out libraries
+coda-in-progress	9625e1c691c2197730fc9b787a7cd5b9c8d8ba9d	2026-12-25T21:21:55Z	Compare in-progress forecasts with exact and censored cue timing at 201 interior decisions
+coda-in-progress	e6a5e4467da6b74ef97374d3d20cf86a594c5674	2026-12-25T21:22:25Z	Specify a decomposition of paired forecast gains and exact ceilings before computing them
+coda-in-progress	bcf9d311899c18759fee473a3bebb98f5efbe678	2026-12-25T21:24:35Z	Bound the extra timing gain and verify forecasts and all three minima independently
+coda-in-progress	45561bb92f36e7f5efcdec5bb9abae9533d48177	2026-12-25T21:26:31Z	Specify a cross-recorder test that withholds the cue and next click
+coda-in-progress	386f977acc67c7940d496b385a248ad8f0473783	2026-12-25T21:28:12Z	Check the two missing positions against other tags and bound moving-source errors
+coda-in-progress	ae41a13b50b5ac9a3256c5206c9a3f310cfcd645	2026-12-25T21:29:01Z	Specify a third withheld mark and a local travel-delay sensitivity for the closest two-tag comparison
+coda-in-progress	b6eac9a6b49dfedcda0cebd56e2717c3e90fd9d3	2026-12-25T21:29:56Z	Audit the displaced match and quantify sensitivity to changes in the local path
+coda-in-progress	fda674fc059c51ea0d992cf3c08a93765e3b1d1d	2026-12-25T21:31:17Z	Specify held-out interior direction checks and minimum delay variation
+coda-in-progress	150e708f5ce03069a89b26cad99a70d271be17a1	2026-12-25T21:32:31Z	Measure stereo alternation and elapsed time on every audible interior decision
+coda-in-progress	2ddfccaf19c5df6c7d9449fad3fb03b30d6393a7	2026-12-25T21:34:48Z	Specify probability forecasts for later clicks conditional on a timing cue
+coda-in-progress	39d2685cd113e0df4118b830f1e38f2c97bb9b3c	2026-12-25T21:36:59Z	Forecast continuation distributions and verify their errors by direct integration
+coda-in-progress	fb713b532b711b27dbc7b9e9b9089e99f8175e1d	2026-12-25T21:37:48Z	Specify a prior recurrence and single-case influence audit for the apparent responses
+coda-in-progress	11b0ee61141e701b91cff51d138d30b6b8f200f6	2026-12-25T21:39:27Z	Audit prior pattern recurrence and the influence of individual cases on all four timing scores
+coda-in-progress	4f8e46efb969b196cabd6a81c036c60abfc135b4	2026-12-25T21:40:45Z	Specify a within-row timestamp audit before recomputing outcomes
+coda-in-progress	e92df645e39acd170247a1a63f4f9e5839b26017	2026-12-25T21:43:15Z	Trace 58 subframe pairs and repeat timing and trajectory analyses with other readings
+coda-in-progress	74351eb275a127430c1bbdeba866f34845375897	2026-12-25T21:43:35Z	Specify bidirectional annotation checks and single-mark tests on the largest departures
+coda-in-progress	7394bfb5ea30079612853c3e68811f5caeb6cac6	2026-12-25T21:45:59Z	Cross-check two apparent changes against earlier labels, spectral indexing and independent readers
+coda-in-progress	18c30ebd9088c4f8f1e5f6e8078cbdbef74865e8	2026-12-25T21:48:13Z	Specify a two-template cancellation test at a projected coincidence and audit the displaced mark
+coda-in-progress	2f174f97e51b6cb2d63f818c2829ddece923d0cd	2026-12-25T21:50:19Z	Check both frequency bands and bound pairs of earlier waveforms in the projected gap
+coda-in-progress	1e62230f7a5237c229f0b08c496fa800d86c971d	2026-12-25T21:51:09Z	Specify background, cancellation and blind digital-mixture recovery checks
+coda-in-progress	8c6e9f0d11f20889774d9c18659a5e2d0df2ca14	2026-12-25T21:56:37Z	Bound off-template cancellation and plant both voices with and without a rival
+coda-in-progress	b0df73ec3d8f398d7d595156b6b40277b2a0fcc1	2026-12-25T21:58:19Z	Check gap limits independently and express both half-frame ties on the original clock
+coda-in-progress	90b96d713d7bad7a6375b8d4b11499cbda0e17eb	2026-12-25T21:59:33Z	Specify prefix continuations, apparent missed beats and close projection controls
+coda-in-progress	741877105bb6edd61211690416c79288a3d92c5a	2026-12-25T22:01:40Z	Count continuing prefixes and test near-coincident projections across the full date panel
+coda-in-progress	955b537bc1cde81192d66b2a3d8af18a06c9397c	2026-12-25T22:02:32Z	Specify extension contrasts at entry and the fifth click plus displaced controls
+coda-in-progress	00fb6c0a37e8c8276fbaa0dd938c70497449867c	2026-12-25T22:05:08Z	Check a possible extra click against both earlier and surviving prefixes
+coda-in-progress	3ed409ef15675bac4c0ff8633b8c170f9d1a7628	2026-12-25T22:05:48Z	Specify isolated onsets and audit the unexpected negative displaced contrast
+coda-in-progress	11c19777373c8ed8ffcf40c5219a8cfcbe6d4234	2026-12-25T22:07:56Z	Remove already active controls and identify the one-sample exposure behind a displaced contrast
+coda-in-progress	1ceb7395f95dfe28d64a5e4774156426f3e4d500	2026-12-25T22:11:16Z	Specify a sensor geometry test for possible mid-train reactions on the Pacific catalogue
+coda-in-progress	0e9d5511254335641df5fa40df9ce3fe4bfc03a2	2026-12-25T22:14:09Z	Find candidate interruptions among Hawaiian arrivals and bound response times without known range
+coda-in-progress	732a04adbf06c6febb3b9fc1b36d439ee29118c1	2026-12-25T22:14:45Z	Specify validation on unused hydrophones and a four-mark test of the triple overlap
+coda-in-progress	acebd16d9629f8b6d42d6f8cc96bc838a92f38fa	2026-12-25T22:17:43Z	Check Pacific arrivals on three additional hydrophones and reconstruct both receiver clocks
+coda-in-progress	150c93008474a3388ed5bc81ce35803eec012f01	2026-12-25T22:18:15Z	Specify a direction sweep across both microphones to distinguish competing arrivals
+coda-in-progress	e9ef543d7ce7cfe675917645d300e6e8dcf74a88	2026-12-25T22:20:17Z	Find a competing delay on a spare channel and test the response bounds on moving sources
+coda-in-progress	cc4a35ae50aa6953ba40c221e357d272dd3b5a34	2026-12-25T22:23:10Z	Reconstruct all unshifted Hawaiian sensor tests with independent filtering and matching
+coda-in-progress	fc109c71cb82ddb405919249a3ca13c2f1887da8	2026-12-25T22:23:55Z	Specify a two-way causal test from reversed arrival order and local wavefront curvature
+coda-in-progress	ba459e395dcb893d5a8e70568f7702327a5dbf1a	2026-12-25T22:25:43Z	Bound both directions between apparent neighboring pulses from six measured arrival times
+coda-in-progress	d5942caa9c4ea23255896506a5131a5d0ddfce7a	2026-12-25T22:27:17Z	Specify a native-rate six-sensor test and a motion-limited angle bound
+coda-in-progress	b9abced66aa742ee5935f97ab2f51f87f5be7c5a	2026-12-25T22:29:54Z	Check native-rate lag cycles and bound reaction by the full short spans of both arrays
+coda-in-progress	a044cf40a74f5e2a2073c3cef66ad3851f7e42a4	2026-12-25T22:30:17Z	Specify an explicit moving-sensor consistency check and fixed-position illustration
+coda-in-progress	ec32fd5e591d0f297ad12ca8ead3f42c5457e45d	2026-12-25T22:32:19Z	Verify raw correlations and two-way geometry and construct a fixed-source timing example
+coda-in-progress	5157cb30d766ccba0684be593a1c0b6d1d659d6c	2026-12-25T22:35:17Z	Specify a response loop bound and a forecast before the other caller could react to Ck
+coda-in-progress	22541e975503178c5cda8d01c2b6c5d73e2c8b3c	2026-12-25T22:36:11Z	Count possible two-leg reactions and bound the required local separation
+coda-in-progress	26258970e0056c7bb596a310af50101290188f32	2026-12-25T22:42:31Z	Forecast with the single new arrival bit across early opportunities
+coda-in-progress	845769c1169e71bd78cc514eeffc07015376ce8a	2026-12-25T22:43:18Z	Stress the early comparison with shifted schedules and a second enumeration
+coda-in-progress	62604de9b8497292906ac8a69ba5e365e87312ff	2026-12-25T22:44:54Z	Independently verify two-leg timing on all panels and 10,000 moving geometries
+coda-in-progress	d888ba00d155bdcf8e7fbf7016012fd24884a91a	2026-12-25T22:47:29Z	Specify a single sensor test for the clicks whose order changes with location
+coda-in-progress	0e85f1a33871dd7aa3aef50c5c1b64e01105c7a7	2026-12-25T22:49:24Z	Compare held-out individual clicks and swaps by sound across the receiving channels
+coda-in-progress	e29617b026d92fd0172fa97c0c372b1e18dcb6f0	2026-12-25T22:50:24Z	Recheck each acoustic comparison by explicit resampling and Fourier correlation
+coda-in-progress	89506b8ff3be07bcf7c4d179c544790ab026924d	2026-12-25T22:53:20Z	Define an upper bound on the share of planned waits that can be interrupted
+coda-in-progress	1568551b0f05cc6e53c12e7afda8baed3aa6376d	2026-12-25T22:54:24Z	Bound how many complete stops and large delays remain possible on listed waits
+coda-in-progress	00c0df2a93ab4e134ed305e8e31ded96509425b3	2026-12-25T22:54:55Z	Verify response fraction ceilings with an independent interval partition and enumeration
+coda-in-progress	7d3fddfe575a05f3c9c502715b6c0f07556acc85	2026-12-25T22:57:09Z	Censor both opening benchmarks at the requested cutoff and clarify derived outputs
+coda-in-progress	ac29bcf3342ad7a7e360e6c2e97d9089f0f1bfa8	2026-12-25T22:57:32Z	Rank controls exactly and preserve empty fields without trailing whitespace
+coda-in-progress	c424a56f50da30002c02b2212173556e5f234545	2026-12-25T22:59:54Z	Poison later clicks at every forecast and verify cutoff and pressure cache behavior
+coda-in-progress	4fb491b2a325b806c532ff87631a17868077f3d4	2026-12-25T23:06:06Z	Add opt-in pinned retrieval, comparison runner, source credits and analytic regression checks
+coda-in-progress	1dd8297015ac3e7cfb53e2a8276055a6083efba8	2026-12-25T23:38:37Z	Report the limits of ongoing-coda responses and index every result and check
+coda-in-progress	171fb7ad68b86507d3736660ccd8c8da7e6e2011	2026-12-25T23:39:56Z	Specify earlier-only and three-way challenges to forced source choices
+coda-in-progress	854829fa309c9b0853f7210acab229875b703473	2026-12-25T23:44:47Z	Test every earlier template and the third direction on the stereo and array examples
+coda-in-progress	4267fe50a1d263aa08231cb48a19b06181e721a5	2026-12-25T23:48:15Z	Report failures with missing callers and use the expanded audio inventory
+coda-in-progress	aa7d16132901214dcaadd1012d0d8e5559f3462d	2026-12-25T23:49:01Z	Specify the first response with time for both incoming intervals and an additive rival
+coda-in-progress	fdf17a9b83aaeb178d4f66b7de885661a029b0e9	2026-12-25T23:55:58Z	Compare C at the second click with separate and joint timing on both suffix readings
+coda-in-progress	68c119c6786994634a041bee5307bd3e0275e56a	2026-12-25T23:58:07Z	Record why each ordinal outcome fails to identify a joint response
+coda-in-progress	85421e15f79e699087992b0b64758f9ac619e56c	2026-12-25T23:58:57Z	Specify an ordinal independent endpoint and limits on an entire family of overlap forecasts
+coda-in-progress	cc1b52c2da8203ed788a0505832dba887ca28ac3	2026-12-26T00:00:46Z	Test the final mark across a continuum of overlaps and verify the bound by linear programming
+coda-in-progress	5807d36e444fde4e598e211d50cc712676e9453e	2026-12-26T00:02:14Z	Explain the apparent timing gain and distinguish it from a combined signal
+coda-in-progress	7001e13bb96e36b8c856c5903ec5e806a19c5db3	2026-12-26T00:15:51Z	Plan an outcome-free check that candidate pair forecasts are distinguishable
+coda-in-progress	2c6df1ab215303bdb56756ee1c6f1cae3ec7b942	2026-12-26T00:18:34Z	Screen for distinguishable predictions without the outcome and bound every width
+coda-in-progress	b03d67f0d6472c1d148074279a0d9dac1eb2da25	2026-12-26T00:19:32Z	Give the timing screen, a positive control and the opportunity limits on both labels

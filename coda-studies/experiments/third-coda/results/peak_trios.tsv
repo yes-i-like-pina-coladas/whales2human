@@ -1,0 +1,5 @@
+table	sample	trials	AB_ge2	ABC_ge2	AB_4	ABC_4
+90040_12	observed	11	0	0	0	0
+90040_12	decoy	110	0	0	0	0
+90040_34	observed	10	0	0	0	0
+90040_34	decoy	100	0	0	0	0

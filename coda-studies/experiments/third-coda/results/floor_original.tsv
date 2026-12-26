@@ -1,0 +1,7 @@
+sample	arm	windows	answers	immediate	fives	prior_fives	same_count	either	same_five
+primary	near	124	21	15	11	8	5	12	8
+primary	offset	307	34	20	12	13	13	17	19
+primary	stagger	269	31	16	10	15	9	16	18
+apart	near	118	20	14	10	7	4	12	7
+apart	offset	289	29	17	9	11	12	14	17
+apart	stagger	258	30	15	9	14	8	16	17
