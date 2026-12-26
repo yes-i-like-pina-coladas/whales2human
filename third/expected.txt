@@ -1,0 +1,42 @@
+S19A. First listed C. Tags with returns under both main timings: 061b
+
+Wait after both
+arm       total listed   by B after B  five   match    next
+near         19      5      0       5     4        3       0
+stagger      20      5      0       5     3        3       0
+Difference in fives among first C calls after B: +20.0 percentage points
+
+Wait, only dates with both
+arm       total listed   by B after B  five   match    next
+near          5      2      0       2     1        1       0
+stagger      16      5      0       5     3        3       0
+Difference in fives among first C calls after B: -10.0 percentage points
+
+Wait, later overlap
+arm       total listed   by B after B  five   match    next
+near         17      5      0       5     4        3       0
+offset       22      4      0       4     4        3       2
+Difference in fives among first C calls after B: -20.0 percentage points
+
+Ten seconds from A
+arm       total listed   by B after B  five   match    next
+near         23      8      1       7     6        5       3
+stagger      28     12      5       7     6        6       4
+Difference in fives among first C calls after B: +0.0 percentage points
+
+Main returns. CSV line numbers count the header as 1.
+tag   arm          A     B     C  clicks  intervening
+061b  stagger    376   377   384       6            6
+061b  near       388   389   394      16            4
+061b  stagger    467   468   470      17            1
+061b  stagger    576   577   580       5            2
+061b  stagger    823   824   826       5            1
+061b  stagger    969   970   975       5            4
+061b  near      1152  1153  1156       5            2
+085a  near      1785  1786  1791       5            4
+090a  near      2171  2172  2176       5            3
+090a  near      2182  2183  2185       5            1
+
+Match = same type as A or B. Next = no intervening start.
+Both refer to the first C only when it follows B. Missing labels do not imply silence.
+Timing is at the recorder. Caller identities and causal influence remain unresolved.

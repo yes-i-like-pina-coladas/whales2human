@@ -1,0 +1,28 @@
+tag,on_whale_s,off_whale_s,off_from,floating_by_s,note
+sw14_106a,9925,30598,posture,32040,not on the whale before on_whale_s (read by eye)
+sw14_106b,0,32117,posture,35280,
+sw14_114a,3050,27988,posture,32400,not on the whale before on_whale_s (read by eye)
+sw14_114b,0,23339,posture,27000,magnetometer sign flipped in second.py
+sw14_119a,697,33363,posture,37800,not on the whale before on_whale_s (read by eye)
+sw14_119b,0,31572,posture,36000,
+sw15_061a,0,15109,end of record,,
+sw15_061b,0,26738,posture,30600,
+sw15_061c,0,21743,posture,23040,
+sw15_078a,0,35538,posture,39600,
+sw15_078b,642,18930,end of record,,not on the whale before on_whale_s (read by eye)
+sw15_078c,0,36143,posture,39600,record skips some seconds (T-429)
+sw15_085a,0,34153,posture,36000,
+sw15_090a,0,36851,posture,37800,
+sw15_090b,0,32423,posture,35280,
+sw15_090c,1806,30124,posture,34200,not on the whale before on_whale_s (read by eye)
+sw15_091a,0,31504,posture,36000,record skips some seconds (T-429)
+sw15_091b,5373,29500,posture,33480,not on the whale before on_whale_s (read by eye)
+sw15_097a,0,23060,posture,25740,
+sw15_100a,0,20510,by eye,,
+sw15_100b,0,33917,posture,37080,
+sw16_103a,0,22118,posture,28800,
+sw16_115a,0,16776,posture,25200,presumed young
+sw16_115b,0,2908,posture,5400,
+sw16_133a,0,22222,posture,23940,
+sw16_133b,2343,16260,posture,18000,not on the whale before on_whale_s (read by eye). presumed young
+sw16_134a,0,13194,posture,14220,
